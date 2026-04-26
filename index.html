@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمالي | Portfolio</title>
+    <meta name="description" content="معرض أعمالي في مجالات الديكور، الواجهات، الجرافيك، المخططات، وتجربة المستخدم.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">EN</button>
+    
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Header / Hero Section -->
+    <header class="hero">
+        <div class="hero-content profile-section">
+            <div class="profile-image-container">
+                <img src="profile_pic.png?v=3" alt="Osama Sanad" class="profile-img">
+            </div>
+            <div class="profile-info">
+                <h1 data-i18n="name">أسامة صالح سند</h1>
+                <h2 class="profile-title" data-i18n="profile_title">مصمم معماري وداخلي | مصمم جرافيك | مبرمج</h2>
+                <p class="profile-summary" data-i18n="summary">
+                    خبرة في التصميم المعماري والتصوير الداخلي (Revit, AutoCAD, Lumion)، الإشراف على المواقع، وتصميم واجهات المستخدم (UI/UX) والجرافيك، بالإضافة إلى البرمجة بلغة Python.
+                </p>
+                <div class="profile-contact">
+                    <a href="mailto:osamasanad2@yahoo.com" class="contact-link"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
+                    <a href="tel:+201552366720" class="contact-link"><i class="fas fa-phone"></i> +20 1552366720</a>
+                    <span class="contact-link"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">اصنعاء، اليمن </span></span>
+                    <a href="cv.Osama Sanadpdf.pdf" class="contact-link" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">عرض السيرة الذاتية</span></a>
+                    <a href="#" class="contact-link hidden" id="githubContact" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span id="githubContactText">GitHub</span></a>
+                    <a href="#" class="contact-link hidden" id="linkedinContact" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> <span id="linkedinContactText">LinkedIn</span></a>
+                </div>
+                <div class="hero-actions">
+                    <a href="#programming" class="hero-action-btn primary" data-i18n="explore_programming">استكشف البرمجة</a>
+                    <a href="#gallerySection" class="hero-action-btn secondary" data-i18n="explore_portfolio">تصفح المعرض</a>
+                </div>
+                <div class="profile-skills" id="profileSkills"></div>
+            </div>
+        </div>
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="section programming-section" id="programming">
+            <div class="section-header">
+                <p class="section-eyebrow" data-i18n="programming_eyebrow">علوم الحاسوب والبرمجة</p>
+                <h2 data-i18n="programming_heading">الجانب البرمجي في مساري</h2>
+                <p class="section-description" data-i18n="programming_description">
+                    بجانب التصميم، أعمل على تطوير نفسي في البرمجة وبناء المشاريع العملية، مع اهتمام خاص بـ Python وتطوير الواجهات وحل المشكلات.
+                </p>
+            </div>
+
+            <div class="programming-layout">
+                <article class="info-card github-card" id="githubCard"></article>
+                <article class="info-card">
+                    
+                    <div class="highlight-grid" id="programmingHighlights"></div>
+                </article>
+            </div>
+
+            <article class="skills-panel">
+                <div class="card-heading">
+                    <h3 data-i18n="technical_skills_title">مهاراتي البرمجية</h3>
+                    <p data-i18n="technical_skills_description">قيد الدراسة</p>
+                </div>
+                <div class="technical-skills" id="technicalSkills"></div>
+            </article>
+
+            <div class="projects-header">
+                <h3 data-i18n="projects_heading">مشاريع برمجية</h3>
+                <p data-i18n="projects_description">قيد الدراسة</p>
+            </div>
+            <div class="programming-projects" id="programmingProjects"></div>
+        </section>
+
+        <section class="section gallery-section-header" id="gallerySection">
+            <div class="section-header">
+                <p class="section-eyebrow" data-i18n="gallery_eyebrow">معرض الأعمال البصرية</p>
+                <h2 data-i18n="gallery_heading">معرض الأعمال</h2>
+                <p class="section-description" data-i18n="gallery_description">
+                    نماذج من أعمالي في التصميم الداخلي والواجهات والجرافيك وتجربة المستخدم والمخططات.
+                </p>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters-container">
+            <ul class="filters" id="filters">
+                <li class="filter-btn active" data-filter="all" data-i18n="filter_all">الكل</li>
+                <li class="filter-btn" data-filter="decor" data-i18n="filter_decor">ديكور</li>
+                <li class="filter-btn" data-filter="facad" data-i18n="filter_facad">واجهات</li>
+                <li class="filter-btn" data-filter="graphic" data-i18n="filter_graphic">جرافيك</li>
+                <li class="filter-btn" data-filter="plan" data-i18n="filter_plan">مخططات</li>
+                <li class="filter-btn" data-filter="uiux" data-i18n="filter_uiux">تجربة المستخدم</li>
+                <li class="filter-btn" data-filter="villa" data-i18n="filter_villa">فلل</li>
+            </ul>
+        </section>
+
+        <!-- Gallery Grid -->
+        <section class="gallery-grid" id="galleryGrid">
+            <!-- Gallery items will be injected here via JavaScript -->
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="lightbox-content-wrapper" id="lightboxContent">
+            <!-- Dynamic content (image/video/pdf) -->
+        </div>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="profile-data.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
