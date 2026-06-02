@@ -11,6 +11,9 @@ const profileConfig = {
         "Graphic Design",
         "Python",
         "JavaScript",
+        "Flutter",
+        "Dart",
+        "Java",
         "Problem Solving",
         "Git & GitHub"
     ],
@@ -24,7 +27,10 @@ const profileConfig = {
         "OOP",
         "Problem Solving",
         "Responsive Web Design",
-        "Data Structures"
+        "Data Structures",
+        "Flutter",
+        "Dart",
+        "Java"
     ],
     programmingHighlights: [
         {
@@ -72,7 +78,7 @@ const profileConfig = {
                 en: "A bilingual personal portfolio that showcases my design work with a dynamic gallery, theme switching, and responsive browsing."
             },
             stack: ["HTML", "CSS", "JavaScript", "Python"],
-            repoUrl: "",
+            repoUrl: "https://github.com/osamasanad2/osama-sanad-portfolio",
             liveUrl: ""
         },
         {
@@ -90,17 +96,16 @@ const profileConfig = {
         },
         {
             name: {
-                ar: "أضف مشروعك الجامعي القادم",
-                en: "Add Your Next University Project"
+                ar: "تطبيق إبراهيم الإسلامي",
+                en: "Ibrahim Islamic App"
             },
             description: {
-                ar: "استبدل هذه البطاقة بمشروع حقيقي من الجامعة أو مشروع شخصي، ثم أضف الوصف والتقنيات ورابط GitHub.",
-                en: "Replace this card with a real university or personal project, then add its description, technologies, and GitHub link."
+                ar: "تطبيق إسلامي شامل للهواتف الذكية يضم القرآن الكريم، مواقيت الصلاة، الأذكار، وغيرها من الخدمات باستخدام تقنيات حديثة.",
+                en: "A comprehensive mobile Islamic application featuring the Holy Quran, prayer times, dhikr, and more using modern technologies."
             },
-            stack: ["C++", "Algorithms", "SQL"],
-            repoUrl: "",
-            liveUrl: "",
-            placeholder: true
+            stack: ["Flutter", "Dart", "Riverpod", "Firebase", "Hive"],
+            repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app.git",
+            liveUrl: ""
         }
     ]
 };
