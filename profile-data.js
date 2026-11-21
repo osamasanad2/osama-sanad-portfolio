@@ -4,107 +4,233 @@ const profileConfig = {
     linkedinUrl: "https://www.linkedin.com/in/osama-sanad-29702136b/?skipRedirect=true",
     linkedinLabel: "Osama Sanad",
     heroSkills: [
-        "Revit",
-        "AutoCAD",
-        "Lumion",
-        "UI/UX",
-        "Graphic Design",
-        "Python",
-        "JavaScript",
-        "Flutter",
-        "Dart",
-        "Java",
-        "Problem Solving",
-        "Git & GitHub"
+        "Full-Stack Development",
+        "Web & Mobile Applications",
+        "Computer Science",
+        "AI & Cybersecurity Interests",
+        "Engineering Design"
     ],
-    technicalSkills: [
-        "Python",
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-        "Git",
-        "GitHub",
-        "OOP",
-        "Problem Solving",
-        "Responsive Web Design",
-        "Data Structures",
-        "Flutter",
-        "Dart",
-        "Java"
+    skillCategories: [
+        {
+            title: "Programming Languages",
+            description: "Languages I use in coursework and projects, with experience that varies by language.",
+            skills: [
+                { name: "JavaScript", level: "project" },
+                { name: "Python", level: "project" },
+                { name: "Dart", level: "project" },
+                { name: "Java", level: "foundational" },
+                { name: "Object-Oriented Programming", level: "foundational" },
+                { name: "Problem Solving", level: "working" },
+                { name: "Git & GitHub", level: "project" }
+            ]
+        },
+        {
+            title: "Web Development",
+            description: "Frontend and backend technologies I am learning and applying across web projects.",
+            skills: [
+                { name: "HTML & CSS", level: "project" },
+                { name: "React", level: "working" },
+                { name: "Angular", level: "working" },
+                { name: "Node.js", level: "working" },
+                { name: "Express.js", level: "working" },
+                { name: "Django", level: "working" },
+                { name: "Laravel", level: "working" },
+                { name: "Tailwind CSS", level: "working" }
+            ]
+        },
+        {
+            title: "Mobile Development",
+            description: "Mobile application development through Flutter projects and continued exploration of native and cross-platform tools.",
+            skills: [
+                { name: "Flutter", level: "project" },
+                { name: "Dart", level: "project" },
+                { name: "Android Development", level: "project" },
+                { name: "React Native", level: "working" },
+                { name: "Cross-Platform App Development", level: "working" }
+            ]
+        },
+        {
+            title: "Networking & Cybersecurity",
+            description: "Foundational knowledge developed through computer science studies and hands-on practice with networking tools.",
+            skills: [
+                { name: "Computer Networking", level: "foundational" },
+                { name: "Networking Fundamentals", level: "foundational" },
+                { name: "Cisco Packet Tracer", level: "foundational" },
+                { name: "Cybersecurity Fundamentals", level: "foundational" },
+                { name: "Network Security Concepts", level: "foundational" },
+                { name: "Linux", level: "foundational" },
+                { name: "Linux Terminal", level: "foundational" }
+            ]
+        },
+        {
+            title: "Artificial Intelligence",
+            description: "An emerging area of study, focused on understanding AI fundamentals and how AI can support useful software.",
+            skills: [
+                { name: "Artificial Intelligence Fundamentals", level: "foundational" },
+                { name: "Machine Learning Fundamentals", level: "foundational" },
+                { name: "AI Technologies", level: "foundational" },
+                { name: "Intelligent Software Applications", level: "foundational" },
+                { name: "AI-Powered Application Development", level: "foundational" }
+            ]
+        },
+        {
+            title: "Engineering & Technical Design",
+            description: "A practical design background that brings spatial thinking and visual communication to technical work.",
+            skills: [
+                { name: "Revit", level: "project" },
+                { name: "AutoCAD", level: "project" },
+                { name: "Lumion", level: "project" },
+                { name: "3D Visualization", level: "project" },
+                { name: "Architectural Visualization", level: "project" },
+                { name: "Technical Design", level: "project" }
+            ]
+        },
+        {
+            title: "Creative & Professional",
+            description: "Design, collaboration, and problem-solving skills developed through creative and software projects.",
+            skills: [
+                { name: "UI/UX Design", level: "project" },
+                { name: "Graphic Design", level: "project" },
+                { name: "Digital Product Design", level: "working" }
+            ]
+        }
+    ],
+    learningGoals: [
+        "Software Engineering",
+        "Software Design Principles",
+        "Software Architecture",
+        "Design Patterns",
+        "Software Testing",
+        "Requirements Analysis",
+        "Agile Methodologies",
+        "Big Data",
+        "Machine Learning",
+        "AI Security",
+        "Adversarial Machine Learning",
+        "Privacy-Preserving Machine Learning",
+        "Large Language Model Security",
+        "Intelligent Cyber Defense"
     ],
     programmingHighlights: [
         {
             icon: "fas fa-laptop-code",
-            title: {
-                ar: "طالب علوم حاسوب",
-                en: "Computer Science Student"
-            },
-            text: {
-                ar: "أجمع بين الدراسة الأكاديمية والتطبيق العملي عبر بناء مشاريع صغيرة وتطوير أدوات تخدمني في العمل.",
-                en: "I combine academic learning with hands-on practice by building small projects and useful tools."
-            }
+            title: "Computer Science Student",
+            text: "Building a strong foundation through academic study and practical software projects."
         },
         {
             icon: "fas fa-code-branch",
-            title: {
-                ar: "مسار تقني متدرج",
-                en: "Growing Technical Path"
-            },
-            text: {
-                ar: "أطوّر موقعي وأعمالي البرمجية باستمرار لأعرض تقدمي الحقيقي في الويب والبرمجة.",
-                en: "I keep improving my portfolio and coding work to show real progress in web development and programming."
-            }
+            title: "Engineering Mindset",
+            text: "Approaching problems by understanding the need, exploring options, and improving through iteration."
         },
         {
-            icon: "fas fa-gears",
-            title: {
-                ar: "حلول عملية",
-                en: "Practical Solutions"
-            },
-            text: {
-                ar: "أهتم ببناء واجهات واضحة، وأتمتة المهام المتكررة، وتحويل الأفكار إلى صفحات وأدوات قابلة للاستخدام.",
-                en: "I focus on clear interfaces, automating repetitive tasks, and turning ideas into usable pages and tools."
-            }
+            icon: "fas fa-drafting-compass",
+            title: "Technology Meets Design",
+            text: "Combining software development with an established interest in architecture and visual communication."
+        },
+        {
+            icon: "fas fa-shield-halved",
+            title: "AI & Cybersecurity",
+            text: "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected."
         }
+    ],
+    experience: [
+        {
+            title: "Independent Software Projects",
+            description: "Hands-on development across web and mobile applications, including a personal portfolio, a Python gallery-data utility, and application projects linked below.",
+            type: "Project-based"
+        },
+        {
+            title: "Engineering & Visual Design",
+            description: "Practical work and portfolio experience in architectural design, technical drawings, interior visualization, and graphic design.",
+            type: "Design practice"
+        },
+        {
+            title: "Sanad Tech",
+            description: "Founder of an initiative bringing together technology, engineering, and design. The Sanad Tech Platform project is included in the portfolio.",
+            type: "Technology initiative"
+        }
+    ],
+    interests: [
+        "Software Engineering",
+        "Web Applications",
+        "Mobile Application Development",
+        "Artificial Intelligence",
+        "AI for Cybersecurity",
+        "Cybersecurity for AI Systems",
+        "Intelligent Cyber Defense",
+        "AI and Cybersecurity Research",
+        "Computer Networking",
+        "Cybersecurity",
+        "Engineering Technology"
     ],
     programmingProjects: [
         {
-            name: {
-                ar: "موقع أعمال شخصي تفاعلي",
-                en: "Interactive Portfolio Website"
-            },
-            description: {
-                ar: "موقع شخصي ثنائي اللغة يعرض أعمالي في التصميم مع معرض ديناميكي، دعم للثيم، وتجربة تصفح متجاوبة.",
-                en: "A bilingual personal portfolio that showcases my design work with a dynamic gallery, theme switching, and responsive browsing."
-            },
+            name: "Personal Portfolio Website",
+            overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
+            problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
+            features: [
+                "Filterable gallery for visual work",
+                "Responsive layouts",
+                "Light and dark themes"
+            ],
+            contribution: "Designed and built the portfolio, including its interactive gallery and content presentation.",
             stack: ["HTML", "CSS", "JavaScript", "Python"],
             repoUrl: "https://github.com/osamasanad2/osama-sanad-portfolio",
             liveUrl: ""
         },
         {
-            name: {
-                ar: "أداة توليد بيانات المعرض",
-                en: "Gallery Data Generator"
-            },
-            description: {
-                ar: "سكريبت Python يفحص مجلدات المشروع ويولّد ملف البيانات المستخدم لعرض الصور والفيديوهات والملفات داخل الموقع.",
-                en: "A Python script that scans the project folders and generates the data file used to display images, videos, and documents on the website."
-            },
-            stack: ["Python", "Automation", "JSON"],
+            name: "Gallery Data Generator",
+            overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
+            problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
+            features: [
+                "Scans gallery asset folders",
+                "Generates data for images, videos, and documents"
+            ],
+            contribution: "Created the Python utility that builds the gallery data file.",
+            stack: ["Python", "Automation", "JavaScript"],
             repoUrl: "",
             liveUrl: ""
         },
         {
-            name: {
-                ar: "تطبيق إبراهيم الإسلامي",
-                en: "Ibrahim Islamic App"
-            },
-            description: {
-                ar: "تطبيق إسلامي شامل للهواتف الذكية يضم القرآن الكريم، مواقيت الصلاة، الأذكار، وغيرها من الخدمات باستخدام تقنيات حديثة.",
-                en: "A comprehensive mobile Islamic application featuring the Holy Quran, prayer times, dhikr, and more using modern technologies."
-            },
-            stack: ["Flutter", "Dart", "Riverpod", "Firebase", "Hive"],
-            repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app.git",
+            name: "Sanad Islamic App",
+            overview: "An Android application project centered on daily Islamic practices and prayer information.",
+            problem: "Brings commonly used daily worship features together in one mobile application.",
+            features: [
+                "Morning and evening adhkar, daily wird, and tasbeeh",
+                "Prayer times and adhan notifications",
+                "Duas and reminders"
+            ],
+            contribution: "Individual responsibilities and implemented modules are to be documented.",
+            stack: ["Kotlin", "Android Jetpack", "MVVM", "Room"],
+            repoUrl: "https://github.com/osamasanad2/Sanad_islamic_app",
+            liveUrl: ""
+        },
+        {
+            name: "Sanad Tech Platform",
+            overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
+            problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
+            features: [
+                "Interactive portfolio gallery",
+                "Service detail views",
+                "WhatsApp integration"
+            ],
+            contribution: "Specific design and development responsibilities are to be documented.",
+            stack: ["HTML", "CSS", "JavaScript", "GSAP"],
+            repoUrl: "https://github.com/osamasanad2/SanadTech_platform",
+            liveUrl: ""
+        },
+        {
+            name: "Ibrahim Islamic App",
+            overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
+            problem: "Offers a range of everyday Islamic resources within one mobile experience.",
+            features: [
+                "Prayer times, Quran reading, audio, and tafsir",
+                "Azkar, tasbeeh, duas, and qibla tools",
+                "Additional tools including zakat calculation and a Hijri calendar"
+            ],
+            contribution: "Specific responsibilities and personally implemented features are to be documented.",
+            stack: ["Flutter", "Dart", "Firebase", "Google Maps", "Gemini AI", "Hive", "Riverpod"],
+            repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app",
             liveUrl: ""
         }
     ]

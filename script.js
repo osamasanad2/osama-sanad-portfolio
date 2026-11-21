@@ -5,105 +5,357 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightboxContent = document.getElementById('lightboxContent');
     const lightboxCaption = document.getElementById('lightboxCaption');
     const lightboxClose = document.getElementById('lightboxClose');
-    const langToggle = document.getElementById('langToggle');
     const themeToggle = document.getElementById('themeToggle');
     const profileSkills = document.getElementById('profileSkills');
-    const technicalSkills = document.getElementById('technicalSkills');
+    const skillCategories = document.getElementById('skillCategories');
+    const learningGoals = document.getElementById('learningGoals');
     const programmingHighlights = document.getElementById('programmingHighlights');
     const programmingProjects = document.getElementById('programmingProjects');
+    const experienceItems = document.getElementById('experienceItems');
+    const professionalInterests = document.getElementById('professionalInterests');
     const githubCard = document.getElementById('githubCard');
     const githubContact = document.getElementById('githubContact');
     const githubContactText = document.getElementById('githubContactText');
     const linkedinContact = document.getElementById('linkedinContact');
     const linkedinContactText = document.getElementById('linkedinContactText');
-    const metaDescription = document.querySelector('meta[name="description"]');
+    const langToggle = document.getElementById('langToggle');
 
     const translations = {
-        ar: {
-            title: "معرض أعمالي | Portfolio",
-            meta_description: "معرض أعمالي في مجالات الديكور، الواجهات، الجرافيك، المخططات، وتجربة المستخدم، مع قسم مخصص لمهاراتي البرمجية.",
-            name: "أسامة صالح سند",
-            profile_title: "مهندس برمجيات | مصمم معماري وجرافيك",
-            summary: "طالب علوم حاسوب بخلفية قوية في التصميم المعماري والتصوير الداخلي (Revit, AutoCAD, Lumion)، إلى جانب اهتمام عملي بالبرمجة وتطوير الواجهات وحل المشكلات.",
-            location: "الجيزة، مصر",
-            view_cv: "عرض السيرة الذاتية",
-            explore_programming: "استكشف البرمجة",
-            explore_portfolio: "تصفح المعرض",
-            programming_eyebrow: "علوم الحاسوب والبرمجة",
-            programming_heading: "الجانب البرمجي في مساري",
-            programming_description: "بجانب التصميم، أعمل على تطوير نفسي في البرمجة وبناء المشاريع العملية، مع اهتمام خاص بـ Python وتطوير الواجهات وحل المشكلات.",
-            focus_title: "كيف أقدّم نفسي كمبرمج",
-            focus_description: "هذا القسم يوضح للزائر أن لديك مسارًا تقنيًا واضحًا بجانب أعمال التصميم.",
-            technical_skills_title: "مهاراتي البرمجية",
-            technical_skills_description: "عدّل هذه المهارات بما يتوافق مع ما درسته فعلًا وما أنجزته في مشاريعك.",
-            projects_heading: "مشاريع برمجية",
-            projects_description: "أضف هنا مشاريع الجامعة أو المشاريع الشخصية مع رابط GitHub لكل مشروع.",
-            github_ready: "جاهز للنشر",
-            github_missing: "أضف رابطك",
-            github_card_title: "حساب GitHub",
-            github_card_description: "إضافة حساب GitHub تعطي الزائر دليلًا مباشرًا على مشاريعك البرمجية وتقدمك التقني.",
-            github_cta: "فتح GitHub",
-            github_setup_note: "عدّل ملف profile-data.js وأضف رابط حسابك في githubUrl واسم المستخدم في githubLabel.",
-            project_repo: "مستودع GitHub",
-            project_live: "عرض المشروع",
-            project_placeholder: "هذه بطاقة مؤقتة. استبدلها بمشروع حقيقي من دراستك أو تدريبك.",
-            project_repo_hint: "أضف رابط المشروع بعد رفعه على GitHub.",
-            stack_label: "التقنيات",
-            gallery_eyebrow: "معرض الأعمال البصرية",
-            gallery_heading: "معرض الأعمال",
-            gallery_description: "نماذج من أعمالي في التصميم الداخلي والواجهات والجرافيك وتجربة المستخدم والمخططات.",
-            filter_all: "الكل",
-            filter_decor: "ديكور",
-            filter_facad: "واجهات",
-            filter_graphic: "جرافيك",
-            filter_plan: "مخططات",
-            filter_uiux: "تجربة المستخدم",
-            filter_villa: "فلل",
-            empty_state: "لا يوجد أعمال في هذا القسم حالياً.",
-            error_state: "خطأ في تحميل البيانات. تأكد من تشغيل سكريبت generate_data.py"
-        },
         en: {
-            title: "My Portfolio",
-            meta_description: "My portfolio across decor, facades, graphic design, plans, UI/UX, with a dedicated programming section.",
+            title: "Osama Saleh Sanad | Software Developer",
+            keywords: "Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design",
+            locale: "en_US",
+            professional_focus: "Professional focus areas",
+            brand_home_aria: "Osama Saleh Sanad home",
+            meta_description: "Osama Saleh Sanad is a software developer and University of the People computer science student exploring web and mobile applications, AI-driven cybersecurity, and intelligent cyber defense.",
+            og_description: "Software developer and University of the People computer science student exploring how artificial intelligence and cybersecurity can strengthen each other.",
+            twitter_description: "Connecting software development, artificial intelligence, and cybersecurity through a long-term academic and technical journey.",
             name: "Osama Saleh Sanad",
-            profile_title: "Software Engineer | Architectural & Graphic Designer",
-            summary: "A computer science student with a strong background in architectural design and visualization (Revit, AutoCAD, Lumion), alongside hands-on interest in programming, interface development, and problem solving.",
-            location: "Giza, Egypt",
+            profile_title: "Software Engineer | AI & Cybersecurity Interests | Architectural & Graphic Designer",
+            summary: "I build software to understand how things work—and how they can work better. As a computer science student, I am developing my software foundations while exploring how artificial intelligence and cybersecurity can shape safer, more capable applications.",
+            location: "Sana'a, Yemen",
             view_cv: "View CV",
-            explore_programming: "Explore Programming",
-            explore_portfolio: "Browse Portfolio",
-            programming_eyebrow: "Computer Science & Programming",
-            programming_heading: "My Programming Side",
-            programming_description: "Alongside design, I am actively building my programming skills through practical projects, with a special interest in Python, frontend development, and problem solving.",
-            focus_title: "How I Present Myself as a Programmer",
-            focus_description: "This section makes it clear that I have a real technical path alongside my design work.",
-            technical_skills_title: "Technical Skills",
-            technical_skills_description: "Edit these skills so they match what you have truly studied and built.",
-            projects_heading: "Programming Projects",
-            projects_description: "Show your university work or personal projects here, ideally with a GitHub link for each one.",
-            github_ready: "Ready to Share",
-            github_missing: "Add Your Link",
-            github_card_title: "GitHub Profile",
-            github_card_description: "A GitHub profile gives visitors direct proof of your coding projects and technical growth.",
-            github_cta: "Open GitHub",
-            github_setup_note: "Edit profile-data.js and add your account URL in githubUrl and your username in githubLabel.",
-            project_repo: "GitHub Repo",
-            project_live: "Live Preview",
-            project_placeholder: "This is a temporary card. Replace it with a real university or training project.",
-            project_repo_hint: "Add the project link after publishing it to GitHub.",
-            stack_label: "Stack",
-            gallery_eyebrow: "Visual Work Showcase",
-            gallery_heading: "Portfolio Gallery",
-            gallery_description: "Selected work in interior design, facades, graphic design, UI/UX, and technical plans.",
+            explore_projects: "Explore Projects",
+            research_cta: "Explore My Research Direction",
+            hero_eyebrow: "Software Developer · Computer Science Student",
+            nav_about: "About",
+            nav_skills: "Skills",
+            nav_research: "AI & Security",
+            nav_sanad: "Sanad Tech",
+            nav_projects: "Projects",
+            nav_contact: "Contact",
+            nav_aria: "Main navigation",
+            about_eyebrow: "About",
+            about_heading: "A developer shaped by both code and design.",
+            about_intro: "I am Osama, a Computer Science student at the University of the People and a software developer building toward a career in software engineering. I explore web and mobile application development while strengthening my foundations in programming and computer systems.",
+            about_approach_heading: "How I approach the work",
+            about_approach: "I learn by turning concepts into working projects, breaking problems into smaller steps, and refining the result. My background in architectural design and visualization gives me an additional perspective on structure, usability, and communicating ideas clearly.",
+            about_ai_interest: "I am especially interested in the intersection of artificial intelligence and cybersecurity: how intelligent methods may help identify threats, and how AI applications themselves can be designed and protected responsibly. These are long-term learning and research interests, not areas in which I claim advanced expertise.",
+            research_eyebrow: "Academic & Technical Interest",
+            research_heading: "AI and cybersecurity—stronger in conversation.",
+            research_intro: "My long-term technical interest is the relationship between artificial intelligence and cybersecurity. I want to build sound foundations in both fields before pursuing deeper study and research.",
+            ai_for_security_heading: "AI for Cybersecurity",
+            ai_for_security: "Exploring how machine learning and data analysis could support threat and anomaly detection, network intrusion monitoring, malware classification, and security analysis.",
+            security_for_ai_heading: "Cybersecurity for AI",
+            security_for_ai: "Learning how to secure AI applications and models, including AI security, adversarial machine learning, privacy-preserving approaches, and large language model security.",
+            intelligent_defense_heading: "Intelligent Cyber Defense",
+            intelligent_defense: "Interested in how intelligent systems, automation, and careful analysis may help security teams identify, understand, and respond to threats.",
+            research_note: "These are areas I aim to explore through future coursework and research; they are not claims of advanced practical expertise.",
+            skills_eyebrow: "Technical Toolkit",
+            skills_heading: "Skills, with context.",
+            skills_intro: "A developing toolkit across software, mobile, networks, and design. Labels indicate the level of experience I can currently substantiate—not a claim of mastery.",
+            skill_levels_aria: "Skill experience levels",
+            roadmap_heading: "Current Learning Roadmap",
+            roadmap_intro: "Areas I plan to study more deeply as my computer science education progresses.",
+            experience_eyebrow: "Experience",
+            experience_heading: "Experience built through practice.",
+            experience_intro: "My current experience is represented by independent software projects, academic development, and practical engineering-design work.",
+            education_eyebrow: "Education",
+            education_heading: "Computer Science, in progress.",
+            education_program: "Computer Science",
+            education_status: "Undergraduate studies · In progress",
+            education_description: "Developing academic foundations in computing while extending my learning through independent projects and technical exploration.",
+            academic_eyebrow: "Future Academic Direction",
+            academic_heading: "Building toward deeper study.",
+            academic_intro: "My long-term ambition is to pursue postgraduate study, potentially at the master’s level, in a field connecting artificial intelligence and cybersecurity. I want to first strengthen my foundations in computer science, machine learning, and security.",
+            academic_ai_security: "Artificial Intelligence for Cybersecurity",
+            academic_secure_ai: "Cybersecurity for AI Systems",
+            academic_intelligent_defense: "Intelligent Cyber Defense",
+            academic_research: "AI & Cybersecurity Research",
+            academic_note: "This is a future academic goal, not a completed qualification or confirmed program of study.",
+            interests_eyebrow: "Areas of Interest",
+            interests_heading: "Questions I want to keep exploring.",
+            sanad_eyebrow: "Founder · Sanad Tech",
+            sanad_description: "Sanad Tech is my initiative bringing together technology, engineering, and design. It reflects my interest in creating a space where software development, digital engineering, emerging technologies, and creative problem-solving can meet.",
+            sanad_link: "View the Sanad Tech Platform",
+            projects_eyebrow: "Selected Work",
+            projects_heading: "Projects that make the learning tangible.",
+            projects_intro: "A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.",
+            gallery_filters_aria: "Filter visual portfolio",
+            gallery_aria: "Engineering and visual design portfolio",
+            contact_eyebrow: "Contact",
+            contact_heading: "Have a thoughtful project in mind?",
+            contact_description: "I welcome conversations about software development opportunities, AI-related projects, cybersecurity learning and research, engineering technology, and thoughtful product collaboration.",
+            contact_button: "Start a Conversation",
+            email: "Email",
+            footer_tagline: "Building thoughtfully. Learning continuously.",
+            close_preview: "Close preview",
+            switch_language: "Switch language",
+            theme_toggle: "Toggle color theme",
+            skill_level_project: "Used in projects",
+            skill_level_working: "Working knowledge",
+            skill_level_foundational: "Foundational knowledge",
             filter_all: "All",
-            filter_decor: "Decor",
+            filter_decor: "Interior Design",
             filter_facad: "Facades",
-            filter_graphic: "Graphic",
-            filter_plan: "Plans",
+            filter_graphic: "Graphic Design",
+            filter_plan: "Technical Plans",
             filter_uiux: "UI/UX",
             filter_villa: "Villas",
-            empty_state: "No works available in this section currently.",
-            error_state: "Error loading data. Make sure the generate_data.py script has run."
+            github_ready: "GitHub Profile",
+            github_missing: "GitHub Profile",
+            github_card_title: "Explore my code",
+            github_card_description: "Browse repositories and follow the projects behind my ongoing development practice.",
+            github_cta: "Visit GitHub",
+            github_setup_note: "My GitHub profile is the home for code and project updates.",
+            project_repo: "View Repository",
+            project_live: "Live Project",
+            project_repo_missing: "Repository link not provided",
+            project_live_missing: "Live demo not provided",
+            stack_label: "Technologies",
+            project_overview: "Overview",
+            project_problem: "Purpose",
+            project_features: "Key Features",
+            project_contribution: "My Contribution",
+            project_type: "Project",
+            empty_state: "No work is available in this section yet.",
+            error_state: "Error loading data. Make sure the generate_data.py script has run.",
+            content: {}
+        },
+        ar: {
+            title: "أسامة صالح سند | مطور برمجيات",
+            keywords: "أسامة صالح سند، مطور برمجيات، طالب علوم حاسوب، جامعة الشعب، هندسة البرمجيات، الذكاء الاصطناعي، الأمن السيبراني، أمن الذكاء الاصطناعي، تعلم الآلة، الدفاع السيبراني الذكي، تطوير الويب، تطوير تطبيقات الهواتف، Flutter، شبكات الحاسوب، تصميم واجهات وتجربة المستخدم",
+            locale: "ar_EG",
+            professional_focus: "مجالات التركيز المهني",
+            brand_home_aria: "الصفحة الرئيسية لأسامة صالح سند",
+            meta_description: "أسامة صالح سند مطور برمجيات وطالب علوم حاسوب في جامعة الشعب، يهتم بتطوير تطبيقات الويب والهواتف، والأمن السيبراني المعزز بالذكاء الاصطناعي والدفاع السيبراني الذكي.",
+            og_description: "مطور برمجيات وطالب علوم حاسوب في جامعة الشعب، يستكشف سبل التكامل بين الذكاء الاصطناعي والأمن السيبراني.",
+            twitter_description: "أجمع بين تطوير البرمجيات والذكاء الاصطناعي والأمن السيبراني ضمن مسار أكاديمي وتقني طويل الأمد.",
+            name: "أسامة صالح سند",
+            profile_title: "مهندس برمجيات | مهتم بالذكاء الاصطناعي والأمن السيبراني | مصمم معماري وجرافيك",
+            summary: "أطوّر البرمجيات لأفهم كيف تعمل وكيف يمكن تحسينها. بصفتي طالب علوم حاسوب، أبني أساسًا متينًا في تطوير البرمجيات، وأستكشف دور الذكاء الاصطناعي والأمن السيبراني في إنشاء تطبيقات أكثر أمانًا وكفاءة.",
+            location: "صنعاء، اليمن",
+            view_cv: "عرض السيرة الذاتية",
+            explore_projects: "استكشف مشاريعي",
+            research_cta: "تعرّف على اهتماماتي البحثية",
+            hero_eyebrow: "مطور برمجيات · طالب علوم حاسوب",
+            nav_about: "نبذة عني",
+            nav_skills: "المهارات",
+            nav_research: "الذكاء الاصطناعي والأمن",
+            nav_sanad: "Sanad Tech",
+            nav_projects: "المشاريع",
+            nav_contact: "تواصل معي",
+            nav_aria: "التنقل الرئيسي",
+            about_eyebrow: "نبذة عني",
+            about_heading: "مطور تصوغ خبرته البرمجة والتصميم معًا.",
+            about_intro: "أنا أسامة، طالب علوم حاسوب في جامعة الشعب ومطور برمجيات أعمل على بناء مساري المهني في هندسة البرمجيات. أستكشف تطوير تطبيقات الويب والهواتف، بالتوازي مع تعزيز أساسي في البرمجة وأنظمة الحاسوب.",
+            about_approach_heading: "كيف أتعامل مع العمل",
+            about_approach: "أتعلم بتحويل المفاهيم إلى مشاريع عملية، وتقسيم المشكلات إلى خطوات أصغر، ثم تحسين النتائج. وتمنحني خلفيتي في التصميم المعماري والتصور البصري منظورًا إضافيًا للبنية وسهولة الاستخدام ووضوح عرض الأفكار.",
+            about_ai_interest: "أهتم خصوصًا بالتقاطع بين الذكاء الاصطناعي والأمن السيبراني: كيف يمكن للأساليب الذكية أن تساعد في اكتشاف التهديدات، وكيف نصمم تطبيقات الذكاء الاصطناعي ونحميها بمسؤولية. هذه اهتمامات تعليمية وبحثية طويلة الأمد، وليست ادعاءً بخبرة متقدمة.",
+            research_eyebrow: "اهتمامات أكاديمية وتقنية",
+            research_heading: "الذكاء الاصطناعي والأمن السيبراني: مجالان يتكاملان.",
+            research_intro: "يتمثل اهتمامي التقني طويل الأمد في العلاقة بين الذكاء الاصطناعي والأمن السيبراني. أسعى إلى بناء أساس معرفي راسخ في المجالين قبل التعمق في الدراسة والبحث.",
+            ai_for_security_heading: "الذكاء الاصطناعي في الأمن السيبراني",
+            ai_for_security: "استكشاف دور تعلم الآلة وتحليل البيانات في دعم اكتشاف التهديدات والشذوذ، ومراقبة اختراق الشبكات، وتصنيف البرمجيات الخبيثة، والتحليل الأمني.",
+            security_for_ai_heading: "الأمن السيبراني للذكاء الاصطناعي",
+            security_for_ai: "التعلم حول تأمين تطبيقات ونماذج الذكاء الاصطناعي، بما يشمل أمن الذكاء الاصطناعي، وتعلم الآلة التنافسي، وحماية الخصوصية، وأمن النماذج اللغوية الكبيرة.",
+            intelligent_defense_heading: "الدفاع السيبراني الذكي",
+            intelligent_defense: "أهتم بكيفية مساعدة الأنظمة الذكية والأتمتة والتحليل الدقيق لفرق الأمن على اكتشاف التهديدات وفهمها والاستجابة لها.",
+            research_note: "أسعى إلى استكشاف هذه المجالات عبر مقررات وأبحاث مستقبلية؛ ولا أقدمها على أنها خبرة عملية متقدمة.",
+            skills_eyebrow: "أدواتي التقنية",
+            skills_heading: "مهاراتي في سياقها الصحيح.",
+            skills_intro: "مجموعة مهارات نامية في البرمجيات وتطبيقات الهواتف والشبكات والتصميم. توضّح التصنيفات مستوى الخبرة الذي أستطيع إثباته حاليًا، ولا تعني الإتقان.",
+            skill_levels_aria: "مستويات الخبرة بالمهارات",
+            skill_level_project: "استخدمتها في مشاريع",
+            skill_level_working: "معرفة عملية",
+            skill_level_foundational: "معرفة أساسية",
+            roadmap_heading: "مسار التعلم الحالي",
+            roadmap_intro: "مجالات أخطط للتعمق فيها مع تقدمي في دراسة علوم الحاسوب.",
+            experience_eyebrow: "الخبرة",
+            experience_heading: "خبرة تتشكل بالممارسة.",
+            experience_intro: "تتمثل خبرتي الحالية في مشاريع برمجية مستقلة، وتطور أكاديمي، وأعمال عملية في التصميم الهندسي.",
+            education_eyebrow: "التعليم",
+            education_heading: "علوم الحاسوب — قيد الدراسة.",
+            education_program: "علوم الحاسوب",
+            education_status: "دراسة جامعية · مستمرة",
+            education_description: "أبني أسسًا أكاديمية في الحوسبة وأوسّع تعلمي من خلال المشاريع المستقلة والاستكشاف التقني.",
+            academic_eyebrow: "التوجه الأكاديمي المستقبلي",
+            academic_heading: "خطوات نحو دراسة أعمق.",
+            academic_intro: "أطمح على المدى البعيد إلى متابعة الدراسات العليا، وربما على مستوى الماجستير، في مجال يجمع الذكاء الاصطناعي والأمن السيبراني. وأرغب أولًا في تعزيز أساسي في علوم الحاسوب وتعلم الآلة والأمن.",
+            academic_ai_security: "الذكاء الاصطناعي للأمن السيبراني",
+            academic_secure_ai: "الأمن السيبراني لأنظمة الذكاء الاصطناعي",
+            academic_intelligent_defense: "الدفاع السيبراني الذكي",
+            academic_research: "أبحاث الذكاء الاصطناعي والأمن السيبراني",
+            academic_note: "هذا هدف أكاديمي مستقبلي، وليس مؤهلًا حاصلًا عليه أو برنامجًا دراسيًا مؤكدًا.",
+            interests_eyebrow: "مجالات الاهتمام",
+            interests_heading: "أسئلة أواصل استكشافها.",
+            sanad_eyebrow: "مؤسس · Sanad Tech",
+            sanad_description: "Sanad Tech مبادرة تجمع التقنية والهندسة والتصميم. وتعكس اهتمامي بإنشاء مساحة تلتقي فيها البرمجيات والهندسة الرقمية والتقنيات الناشئة وحل المشكلات بأساليب إبداعية.",
+            sanad_link: "استكشف منصة Sanad Tech",
+            projects_eyebrow: "أعمال مختارة",
+            projects_heading: "مشاريع تحوّل التعلم إلى تطبيق.",
+            projects_intro: "مجموعة من مشاريع البرمجيات والتطبيقات. يوضح كل مشروع غايته ونطاقه الموثق، مع تمييز التفاصيل التي لا تزال بحاجة إلى استكمال.",
+            gallery_filters_aria: "تصفية معرض الأعمال البصرية",
+            gallery_aria: "معرض الهندسة والتصميم البصري",
+            filter_all: "الكل",
+            filter_decor: "التصميم الداخلي",
+            filter_facad: "الواجهات",
+            filter_graphic: "التصميم الجرافيكي",
+            filter_plan: "المخططات الفنية",
+            filter_uiux: "تصميم UI/UX",
+            filter_villa: "الفلل",
+            contact_eyebrow: "تواصل",
+            contact_heading: "هل لديك فكرة مشروع تستحق النقاش؟",
+            contact_description: "يسعدني الحديث عن فرص تطوير البرمجيات، ومشاريع الذكاء الاصطناعي، والتعلم والبحث في الأمن السيبراني، والتقنيات الهندسية، والتعاون في بناء منتجات مدروسة.",
+            contact_button: "ابدأ محادثة",
+            email: "البريد الإلكتروني",
+            footer_tagline: "أبني بعناية، وأتعلم باستمرار.",
+            close_preview: "إغلاق المعاينة",
+            switch_language: "Switch to English",
+            theme_toggle: "تبديل السمة اللونية",
+            github_ready: "حساب GitHub",
+            github_missing: "حساب GitHub",
+            github_card_title: "تصفّح شيفرتي",
+            github_card_description: "تصفّح المستودعات وتابع المشاريع التي توثق مسيرتي المستمرة في التطوير.",
+            github_cta: "زيارة GitHub",
+            github_setup_note: "أستخدم حساب GitHub لنشر الشيفرة وتحديثات المشاريع.",
+            project_repo: "عرض المستودع",
+            project_live: "عرض المشروع",
+            project_repo_missing: "لم يُضف رابط المستودع",
+            project_live_missing: "لم يُضف رابط للعرض المباشر",
+            stack_label: "التقنيات المستخدمة",
+            project_overview: "نبذة",
+            project_problem: "الهدف",
+            project_features: "الميزات الرئيسية",
+            project_contribution: "مساهمتي",
+            project_type: "مشروع",
+            empty_state: "لا توجد أعمال متاحة في هذا القسم حاليًا.",
+            error_state: "تعذر تحميل البيانات. تأكد من تشغيل generate_data.py.",
+            content: {
+                "Full-Stack Development": "تطوير متكامل للواجهات والخلفيات",
+                "Web & Mobile Applications": "تطبيقات الويب والهواتف",
+                "Computer Science": "علوم الحاسوب",
+                "AI & Cybersecurity Interests": "اهتمامات الذكاء الاصطناعي والأمن السيبراني",
+                "Engineering Design": "التصميم الهندسي",
+                "Programming Languages": "لغات البرمجة",
+                "Languages I use in coursework and projects, with experience that varies by language.": "لغات أستخدمها في الدراسة والمشاريع، مع تفاوت مستوى خبرتي في كل منها.",
+                "Web Development": "تطوير الويب",
+                "Frontend and backend technologies I am learning and applying across web projects.": "تقنيات الواجهات الأمامية والخلفية التي أتعلمها وأطبقها في مشاريع الويب.",
+                "Mobile Development": "تطوير تطبيقات الهواتف",
+                "Mobile application development through Flutter projects and continued exploration of native and cross-platform tools.": "تطوير تطبيقات الهواتف عبر مشاريع Flutter واستكشاف أدوات التطوير الأصلية ومتعددة المنصات.",
+                "Networking & Cybersecurity": "الشبكات والأمن السيبراني",
+                "Foundational knowledge developed through computer science studies and hands-on practice with networking tools.": "معرفة تأسيسية أطورها عبر دراسة علوم الحاسوب والتطبيق العملي باستخدام أدوات الشبكات.",
+                "Artificial Intelligence": "الذكاء الاصطناعي",
+                "An emerging area of study, focused on understanding AI fundamentals and how AI can support useful software.": "مجال أتعلمه، مع التركيز على أساسيات الذكاء الاصطناعي وكيفية توظيفه في برمجيات مفيدة.",
+                "Engineering & Technical Design": "التصميم الهندسي والتقني",
+                "A practical design background that brings spatial thinking and visual communication to technical work.": "خلفية عملية في التصميم تضيف التفكير المكاني والتواصل البصري إلى العمل التقني.",
+                "Creative & Professional": "المهارات الإبداعية والمهنية",
+                "Design, collaboration, and problem-solving skills developed through creative and software projects.": "مهارات التصميم والتعاون وحل المشكلات التي طورتها عبر مشاريع إبداعية وبرمجية.",
+                "Object-Oriented Programming": "البرمجة كائنية التوجه",
+                "Problem Solving": "حل المشكلات",
+                "Android Development": "تطوير تطبيقات Android",
+                "Cross-Platform App Development": "تطوير التطبيقات متعددة المنصات",
+                "UI/UX Design": "تصميم واجهات وتجربة المستخدم",
+                "Graphic Design": "التصميم الجرافيكي",
+                "Cybersecurity": "الأمن السيبراني",
+                "Artificial Intelligence": "الذكاء الاصطناعي",
+                "AI Technologies": "تقنيات الذكاء الاصطناعي",
+                "Engineering Technology": "التقنيات الهندسية",
+                "Git & GitHub": "Git وGitHub",
+                "Computer Networking": "شبكات الحاسوب",
+                "Networking Fundamentals": "أساسيات الشبكات",
+                "Cybersecurity Fundamentals": "أساسيات الأمن السيبراني",
+                "Network Security Concepts": "مفاهيم أمن الشبكات",
+                "Linux Terminal": "سطر أوامر Linux",
+                "Artificial Intelligence Fundamentals": "أساسيات الذكاء الاصطناعي",
+                "Machine Learning Fundamentals": "أساسيات تعلم الآلة",
+                "Intelligent Software Applications": "التطبيقات البرمجية الذكية",
+                "AI-Powered Application Development": "تطوير تطبيقات مدعومة بالذكاء الاصطناعي",
+                "3D Visualization": "التصور ثلاثي الأبعاد",
+                "Architectural Visualization": "التصور المعماري",
+                "Technical Design": "التصميم التقني",
+                "Digital Product Design": "تصميم المنتجات الرقمية",
+                "Software Engineering": "هندسة البرمجيات",
+                "Software Design Principles": "مبادئ تصميم البرمجيات",
+                "Software Architecture": "معمارية البرمجيات",
+                "Design Patterns": "أنماط التصميم",
+                "Software Testing": "اختبار البرمجيات",
+                "Requirements Analysis": "تحليل المتطلبات",
+                "Agile Methodologies": "منهجيات أجايل",
+                "Big Data": "البيانات الضخمة",
+                "Machine Learning": "تعلم الآلة",
+                "AI Security": "أمن الذكاء الاصطناعي",
+                "Adversarial Machine Learning": "تعلم الآلة التنافسي",
+                "Privacy-Preserving Machine Learning": "تعلم الآلة المحافظ على الخصوصية",
+                "Large Language Model Security": "أمن النماذج اللغوية الكبيرة",
+                "Intelligent Cyber Defense": "الدفاع السيبراني الذكي",
+                "Computer Science Student": "طالب علوم حاسوب",
+                "Building a strong foundation through academic study and practical software projects.": "أبني أساسًا معرفيًا متينًا عبر الدراسة الأكاديمية والمشاريع البرمجية العملية.",
+                "Engineering Mindset": "عقلية هندسية",
+                "Approaching problems by understanding the need, exploring options, and improving through iteration.": "أتعامل مع المشكلات بفهم الحاجة، واستكشاف الحلول، وتحسين النتائج بصورة متتابعة.",
+                "Technology Meets Design": "التقنية تلتقي بالتصميم",
+                "Combining software development with an established interest in architecture and visual communication.": "أجمع بين تطوير البرمجيات واهتمامي بالعمارة والتواصل البصري.",
+                "AI & Cybersecurity": "الذكاء الاصطناعي والأمن السيبراني",
+                "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected.": "اهتمام أكاديمي طويل الأمد بكيفية تعزيز الأنظمة الذكية للأمن، وكيفية حماية أنظمة الذكاء الاصطناعي.",
+                "Independent Software Projects": "مشاريع برمجية مستقلة",
+                "Hands-on development across web and mobile applications, including a personal portfolio, a Python gallery-data utility, and application projects linked below.": "تطوير عملي لتطبيقات الويب والهواتف، يشمل معرضًا شخصيًا وأداة Python لبيانات المعرض ومشاريع التطبيقات المعروضة أدناه.",
+                "Project-based": "مشاريع تطبيقية",
+                "Engineering & Visual Design": "الهندسة والتصميم البصري",
+                "Practical work and portfolio experience in architectural design, technical drawings, interior visualization, and graphic design.": "خبرة عملية وأعمال في التصميم المعماري والمخططات الفنية والتصور الداخلي والتصميم الجرافيكي.",
+                "Design practice": "ممارسة التصميم",
+                "Sanad Tech": "Sanad Tech",
+                "Founder of an initiative bringing together technology, engineering, and design. The Sanad Tech Platform project is included in the portfolio.": "مؤسس مبادرة تجمع التقنية والهندسة والتصميم. يتضمن المعرض مشروع منصة Sanad Tech.",
+                "Technology initiative": "مبادرة تقنية",
+                "Web Applications": "تطبيقات الويب",
+                "Mobile Application Development": "تطوير تطبيقات الهواتف",
+                "AI for Cybersecurity": "الذكاء الاصطناعي للأمن السيبراني",
+                "Cybersecurity for AI Systems": "الأمن السيبراني لأنظمة الذكاء الاصطناعي",
+                "AI and Cybersecurity Research": "أبحاث الذكاء الاصطناعي والأمن السيبراني",
+                "Personal Portfolio Website": "الموقع الشخصي للأعمال",
+                "A personal website bringing together software projects, professional direction, and a visual design portfolio.": "موقع شخصي يجمع المشاريع البرمجية والتوجه المهني ومعرض أعمال التصميم البصري.",
+                "Technical work and engineering design need a clear, accessible place to be presented together.": "تحتاج الأعمال التقنية والتصميم الهندسي إلى مساحة واضحة وسهلة الوصول لعرضها معًا.",
+                "Filterable gallery for visual work": "معرض قابل للتصفية للأعمال البصرية",
+                "Responsive layouts": "تصميمات متجاوبة مع مختلف الشاشات",
+                "Light and dark themes": "سمتان فاتحة وداكنة",
+                "Designed and built the portfolio, including its interactive gallery and content presentation.": "صممت ونفذت الموقع، بما في ذلك المعرض التفاعلي وطريقة عرض المحتوى.",
+                "Gallery Data Generator": "مولّد بيانات المعرض",
+                "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.": "أداة Python تفحص مجلدات المشاريع وتنشئ بيانات JavaScript المستخدمة في معرض الموقع.",
+                "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.": "يصبح تحديث قائمة المعرض يدويًا متكررًا عند إضافة الصور ومقاطع الفيديو والمستندات.",
+                "Scans gallery asset folders": "تفحص مجلدات ملفات المعرض",
+                "Generates data for images, videos, and documents": "تنشئ بيانات الصور ومقاطع الفيديو والمستندات",
+                "Created the Python utility that builds the gallery data file.": "أنشأت أداة Python التي تولّد ملف بيانات المعرض.",
+                "Sanad Islamic App": "تطبيق سند الإسلامي",
+                "An Android application project centered on daily Islamic practices and prayer information.": "مشروع تطبيق Android يركز على العبادات اليومية ومعلومات الصلاة.",
+                "Brings commonly used daily worship features together in one mobile application.": "يجمع ميزات شائعة للعبادة اليومية في تطبيق واحد للهواتف.",
+                "Morning and evening adhkar, daily wird, and tasbeeh": "أذكار الصباح والمساء والورد اليومي والتسبيح",
+                "Prayer times and adhan notifications": "مواقيت الصلاة وتنبيهات الأذان",
+                "Duas and reminders": "الأدعية والتذكيرات",
+                "Individual responsibilities and implemented modules are to be documented.": "سيُضاف لاحقًا توثيق المسؤوليات الفردية والوحدات المنفذة.",
+                "Sanad Tech Platform": "منصة Sanad Tech",
+                "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.": "موقع ثنائي اللغة لمنصة Sanad Tech يعرض خدمات التقنية والهندسة والتصميم.",
+                "Provides a central online presence for the platform and a way to explore its services and creative work.": "يوفر حضورًا إلكترونيًا موحدًا للمنصة ومساحة لاستكشاف خدماتها وأعمالها الإبداعية.",
+                "Interactive portfolio gallery": "معرض أعمال تفاعلي",
+                "Service detail views": "صفحات تفصيلية للخدمات",
+                "WhatsApp integration": "تكامل مع WhatsApp",
+                "Specific design and development responsibilities are to be documented.": "سيُضاف لاحقًا توثيق مسؤوليات التصميم والتطوير المحددة.",
+                "Ibrahim Islamic App": "تطبيق إبراهيم الإسلامي",
+                "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.": "مشروع تطبيق Flutter يجمع أدوات القرآن والصلاة والعبادات وخدمات المجتمع.",
+                "Offers a range of everyday Islamic resources within one mobile experience.": "يوفر مجموعة من الموارد الإسلامية اليومية ضمن تجربة واحدة للهواتف.",
+                "Prayer times, Quran reading, audio, and tafsir": "مواقيت الصلاة وقراءة القرآن والاستماع إليه والتفسير",
+                "Azkar, tasbeeh, duas, and qibla tools": "الأذكار والتسبيح والأدعية وأدوات القبلة",
+                "Additional tools including zakat calculation and a Hijri calendar": "أدوات إضافية تشمل حساب الزكاة والتقويم الهجري",
+                "Specific responsibilities and personally implemented features are to be documented.": "سيُضاف لاحقًا توثيق المسؤوليات والميزات التي نُفذت شخصيًا."
+            }
         }
     };
 
@@ -113,18 +365,26 @@ document.addEventListener('DOMContentLoaded', () => {
         linkedinUrl: "",
         linkedinLabel: "",
         heroSkills: ["Python", "JavaScript", "HTML", "CSS", "Git", "GitHub"],
-        technicalSkills: ["Python", "JavaScript", "HTML5", "CSS3", "Git", "Problem Solving"],
+        skillCategories: [],
+        learningGoals: [],
         programmingHighlights: [],
+        experience: [],
+        interests: [],
         programmingProjects: []
     };
 
     const siteConfig = typeof profileConfig !== 'undefined' ? profileConfig : defaultProfileConfig;
-    let currentLang = localStorage.getItem('lang') || 'ar';
+    const supportedLanguages = ['en', 'ar'];
+    let currentLang = supportedLanguages.includes(localStorage.getItem('language'))
+        ? localStorage.getItem('language')
+        : 'en';
     let currentFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
 
     function getLocalizedText(value) {
         if (typeof value === 'string') {
-            return value;
+            return currentLang === 'ar'
+                ? (translations.ar.content[value] || value)
+                : value;
         }
 
         if (!value || typeof value !== 'object') {
@@ -136,6 +396,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function getCategoryName(category) {
         return translations[currentLang][`filter_${category}`] || category;
+    }
+
+    function getGalleryTitle(item) {
+        const categoryItems = typeof portfolioData === 'undefined'
+            ? []
+            : portfolioData.filter((entry) => entry.category === item.category);
+        const itemNumber = categoryItems.findIndex((entry) => entry.id === item.id) + 1;
+        const formattedNumber = String(itemNumber > 0 ? itemNumber : 1).padStart(2, '0');
+
+        return `${getCategoryName(item.category)} — ${formattedNumber}`;
     }
 
     function getGithubLabel() {
@@ -166,20 +436,50 @@ document.addEventListener('DOMContentLoaded', () => {
         const skills = Array.isArray(siteConfig.heroSkills) ? siteConfig.heroSkills : [];
 
         profileSkills.innerHTML = skills
-            .map((skill) => `<span class="skill-tag">${skill}</span>`)
+            .map((skill) => `<span class="skill-tag">${getLocalizedText(skill)}</span>`)
             .join('');
     }
 
-    function renderTechnicalSkills() {
-        if (!technicalSkills) {
+    function renderSkillCategories() {
+        if (!skillCategories) {
             return;
         }
 
-        const skills = Array.isArray(siteConfig.technicalSkills) ? siteConfig.technicalSkills : [];
+        const categories = Array.isArray(siteConfig.skillCategories) ? siteConfig.skillCategories : [];
+        const levelLabels = {
+            project: translations[currentLang].skill_level_project,
+            working: translations[currentLang].skill_level_working,
+            foundational: translations[currentLang].skill_level_foundational
+        };
 
-        technicalSkills.innerHTML = skills
-            .map((skill) => `<span class="tech-skill-tag">${skill}</span>`)
+        skillCategories.innerHTML = categories
+            .map((category) => `
+                <article class="skill-category info-card reveal">
+                    <h3>${getLocalizedText(category.title)}</h3>
+                    <p>${getLocalizedText(category.description)}</p>
+                    <ul class="skill-category-list">
+                        ${category.skills.map((skill) => `
+                            <li>
+                                <span>${getLocalizedText(skill.name)}</span>
+                                <span class="skill-level ${skill.level}">${levelLabels[skill.level] || levelLabels.foundational}</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </article>
+            `)
             .join('');
+    }
+
+    function renderLearningGoals() {
+        if (!learningGoals) {
+            return;
+        }
+
+        const goals = Array.isArray(siteConfig.learningGoals) ? siteConfig.learningGoals : [];
+        learningGoals.innerHTML = goals
+            .map((goal) => `<span class="roadmap-tag">${getLocalizedText(goal)}</span>`)
+            .join('');
+        learningGoals.closest('.learning-goals')?.classList.toggle('hidden', goals.length === 0);
     }
 
     function renderProgrammingHighlights() {
@@ -200,6 +500,34 @@ document.addEventListener('DOMContentLoaded', () => {
             .join('');
     }
 
+    function renderExperience() {
+        if (!experienceItems) {
+            return;
+        }
+
+        const items = Array.isArray(siteConfig.experience) ? siteConfig.experience : [];
+        experienceItems.innerHTML = items
+            .map((item) => `
+                <article class="info-card experience-card reveal">
+                    <span class="project-badge">${getLocalizedText(item.type)}</span>
+                    <h3>${getLocalizedText(item.title)}</h3>
+                    <p>${getLocalizedText(item.description)}</p>
+                </article>
+            `)
+            .join('');
+    }
+
+    function renderInterests() {
+        if (!professionalInterests) {
+            return;
+        }
+
+        const interests = Array.isArray(siteConfig.interests) ? siteConfig.interests : [];
+        professionalInterests.innerHTML = interests
+            .map((interest) => `<span class="interest-chip">${getLocalizedText(interest)}</span>`)
+            .join('');
+    }
+
     function renderProgrammingProjects() {
         if (!programmingProjects) {
             return;
@@ -216,26 +544,36 @@ document.addEventListener('DOMContentLoaded', () => {
                 const liveLink = project.liveUrl
                     ? `<a href="${project.liveUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_live}</a>`
                     : '';
-                const projectNote = project.placeholder
-                    ? translations[currentLang].project_placeholder
-                    : translations[currentLang].project_repo_hint;
-
                 return `
-                    <article class="project-card ${project.placeholder ? 'project-card-placeholder' : ''}">
+                    <article class="project-card">
                         <div class="project-card-top">
-                            <h4>${getLocalizedText(project.name)}</h4>
-                            ${project.placeholder ? '<span class="project-badge">Draft</span>' : ''}
+                            <h3>${getLocalizedText(project.name)}</h3>
+                            <span class="project-badge">${translations[currentLang].project_type}</span>
                         </div>
-                        <p class="project-description">${getLocalizedText(project.description)}</p>
+                        <div class="project-detail">
+                            <h4>${translations[currentLang].project_overview}</h4>
+                            <p>${getLocalizedText(project.overview)}</p>
+                        </div>
+                        <div class="project-detail">
+                            <h4>${translations[currentLang].project_problem}</h4>
+                            <p>${getLocalizedText(project.problem)}</p>
+                        </div>
+                        <div class="project-detail">
+                            <h4>${translations[currentLang].project_features}</h4>
+                            <ul>${project.features.map((feature) => `<li>${getLocalizedText(feature)}</li>`).join('')}</ul>
+                        </div>
+                        <div class="project-detail">
+                            <h4>${translations[currentLang].project_contribution}</h4>
+                            <p>${getLocalizedText(project.contribution)}</p>
+                        </div>
                         <div class="project-stack-label">${translations[currentLang].stack_label}</div>
                         <div class="project-stack">
                             ${stack.map((item) => `<span class="stack-tag">${item}</span>`).join('')}
                         </div>
                         <div class="project-links">
-                            ${repoLink}
-                            ${liveLink}
+                            ${repoLink || `<span class="project-link-placeholder">${translations[currentLang].project_repo_missing}</span>`}
+                            ${liveLink || `<span class="project-link-placeholder">${translations[currentLang].project_live_missing}</span>`}
                         </div>
-                        ${!project.repoUrl || project.placeholder ? `<p class="project-note">${projectNote}</p>` : ''}
                     </article>
                 `;
             })
@@ -313,7 +651,7 @@ document.addEventListener('DOMContentLoaded', () => {
             let contentHTML = '';
 
             if (item.type === 'image') {
-                contentHTML = `<img src="${item.path}" alt="${item.name}" loading="lazy">`;
+                contentHTML = `<img src="${item.path}" alt="${getGalleryTitle(item)}" loading="lazy">`;
             } else if (item.type === 'video') {
                 contentHTML = `
                     <video src="${item.path}" muted loop playsinline></video>
@@ -328,7 +666,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     ${contentHTML}
                     <div class="item-overlay">
                         <span class="item-category" data-cat="${item.category}">${getCategoryName(item.category)}</span>
-                        <h3 class="item-title">${item.name}</h3>
+                        <h3 class="item-title">${getGalleryTitle(item)}</h3>
                     </div>
                 </div>
             `;
@@ -339,7 +677,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 itemElement.addEventListener('mouseleave', () => video.pause());
             }
 
-            itemElement.addEventListener('click', () => openLightbox(item));
+            itemElement.addEventListener('click', () => openLightbox(item, getGalleryTitle(item)));
             galleryGrid.appendChild(itemElement);
         });
     }
@@ -362,19 +700,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
         filterBtns.forEach((btn) => {
             btn.classList.toggle('active', btn.dataset.filter === filterValue);
+            btn.setAttribute('aria-pressed', String(btn.dataset.filter === filterValue));
         });
 
         renderCurrentGallery();
     }
 
-    function openLightbox(item) {
+    function openLightbox(item, displayName) {
         lightboxContent.innerHTML = '';
-        lightboxCaption.textContent = item.name;
+        lightboxCaption.textContent = displayName;
 
         if (item.type === 'image') {
             const img = document.createElement('img');
             img.src = item.path;
-            img.alt = item.name;
+            img.alt = displayName;
             lightboxContent.appendChild(img);
         } else if (item.type === 'video') {
             const video = document.createElement('video');
@@ -389,11 +728,17 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         lightbox.classList.add('active');
+        window.requestAnimationFrame(() => {
+            if (lightbox.classList.contains('active')) {
+                lightbox.classList.add('is-visible');
+            }
+        });
         document.body.style.overflow = 'hidden';
     }
 
     function closeLightbox() {
         lightbox.classList.remove('active');
+        lightbox.classList.remove('is-visible');
         document.body.style.overflow = '';
 
         setTimeout(() => {
@@ -431,33 +776,46 @@ document.addEventListener('DOMContentLoaded', () => {
         document.documentElement.lang = currentLang;
         document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
         document.title = translations[currentLang].title;
-        langToggle.textContent = currentLang === 'ar' ? 'EN' : 'عربي';
 
-        if (metaDescription) {
-            metaDescription.setAttribute('content', translations[currentLang].meta_description);
-        }
+        document.querySelectorAll('[data-i18n-meta]').forEach((element) => {
+            const key = element.getAttribute('data-i18n-meta');
+            element.setAttribute('content', translations[currentLang][key]);
+        });
 
         document.querySelectorAll('[data-i18n]').forEach((element) => {
             const key = element.getAttribute('data-i18n');
 
-            if (translations[currentLang][key]) {
+            if (translations[currentLang][key] !== undefined) {
                 element.textContent = translations[currentLang][key];
             }
         });
 
+        document.querySelectorAll('[data-i18n-aria]').forEach((element) => {
+            const key = element.getAttribute('data-i18n-aria');
+            if (translations[currentLang][key] !== undefined) {
+                element.setAttribute('aria-label', translations[currentLang][key]);
+            }
+        });
+
+        langToggle.textContent = currentLang === 'ar' ? 'English' : 'العربية';
+        langToggle.setAttribute('aria-label', translations[currentLang].switch_language);
+        themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         renderHeroSkills();
-        renderTechnicalSkills();
+        renderSkillCategories();
+        renderLearningGoals();
         renderProgrammingHighlights();
+        renderExperience();
+        renderInterests();
         renderProgrammingProjects();
         renderGithubCard();
         renderCurrentGallery();
     }
 
-    function toggleLanguage() {
-        currentLang = currentLang === 'ar' ? 'en' : 'ar';
-        localStorage.setItem('lang', currentLang);
+    langToggle.addEventListener('click', () => {
+        currentLang = currentLang === 'en' ? 'ar' : 'en';
+        localStorage.setItem('language', currentLang);
         applyLanguage();
-    }
+    });
 
     filterBtns.forEach((btn) => {
         btn.addEventListener('click', () => setActiveFilter(btn.dataset.filter));
@@ -477,8 +835,77 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     themeToggle.addEventListener('click', toggleTheme);
-    langToggle.addEventListener('click', toggleLanguage);
 
     applySavedTheme();
     applyLanguage();
+    renderExperience();
+    renderInterests();
+    document.getElementById('currentYear').textContent = String(new Date().getFullYear());
+
+    const glowCardSelector = '.info-card, .skills-panel, .project-card, .highlight-card';
+    const supportsPointerGlow = window.matchMedia('(hover: hover) and (pointer: fine)').matches
+        && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (supportsPointerGlow) {
+        let pointerFrame = 0;
+        let activeGlowCard = null;
+        let pointerX = 0;
+        let pointerY = 0;
+
+        document.addEventListener('pointermove', (event) => {
+            const target = event.target instanceof Element ? event.target : null;
+            const card = target?.closest(glowCardSelector);
+
+            if (!card) {
+                if (activeGlowCard) {
+                    activeGlowCard.style.removeProperty('--pointer-x');
+                    activeGlowCard.style.removeProperty('--pointer-y');
+                    activeGlowCard = null;
+                }
+                return;
+            }
+
+            const bounds = card.getBoundingClientRect();
+            pointerX = `${event.clientX - bounds.left}px`;
+            pointerY = `${event.clientY - bounds.top}px`;
+            activeGlowCard = card;
+
+            if (!pointerFrame) {
+                pointerFrame = window.requestAnimationFrame(() => {
+                    activeGlowCard?.style.setProperty('--pointer-x', pointerX);
+                    activeGlowCard?.style.setProperty('--pointer-y', pointerY);
+                    pointerFrame = 0;
+                });
+            }
+        });
+
+        document.addEventListener('pointerout', (event) => {
+            const target = event.target instanceof Element ? event.target : null;
+            const card = target?.closest(glowCardSelector);
+            const nextTarget = event.relatedTarget instanceof Element ? event.relatedTarget : null;
+
+            if (card && !card.contains(nextTarget)) {
+                card.style.removeProperty('--pointer-x');
+                card.style.removeProperty('--pointer-y');
+                if (activeGlowCard === card) {
+                    activeGlowCard = null;
+                }
+            }
+        });
+    }
+
+    // Scroll-triggered reveal animations
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .section-hidden').forEach((el) => {
+        revealObserver.observe(el);
+    });
+
 });

@@ -1,137 +1,280 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>معرض أعمالي | Portfolio</title>
-    <meta name="description" content="معرض أعمالي في مجالات الديكور، الواجهات، الجرافيك، المخططات، وتجربة المستخدم.">
-    <!-- Google Fonts -->
+    <title>Osama Saleh Sanad | Software Developer</title>
+    <meta name="description" data-i18n-meta="meta_description" content="Osama Saleh Sanad is a software developer and University of the People computer science student exploring web and mobile applications, AI-driven cybersecurity, and intelligent cyber defense.">
+    <meta name="keywords" data-i18n-meta="keywords" content="Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" data-i18n-meta="locale" content="en_US">
+    <meta property="og:title" data-i18n-meta="title" content="Osama Saleh Sanad | Software Developer">
+    <meta property="og:description" data-i18n-meta="og_description" content="Software developer and University of the People computer science student exploring how artificial intelligence and cybersecurity can strengthen each other.">
+    <meta property="og:image" content="profile_pic.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" data-i18n-meta="title" content="Osama Saleh Sanad | Software Developer">
+    <meta name="twitter:description" data-i18n-meta="twitter_description" content="Connecting software development, artificial intelligence, and cybersecurity through a long-term academic and technical journey.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Styles -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Language Toggle -->
-    <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">EN</button>
-    
-    <!-- Theme Toggle -->
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
         <i class="fas fa-moon"></i>
     </button>
 
-    <!-- Header / Hero Section -->
-    <header class="hero">
+    <header class="hero" id="home">
+        <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
+            <a class="brand-mark" href="#home" aria-label="Osama Saleh Sanad home" data-i18n-aria="brand_home_aria">OSS<span>.</span></a>
+            <div class="site-nav-links">
+                <a href="#about" data-i18n="nav_about">About</a>
+                <a href="#skills" data-i18n="nav_skills">Skills</a>
+                <a href="#research" data-i18n="nav_research">AI & Security</a>
+                <a href="#sanad" data-i18n="nav_sanad">Sanad Tech</a>
+                <a href="#projects" data-i18n="nav_projects">Projects</a>
+                <a href="#contact" data-i18n="nav_contact">Contact</a>
+                <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">العربية</button>
+            </div>
+        </nav>
         <div class="hero-content profile-section">
             <div class="profile-image-container">
-                <img src="profile_pic.png?v=3" alt="Osama Sanad" class="profile-img">
+                <img src="profile_pic.png?v=3" alt="Portrait of Osama Saleh Sanad" class="profile-img">
             </div>
             <div class="profile-info">
-                <h1 data-i18n="name">أسامة صالح سند</h1>
-                <h2 class="profile-title" data-i18n="profile_title">مصمم معماري وداخلي | مصمم جرافيك | مبرمج</h2>
+                <p class="section-eyebrow hero-eyebrow" data-i18n="hero_eyebrow">Software Developer · Computer Science Student</p>
+                <h1 data-i18n="name">Osama Saleh Sanad</h1>
+                <h2 class="profile-title" data-i18n="profile_title">Software Developer | AI & Cybersecurity Interests | Founder of Sanad Tech</h2>
                 <p class="profile-summary" data-i18n="summary">
-                    خبرة في التصميم المعماري والتصوير الداخلي (Revit, AutoCAD, Lumion)، الإشراف على المواقع، وتصميم واجهات المستخدم (UI/UX) والجرافيك، بالإضافة إلى البرمجة بلغة Python.
+                    I build software to understand how things work—and how they can work better. As a computer science student, I am developing my software foundations while exploring how artificial intelligence and cybersecurity can shape safer, more capable applications.
                 </p>
                 <div class="profile-contact">
                     <a href="mailto:osamasanad2@yahoo.com" class="contact-link"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
                     <a href="tel:+201224372180" class="contact-link"><i class="fas fa-phone"></i> +20 1224372180</a>
-                    <span class="contact-link"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">اصنعاء، اليمن </span></span>
-                    <a href="cv.Osama Sanadpdf.pdf" class="contact-link" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">عرض السيرة الذاتية</span></a>
+                    <span class="contact-link"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">صنعاء، اليمن</span></span>
+                    <a href="cv.Osama Sanadpdf.pdf" class="contact-link" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
                     <a href="#" class="contact-link hidden" id="githubContact" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span id="githubContactText">GitHub</span></a>
                     <a href="#" class="contact-link hidden" id="linkedinContact" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> <span id="linkedinContactText">LinkedIn</span></a>
                 </div>
                 <div class="hero-actions">
-                    <a href="#programming" class="hero-action-btn primary" data-i18n="explore_programming">استكشف البرمجة</a>
-                    <a href="#gallerySection" class="hero-action-btn secondary" data-i18n="explore_portfolio">تصفح المعرض</a>
+                    <a href="#projects" class="hero-action-btn primary" data-i18n="explore_projects">Explore Projects</a>
+                    <a href="#research" class="hero-action-btn secondary" data-i18n="research_cta">Explore My Research Direction</a>
                 </div>
-                <div class="profile-skills" id="profileSkills"></div>
+                <div class="profile-skills" id="profileSkills" aria-label="Professional focus areas" data-i18n-aria="professional_focus"></div>
             </div>
         </div>
-        <div class="hero-bg-shapes">
+        <div class="hero-bg-shapes" aria-hidden="true">
             <div class="shape shape-1"></div>
             <div class="shape shape-2"></div>
             <div class="shape shape-3"></div>
         </div>
     </header>
 
-    <!-- Main Content -->
     <main class="container">
-        <section class="section programming-section" id="programming">
-            <div class="section-header">
-                <p class="section-eyebrow" data-i18n="programming_eyebrow">علوم الحاسوب والبرمجة</p>
-                <h2 data-i18n="programming_heading">الجانب البرمجي في مساري</h2>
-                <p class="section-description" data-i18n="programming_description">
-                    بجانب التصميم، أعمل على تطوير نفسي في البرمجة وبناء المشاريع العملية، مع اهتمام خاص بـ Python وتطوير الواجهات وحل المشكلات.
+        <section class="section section-hidden" id="about">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="about_eyebrow">About</p>
+                <h2 data-i18n="about_heading">A developer shaped by both code and design.</h2>
+                <p class="section-description" data-i18n="about_intro">
+                    I am Osama, a Computer Science student at the University of the People and a software developer building toward a career in software engineering. I explore web and mobile application development while strengthening my foundations in programming and computer systems.
                 </p>
             </div>
+            <div class="about-grid">
+                <article class="info-card about-card reveal">
+                    <h3 data-i18n="about_approach_heading">How I approach the work</h3>
+                    <p data-i18n="about_approach">
+                        I learn by turning concepts into working projects, breaking problems into smaller steps, and refining the result. My background in architectural design and visualization gives me an additional perspective on structure, usability, and communicating ideas clearly.
+                    </p>
+                    <p data-i18n="about_ai_interest">
+                        I am especially interested in the intersection of artificial intelligence and cybersecurity: how intelligent methods may help identify threats, and how AI applications themselves can be designed and protected responsibly. These are long-term learning and research interests, not areas in which I claim advanced expertise.
+                    </p>
+                </article>
+                <div class="highlight-grid" id="programmingHighlights"></div>
+            </div>
+        </section>
 
-            <div class="programming-layout">
-                <article class="info-card github-card" id="githubCard"></article>
-                <article class="info-card">
-                    
-                    <div class="highlight-grid" id="programmingHighlights"></div>
+        <section class="section section-hidden" id="research">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="research_eyebrow">Academic & Technical Interest</p>
+                <h2 data-i18n="research_heading">AI and cybersecurity—stronger in conversation.</h2>
+                <p class="section-description" data-i18n="research_intro">
+                    My long-term technical interest is the relationship between artificial intelligence and cybersecurity. I want to build sound foundations in both fields before pursuing deeper study and research.
+                </p>
+            </div>
+            <div class="research-grid">
+                <article class="research-card info-card reveal">
+                    <div class="highlight-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 data-i18n="ai_for_security_heading">AI for Cybersecurity</h3>
+                    <p data-i18n="ai_for_security">Exploring how machine learning and data analysis could support threat and anomaly detection, network intrusion monitoring, malware classification, and security analysis.</p>
+                </article>
+                <article class="research-card info-card reveal">
+                    <div class="highlight-icon"><i class="fas fa-lock"></i></div>
+                    <h3 data-i18n="security_for_ai_heading">Cybersecurity for AI</h3>
+                    <p data-i18n="security_for_ai">Learning how to secure AI applications and models, including AI security, adversarial machine learning, privacy-preserving approaches, and large language model security.</p>
+                </article>
+                <article class="research-card info-card reveal">
+                    <div class="highlight-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3 data-i18n="intelligent_defense_heading">Intelligent Cyber Defense</h3>
+                    <p data-i18n="intelligent_defense">Interested in how intelligent systems, automation, and careful analysis may help security teams identify, understand, and respond to threats.</p>
                 </article>
             </div>
+            <p class="research-note" data-i18n="research_note">These are areas I aim to explore through future coursework and research; they are not claims of advanced practical expertise.</p>
+        </section>
 
-            <article class="skills-panel">
-                <div class="card-heading">
-                    <h3 data-i18n="technical_skills_title">مهاراتي البرمجية</h3>
-                    <p data-i18n="technical_skills_description">قيد الدراسة</p>
-                </div>
-                <div class="technical-skills" id="technicalSkills"></div>
-            </article>
-
-            <div class="projects-header">
-                <h3 data-i18n="projects_heading">مشاريع برمجية</h3>
-                <p data-i18n="projects_description">قيد الدراسة</p>
+        <section class="section section-hidden" id="skills">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="skills_eyebrow">Technical Toolkit</p>
+                <h2 data-i18n="skills_heading">Skills, with context.</h2>
+                <p class="section-description" data-i18n="skills_intro">
+                    A developing toolkit across software, mobile, networks, and design. Labels indicate the level of experience I can currently substantiate—not a claim of mastery.
+                </p>
             </div>
+            <div class="skill-level-legend reveal" aria-label="Skill experience levels" data-i18n-aria="skill_levels_aria">
+                <span><i class="level-dot project"></i><span data-i18n="skill_level_project">Used in projects</span></span>
+                <span><i class="level-dot working"></i><span data-i18n="skill_level_working">Working knowledge</span></span>
+                <span><i class="level-dot foundational"></i><span data-i18n="skill_level_foundational">Foundational knowledge</span></span>
+            </div>
+            <div class="skill-categories" id="skillCategories"></div>
+            <article class="skills-panel learning-goals reveal">
+                <div class="card-heading">
+                    <h3 data-i18n="roadmap_heading">Current Learning Roadmap</h3>
+                    <p data-i18n="roadmap_intro">Areas I plan to study more deeply as my computer science education progresses.</p>
+                </div>
+                <div class="roadmap-tags" id="learningGoals"></div>
+            </article>
+        </section>
+
+        <section class="section section-hidden" id="experience">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="experience_eyebrow">Experience</p>
+                <h2 data-i18n="experience_heading">Experience built through practice.</h2>
+                <p class="section-description" data-i18n="experience_intro">
+                    My current experience is represented by independent software projects, academic development, and practical engineering-design work.
+                </p>
+            </div>
+            <div class="experience-grid" id="experienceItems"></div>
+        </section>
+
+        <section class="section section-hidden" id="education">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="education_eyebrow">Education</p>
+                <h2 data-i18n="education_heading">Computer Science, in progress.</h2>
+            </div>
+            <article class="info-card education-card reveal">
+                <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div>
+                    <h3><span data-i18n="education_program">Computer Science</span> · University of the People</h3>
+                    <p class="education-status" data-i18n="education_status">Undergraduate studies · In progress</p>
+                    <p data-i18n="education_description">Developing academic foundations in computing while extending my learning through independent projects and technical exploration.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section section-hidden" id="academic-goals">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="academic_eyebrow">Future Academic Direction</p>
+                <h2 data-i18n="academic_heading">Building toward deeper study.</h2>
+                <p class="section-description" data-i18n="academic_intro">
+                    My long-term ambition is to pursue postgraduate study, potentially at the master’s level, in a field connecting artificial intelligence and cybersecurity. I want to first strengthen my foundations in computer science, machine learning, and security.
+                </p>
+            </div>
+            <div class="academic-goal-strip reveal">
+                <span data-i18n="academic_ai_security">Artificial Intelligence for Cybersecurity</span>
+                <span data-i18n="academic_secure_ai">Cybersecurity for AI Systems</span>
+                <span data-i18n="academic_intelligent_defense">Intelligent Cyber Defense</span>
+                <span data-i18n="academic_research">AI & Cybersecurity Research</span>
+            </div>
+            <p class="research-note" data-i18n="academic_note">This is a future academic goal, not a completed qualification or confirmed program of study.</p>
+        </section>
+
+        <section class="section section-hidden" id="interests">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="interests_eyebrow">Areas of Interest</p>
+                <h2 data-i18n="interests_heading">Questions I want to keep exploring.</h2>
+            </div>
+            <div class="interest-list" id="professionalInterests"></div>
+        </section>
+
+        <section class="section section-hidden" id="sanad">
+            <div class="sanad-tech-card reveal">
+                <div>
+                    <p class="section-eyebrow" data-i18n="sanad_eyebrow">Founder · Sanad Tech</p>
+                    <h2>Sanad Tech</h2>
+                        <p data-i18n="sanad_description">
+                        Sanad Tech is my initiative bringing together technology, engineering, and design. It reflects my interest in creating a space where software development, digital engineering, emerging technologies, and creative problem-solving can meet.
+                    </p>
+                </div>
+                <a class="hero-action-btn secondary" href="https://github.com/osamasanad2/SanadTech_platform" target="_blank" rel="noopener" data-i18n="sanad_link">View the Sanad Tech Platform</a>
+            </div>
+        </section>
+
+        <section class="section section-hidden" id="projects">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="projects_eyebrow">Selected Work</p>
+                <h2 data-i18n="projects_heading">Projects that make the learning tangible.</h2>
+                <p class="section-description" data-i18n="projects_intro">
+                    A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.
+                </p>
+            </div>
+            <article class="info-card github-card reveal" id="githubCard"></article>
             <div class="programming-projects" id="programmingProjects"></div>
         </section>
 
-        <section class="section gallery-section-header" id="gallerySection">
-            <div class="section-header">
-                <p class="section-eyebrow" data-i18n="gallery_eyebrow">معرض الأعمال البصرية</p>
-                <h2 data-i18n="gallery_heading">معرض الأعمال</h2>
-                <p class="section-description" data-i18n="gallery_description">
-                    نماذج من أعمالي في التصميم الداخلي والواجهات والجرافيك وتجربة المستخدم والمخططات.
+        <section class="section gallery-section-header section-hidden" id="gallerySection">
+            <div class="section-header reveal">
+                <p class="section-eyebrow">Engineering & Visual Design</p>
+                <h2>A second lens: space, form, and visual communication.</h2>
+                <p class="section-description">
+                    Selected architectural, interior, graphic, and UI/UX work. This design background complements my software development journey.
                 </p>
             </div>
         </section>
 
-        <!-- Filters -->
-        <section class="filters-container">
+        <section class="filters-container reveal" aria-label="Filter visual portfolio" data-i18n-aria="gallery_filters_aria">
             <ul class="filters" id="filters">
-                <li class="filter-btn active" data-filter="all" data-i18n="filter_all">الكل</li>
-                <li class="filter-btn" data-filter="decor" data-i18n="filter_decor">ديكور</li>
-                <li class="filter-btn" data-filter="facad" data-i18n="filter_facad">واجهات</li>
-                <li class="filter-btn" data-filter="graphic" data-i18n="filter_graphic">جرافيك</li>
-                <li class="filter-btn" data-filter="plan" data-i18n="filter_plan">مخططات</li>
-                <li class="filter-btn" data-filter="uiux" data-i18n="filter_uiux">تجربة المستخدم</li>
-                <li class="filter-btn" data-filter="villa" data-i18n="filter_villa">فلل</li>
+                <li><button class="filter-btn active" type="button" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button></li>
+                <li><button class="filter-btn" type="button" data-filter="decor" aria-pressed="false" data-i18n="filter_decor">Interior Design</button></li>
+                <li><button class="filter-btn" type="button" data-filter="facad" aria-pressed="false" data-i18n="filter_facad">Facades</button></li>
+                <li><button class="filter-btn" type="button" data-filter="graphic" aria-pressed="false" data-i18n="filter_graphic">Graphic Design</button></li>
+                <li><button class="filter-btn" type="button" data-filter="plan" aria-pressed="false" data-i18n="filter_plan">Technical Plans</button></li>
+                <li><button class="filter-btn" type="button" data-filter="uiux" aria-pressed="false" data-i18n="filter_uiux">UI/UX</button></li>
+                <li><button class="filter-btn" type="button" data-filter="villa" aria-pressed="false" data-i18n="filter_villa">Villas</button></li>
             </ul>
         </section>
+        <section class="gallery-grid" id="galleryGrid" aria-label="Engineering and visual design portfolio" data-i18n-aria="gallery_aria"></section>
 
-        <!-- Gallery Grid -->
-        <section class="gallery-grid" id="galleryGrid">
-            <!-- Gallery items will be injected here via JavaScript -->
+        <section class="section contact-section section-hidden" id="contact">
+            <div class="contact-card reveal">
+                <p class="section-eyebrow" data-i18n="contact_eyebrow">Contact</p>
+                <h2 data-i18n="contact_heading">Have a thoughtful project in mind?</h2>
+                <p data-i18n="contact_description">
+                    I welcome conversations about software development opportunities, AI-related projects, cybersecurity learning and research, engineering technology, and thoughtful product collaboration.
+                </p>
+                <a class="hero-action-btn primary" href="mailto:osamasanad2@yahoo.com" data-i18n="contact_button">Start a Conversation</a>
+                <div class="contact-socials">
+                    <a href="mailto:osamasanad2@yahoo.com" data-i18n="email">Email</a>
+                    <a href="https://github.com/osamasanad2" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/osama-sanad-29702136b/?skipRedirect=true" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <!-- Lightbox Modal -->
+    <footer class="site-footer">
+        <a class="brand-mark" href="#home" aria-label="Osama Saleh Sanad home" data-i18n-aria="brand_home_aria">OSS<span>.</span></a>
+        <p data-i18n="footer_tagline">Building thoughtfully. Learning continuously.</p>
+        <span>© <span id="currentYear"></span> Osama Saleh Sanad</span>
+    </footer>
+
     <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close preview" data-i18n-aria="close_preview">
             <i class="fas fa-times"></i>
         </button>
-        <div class="lightbox-content-wrapper" id="lightboxContent">
-            <!-- Dynamic content (image/video/pdf) -->
-        </div>
+        <div class="lightbox-content-wrapper" id="lightboxContent"></div>
         <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
 
-    <!-- Scripts -->
     <script src="profile-data.js?v=2"></script>
     <script src="data.js?v=2"></script>
     <script src="script.js?v=2"></script>

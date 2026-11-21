@@ -1,13 +1,14 @@
-# Personal Portfolio
+# Osama Saleh Sanad — Portfolio
 
-موقع أعمال شخصي ثنائي اللغة يعرض أعمال التصميم، مع قسم مخصص للبرمجة والمهارات التقنية.
+A bilingual English/Arabic portfolio presenting Osama Saleh Sanad's software development work, computer science education, interest in AI and cybersecurity, and engineering-design background.
 
 ## Features
 
-- Arabic and English toggle
 - Light and dark theme
-- Filterable gallery for design work
-- Programming section with skills, highlights, and project cards
+- English and Arabic content with a persistent language selector and automatic RTL layout
+- Software development, AI and cybersecurity interest, education, and project sections
+- Skill categories labeled by experience level
+- Filterable gallery for engineering and visual design work
 - Data generator for gallery items using Python
 
 ## Run Locally
@@ -32,16 +33,21 @@ http://localhost:8000
 
 ## Update Your Content
 
-### 1. Programming section
+### 1. Profile, skills, projects, and interests
 
-Edit [profile-data.js](./profile-data.js) and update:
+Edit [profile-data.js](./profile-data.js) to update:
 
 - `githubUrl`
 - `githubLabel`
 - `heroSkills`
-- `technicalSkills`
+- `skillCategories`
+- `learningGoals`
 - `programmingHighlights`
+- `experience`
+- `interests`
 - `programmingProjects`
+
+Visible profile copy is translated in the `translations` object in [script.js](./script.js). When adding or changing text in `profile-data.js`, add its Arabic equivalent to `translations.ar.content` so it appears in both languages.
 
 ### 2. Gallery items
 
