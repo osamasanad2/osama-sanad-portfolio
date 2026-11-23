@@ -49,6 +49,8 @@ Edit [profile-data.js](./profile-data.js) to update:
 
 Visible profile copy is translated in the `translations` object in [script.js](./script.js). When adding or changing text in `profile-data.js`, add its Arabic equivalent to `translations.ar.content` so it appears in both languages.
 
+The downloadable CV is generated from [cv.html](./cv.html); update it and export it as `cv.Osama Sanadpdf.pdf` to keep the website download current.
+
 ### 2. Gallery items
 
 Add your files inside these folders:

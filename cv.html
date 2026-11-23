@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osama Saleh Sanad | CV</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 11mm 13mm;
+        }
+
+        :root {
+            color-scheme: light;
+            font-family: Arial, "DejaVu Sans", sans-serif;
+            color: #17243b;
+            background: #fff;
+            font-size: 8.5pt;
+            line-height: 1.3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 6mm;
+            padding-bottom: 3mm;
+            border-bottom: 1.4px solid #142b52;
+        }
+
+        .portrait {
+            width: 23mm;
+            height: 25mm;
+            flex: 0 0 auto;
+            border-radius: 2mm;
+            object-fit: cover;
+            object-position: center 35%;
+        }
+
+        .identity {
+            min-width: 0;
+        }
+
+        h1 {
+            margin: 0 0 1mm;
+            color: #142b52;
+            font-size: 23pt;
+            line-height: 1.05;
+            letter-spacing: 0.3pt;
+        }
+
+        .role {
+            margin: 0 0 1.5mm;
+            color: #0876d1;
+            font-size: 9.5pt;
+            font-weight: 700;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6mm 3mm;
+            color: #39465a;
+            font-size: 7.6pt;
+            line-height: 1.35;
+        }
+
+        section {
+            margin-top: 3.2mm;
+            break-inside: avoid;
+        }
+
+        h2 {
+            margin: 0 0 1.2mm;
+            padding-bottom: 0.8mm;
+            border-bottom: 0.6px solid #b8c5d5;
+            color: #142b52;
+            font-size: 9.2pt;
+            letter-spacing: 1.1pt;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        .summary {
+            color: #29364a;
+            font-size: 8.5pt;
+            line-height: 1.38;
+        }
+
+        .education-row,
+        .entry-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 3mm;
+        }
+
+        .education-row {
+            margin: 0 0 1.1mm;
+        }
+
+        .education-title,
+        .entry-title {
+            font-size: 8.5pt;
+            font-weight: 700;
+        }
+
+        .accent {
+            color: #0876d1;
+        }
+
+        .date,
+        .entry-meta {
+            flex: 0 0 auto;
+            color: #526177;
+            font-size: 7.7pt;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.7mm 5mm;
+        }
+
+        .skill-line {
+            color: #29364a;
+            font-size: 7.9pt;
+            line-height: 1.3;
+        }
+
+        .skill-line strong {
+            color: #17243b;
+        }
+
+        .note {
+            margin-top: 1mm;
+            color: #526177;
+            font-size: 7.3pt;
+            font-style: italic;
+        }
+
+        .entry {
+            margin-bottom: 1.8mm;
+            break-inside: avoid;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-meta {
+            margin-left: auto;
+            text-align: right;
+        }
+
+        .entry-description {
+            margin-top: 0.4mm;
+            color: #29364a;
+            font-size: 8pt;
+            line-height: 1.3;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 6mm;
+        }
+
+        .project .entry-heading {
+            justify-content: flex-start;
+        }
+
+        .project-stack {
+            color: #526177;
+            font-size: 7.4pt;
+        }
+
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: 0.75fr 1.8fr;
+            gap: 6mm;
+        }
+
+        .bottom-grid section {
+            min-width: 0;
+        }
+
+        .interests {
+            color: #29364a;
+            font-size: 7.9pt;
+            line-height: 1.35;
+        }
+
+        @media screen {
+            body {
+                width: 184mm;
+                min-height: 275mm;
+                margin: 12mm auto;
+                padding: 11mm 13mm;
+                box-shadow: 0 2mm 12mm #17243b22;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img class="portrait" src="cv-profile.jpg" alt="Portrait of Osama Saleh Sanad">
+        <div class="identity">
+            <h1>OSAMA SALEH SANAD</h1>
+            <p class="role">Computer Science Student &nbsp;|&nbsp; Software Developer &nbsp;|&nbsp; AI &amp; Cybersecurity Interests</p>
+            <div class="contact">
+                <a href="mailto:osamasanad2@yahoo.com">osamasanad2@yahoo.com</a>
+                <span>+20 122 437 2180</span>
+                <span>Giza, Egypt</span>
+                <a href="https://www.linkedin.com/in/osama-sanad-29702136b/">linkedin.com/in/osama-sanad-29702136b</a>
+                <a href="https://github.com/osamasanad2">github.com/osamasanad2</a>
+                <a href="https://osamasanad2.github.io/osama-sanad-portfolio">Portfolio</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Professional Summary</h2>
+            <p class="summary">
+                Computer Science student at University of the People building web and mobile applications through study and independent projects. Founder of Sanad Tech, bringing together technology, engineering, and design. Combines hands-on software projects with a background in architectural visualization and graphic design. Developing foundations in software engineering, networking, and cybersecurity, with a strong interest in the intersection of AI and security.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="education-row">
+                <p class="education-title">Bachelor of Science in Computer Science <span class="accent">| University of the People</span></p>
+                <span class="date">In progress</span>
+            </div>
+            <div class="education-row">
+                <p class="education-title">Diploma in Building Technician <span class="accent">| Yemeni Chinese Institute</span></p>
+                <span class="date">2023</span>
+            </div>
+            <div class="education-row">
+                <p class="education-title">Secondary School Certificate</p>
+                <span class="date">2018</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <p class="skill-line"><strong>Programming:</strong> Python, JavaScript, Dart, Java, OOP, Git &amp; GitHub</p>
+                <p class="skill-line"><strong>Web:</strong> HTML, CSS, React, Angular, Node.js, Express.js</p>
+                <p class="skill-line"><strong>Mobile:</strong> Flutter, Android development, cross-platform applications</p>
+                <p class="skill-line"><strong>Networking &amp; Security:</strong> Networking fundamentals, Linux, Cisco Packet Tracer, cybersecurity fundamentals</p>
+                <p class="skill-line"><strong>AI:</strong> Artificial intelligence and machine learning fundamentals</p>
+                <p class="skill-line"><strong>Design:</strong> UI/UX, graphic design, Revit, AutoCAD, Lumion, 3D visualization</p>
+            </div>
+            <p class="note">Skills reflect a mix of project experience, working knowledge, and foundational learning.</p>
+        </section>
+
+        <section>
+            <h2>Selected Projects</h2>
+            <div class="project-grid">
+                <article class="entry project">
+                    <div class="entry-heading">
+                        <p class="entry-title">Personal Portfolio Website</p>
+                    </div>
+                    <p class="entry-description">Designed and built a responsive bilingual portfolio with an interactive project gallery and light/dark themes.</p>
+                    <p class="project-stack">HTML · CSS · JavaScript · Python</p>
+                </article>
+                <article class="entry project">
+                    <div class="entry-heading">
+                        <p class="entry-title">Gallery Data Generator</p>
+                    </div>
+                    <p class="entry-description">Created a Python utility that scans project folders and generates gallery data for the portfolio.</p>
+                    <p class="project-stack">Python · Automation · JavaScript</p>
+                </article>
+                <article class="entry project">
+                    <div class="entry-heading">
+                        <p class="entry-title">Sanad Islamic App</p>
+                    </div>
+                    <p class="entry-description">Android application project for daily practices, prayer information, and reminders.</p>
+                    <p class="project-stack">Kotlin · Android · MVVM · Room</p>
+                </article>
+                <article class="entry project">
+                    <div class="entry-heading">
+                        <p class="entry-title">Ibrahim Islamic App</p>
+                    </div>
+                    <p class="entry-description">Flutter application project bringing Quran, prayer, and daily-use tools together.</p>
+                    <p class="project-stack">Flutter · Dart · Firebase · Riverpod</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Professional Experience</h2>
+            <article class="entry">
+                <div class="entry-heading">
+                    <p class="entry-title">Founder <span class="accent">| Sanad Tech</span></p>
+                </div>
+                <p class="entry-description">Leading an initiative that brings together software development, engineering, and creative design.</p>
+            </article>
+            <article class="entry">
+                <div class="entry-heading">
+                    <p class="entry-title">Architectural &amp; Interior Designer <span class="accent">| Freelance</span></p>
+                    <span class="entry-meta">2025 – Present</span>
+                </div>
+                <p class="entry-description">Design architectural facades and interior layouts; produce 3D models and visualizations with Revit and Lumion.</p>
+            </article>
+            <article class="entry">
+                <div class="entry-heading">
+                    <p class="entry-title">Graphic Designer <span class="accent">| Freelance</span></p>
+                    <span class="entry-meta">2024 – Present</span>
+                </div>
+                <p class="entry-description">Create logos, posters, and visual materials using Adobe Photoshop and Illustrator.</p>
+            </article>
+            <article class="entry">
+                <div class="entry-heading">
+                    <p class="entry-title">Site Supervisor <span class="accent">| Freelance</span></p>
+                    <span class="entry-meta">2020 – Present</span>
+                </div>
+                <p class="entry-description">Supervise residential construction and help ensure construction work and reinforced-concrete formwork are carried out accurately.</p>
+            </article>
+        </section>
+
+        <div class="bottom-grid">
+            <section>
+                <h2>Languages</h2>
+                <p class="interests">Arabic: Native<br>English: Upper-Intermediate (B2)</p>
+            </section>
+            <section>
+                <h2>AI &amp; Cybersecurity Interests</h2>
+                <p class="interests">Interested in AI for cybersecurity, including threat detection and intelligent defense, and in securing AI systems. These are developing learning and future academic interests, not claims of advanced expertise.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
