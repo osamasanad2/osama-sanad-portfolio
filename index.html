@@ -21,13 +21,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <canvas id="networkBackground" class="network-background" aria-hidden="true"></canvas>
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
         <i class="fas fa-moon"></i>
     </button>
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">العربية</button>
 
     <header class="hero" id="home">
-        <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
+        <div class="site-brand">
             <a class="brand-mark" href="#home" aria-label="Osama Saleh Sanad home" data-i18n-aria="brand_home_aria">OSS<span>.</span></a>
+        </div>
+        <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
             <div class="site-nav-links">
                 <a href="#about" data-i18n="nav_about">About</a>
                 <a href="#skills" data-i18n="nav_skills">Skills</a>
@@ -35,7 +39,6 @@
                 <a href="#sanad" data-i18n="nav_sanad">Sanad Tech</a>
                 <a href="#projects" data-i18n="nav_projects">Projects</a>
                 <a href="#contact" data-i18n="nav_contact">Contact</a>
-                <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">العربية</button>
             </div>
         </nav>
         <div class="hero-content profile-section">
@@ -43,7 +46,6 @@
                 <img src="profile_pic.png?v=3" alt="Portrait of Osama Saleh Sanad" class="profile-img">
             </div>
             <div class="profile-info">
-                <p class="section-eyebrow hero-eyebrow" data-i18n="hero_eyebrow">Software Developer · Computer Science Student</p>
                 <h1 data-i18n="name">Osama Saleh Sanad</h1>
                 <h2 class="profile-title" data-i18n="profile_title">Software Developer | AI & Cybersecurity Interests | Founder of Sanad Tech</h2>
                 <p class="profile-summary" data-i18n="summary">

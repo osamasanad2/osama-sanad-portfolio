@@ -1,4 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
+    initializeNetworkBackground();
+
     const galleryGrid = document.getElementById('galleryGrid');
     const filterBtns = document.querySelectorAll('.filter-btn');
     const lightbox = document.getElementById('lightbox');
@@ -20,6 +22,141 @@ document.addEventListener('DOMContentLoaded', () => {
     const linkedinContactText = document.getElementById('linkedinContactText');
     const langToggle = document.getElementById('langToggle');
 
+    function initializeNetworkBackground() {
+        const canvas = document.getElementById('networkBackground');
+        const context = canvas.getContext('2d');
+
+        if (!context) {
+            console.error('Unable to initialize the animated network background.');
+            return;
+        }
+
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const maxConnectionDistance = 180;
+        let nodes = [];
+        let width = 0;
+        let height = 0;
+        let animationFrame = 0;
+        let pointer = null;
+
+        function resizeCanvas() {
+            if (animationFrame) {
+                window.cancelAnimationFrame(animationFrame);
+                animationFrame = 0;
+            }
+
+            const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = Math.round(width * pixelRatio);
+            canvas.height = Math.round(height * pixelRatio);
+            context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+
+            const nodeCount = Math.min(100, Math.max(24, Math.round((width * height) / 11000)));
+            nodes = Array.from({ length: nodeCount }, () => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                vx: (Math.random() - 0.5) * 0.22,
+                vy: (Math.random() - 0.5) * 0.22
+            }));
+
+            drawNetwork();
+        }
+
+        function drawNetwork() {
+            context.clearRect(0, 0, width, height);
+            const accentColor = getComputedStyle(document.body).getPropertyValue('--primary-color').trim();
+            context.fillStyle = accentColor;
+            context.strokeStyle = accentColor;
+            context.lineWidth = 1.2;
+
+            nodes.forEach((node, index) => {
+                if (!reducedMotion) {
+                    node.x += node.vx;
+                    node.y += node.vy;
+
+                    if (node.x < 0 || node.x > width) node.vx *= -1;
+                    if (node.y < 0 || node.y > height) node.vy *= -1;
+                }
+
+                for (let otherIndex = index + 1; otherIndex < nodes.length; otherIndex += 1) {
+                    const other = nodes[otherIndex];
+                    const distance = Math.hypot(node.x - other.x, node.y - other.y);
+
+                    if (distance < maxConnectionDistance) {
+                        context.globalAlpha = (1 - distance / maxConnectionDistance) * 0.4 + 0.06;
+                        context.beginPath();
+                        context.moveTo(node.x, node.y);
+                        context.lineTo(other.x, other.y);
+                        context.stroke();
+                    }
+                }
+
+                context.globalAlpha = 0.85;
+                context.beginPath();
+                context.arc(node.x, node.y, 1.8, 0, Math.PI * 2);
+                context.fill();
+            });
+
+            if (pointer) {
+                nodes.forEach((node) => {
+                    const distance = Math.hypot(node.x - pointer.x, node.y - pointer.y);
+
+                    if (distance < 210) {
+                        context.globalAlpha = (1 - distance / 210) * 0.5;
+                        context.beginPath();
+                        context.moveTo(node.x, node.y);
+                        context.lineTo(pointer.x, pointer.y);
+                        context.stroke();
+                    }
+                });
+
+                context.globalAlpha = 0.95;
+                context.shadowColor = accentColor;
+                context.shadowBlur = 14;
+                context.beginPath();
+                context.arc(pointer.x, pointer.y, 2.5, 0, Math.PI * 2);
+                context.fill();
+                context.shadowBlur = 0;
+            }
+
+            context.globalAlpha = 1;
+
+            if (!reducedMotion && !document.hidden) {
+                animationFrame = window.requestAnimationFrame(drawNetwork);
+            }
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        window.addEventListener('pointermove', (event) => {
+            if (event.pointerType === 'touch') return;
+
+            pointer = { x: event.clientX, y: event.clientY };
+            if (reducedMotion) drawNetwork();
+        });
+        window.addEventListener('pointerleave', () => {
+            pointer = null;
+            if (reducedMotion) drawNetwork();
+        });
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden && animationFrame) {
+                window.cancelAnimationFrame(animationFrame);
+                animationFrame = 0;
+            } else if (!document.hidden && !reducedMotion && !animationFrame) {
+                animationFrame = window.requestAnimationFrame(drawNetwork);
+            }
+        });
+
+        if (reducedMotion) {
+            new MutationObserver(drawNetwork).observe(document.body, {
+                attributes: true,
+                attributeFilter: ['data-theme']
+            });
+        }
+
+        resizeCanvas();
+    }
+
     const translations = {
         en: {
             title: "Osama Saleh Sanad | Software Developer",
@@ -37,7 +174,6 @@ document.addEventListener('DOMContentLoaded', () => {
             view_cv: "View CV",
             explore_projects: "Explore Projects",
             research_cta: "Explore My Research Direction",
-            hero_eyebrow: "Software Developer · Computer Science Student",
             nav_about: "About",
             nav_skills: "Skills",
             nav_research: "AI & Security",
@@ -148,7 +284,6 @@ document.addEventListener('DOMContentLoaded', () => {
             view_cv: "عرض السيرة الذاتية",
             explore_projects: "استكشف مشاريعي",
             research_cta: "تعرّف على اهتماماتي البحثية",
-            hero_eyebrow: "مطور برمجيات · طالب علوم حاسوب",
             nav_about: "نبذة عني",
             nav_skills: "المهارات",
             nav_research: "الذكاء الاصطناعي والأمن",
