@@ -212,26 +212,6 @@ html[dir="rtl"] .lang-toggle {
     pointer-events: none;
 }
 
-.profile-image-container::after {
-    content: "";
-    position: absolute;
-    inset: 10px;
-    z-index: 2;
-    overflow: hidden;
-    border-radius: 50%;
-    background: linear-gradient(
-        110deg,
-        transparent 34%,
-        rgba(255, 255, 255, 0.15) 43%,
-        rgba(255, 255, 255, 0.9) 50%,
-        rgba(94, 234, 212, 0.4) 56%,
-        transparent 66%
-    );
-    opacity: 0;
-    pointer-events: none;
-    transform: translateX(-140%) skewX(-18deg);
-}
-
 @keyframes profileReveal {
     0% {
         opacity: 0;
@@ -264,10 +244,6 @@ html[dir="rtl"] .lang-toggle {
     animation: profileHaloSpin 3s linear infinite;
 }
 
-.profile-image-container:hover::after {
-    animation: profileLightSweep 1.15s ease-out both;
-}
-
 .profile-image-container:hover .profile-img {
     transform: scale(1.08);
 }
@@ -275,16 +251,6 @@ html[dir="rtl"] .lang-toggle {
 @keyframes profileHaloSpin {
     to {
         transform: rotate(1turn);
-    }
-}
-
-@keyframes profileLightSweep {
-    20% {
-        opacity: 1;
-    }
-    100% {
-        opacity: 0;
-        transform: translateX(140%) skewX(-18deg);
     }
 }
 
