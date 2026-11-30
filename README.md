@@ -6,6 +6,10 @@ A bilingual English/Arabic portfolio presenting Osama Saleh Sanad's software dev
 
 - Light and dark theme
 - English and Arabic content with a persistent language selector and automatic RTL layout
+- Animated network-and-galaxy background with rotating code snippets along the lower edges; hovering over a snippet reveals its binary form
+- Interactive profile portrait with a cyan-blue halo and a clickable name with a white glow
+- Hover and click feedback for navigation, section headings, project cards, and contact actions
+- Motion effects respect the user's reduced-motion preference
 - Software development, AI and cybersecurity interest, education, and project sections
 - Skill categories labeled by experience level
 - Filterable gallery for engineering and visual design work
