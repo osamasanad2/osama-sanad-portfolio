@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const translations = {
         en: {
             title: "Osama Saleh Sanad | Software Developer",
-            keywords: "Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design",
+            keywords: "Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, Quantum Computing, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design",
             locale: "en_US",
             professional_focus: "Professional focus areas",
             brand_home_aria: "Osama Saleh Sanad home",
@@ -377,7 +377,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         ar: {
             title: "أسامة صالح سند | مطور برمجيات",
-            keywords: "أسامة صالح سند، مطور برمجيات، طالب علوم حاسوب، جامعة الشعب، هندسة البرمجيات، الذكاء الاصطناعي، الأمن السيبراني، أمن الذكاء الاصطناعي، تعلم الآلة، الدفاع السيبراني الذكي، تطوير الويب، تطوير تطبيقات الهواتف، Flutter، شبكات الحاسوب، تصميم واجهات وتجربة المستخدم",
+            keywords: "أسامة صالح سند، مطور برمجيات، طالب علوم حاسوب، جامعة الشعب، هندسة البرمجيات، الذكاء الاصطناعي، الأمن السيبراني، الحوسبة الكمومية، أمن الذكاء الاصطناعي، تعلم الآلة، الدفاع السيبراني الذكي، تطوير الويب، تطوير تطبيقات الهواتف، Flutter، شبكات الحاسوب، تصميم واجهات وتجربة المستخدم",
             locale: "ar_EG",
             professional_focus: "مجالات التركيز المهني",
             brand_home_aria: "الصفحة الرئيسية لأسامة صالح سند",
@@ -511,6 +511,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Graphic Design": "التصميم الجرافيكي",
                 "Cybersecurity": "الأمن السيبراني",
                 "Artificial Intelligence": "الذكاء الاصطناعي",
+                "Quantum Computing": "الحوسبة الكمومية",
                 "AI Technologies": "تقنيات الذكاء الاصطناعي",
                 "Engineering Technology": "التقنيات الهندسية",
                 "Git & GitHub": "Git وGitHub",
