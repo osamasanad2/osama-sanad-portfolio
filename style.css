@@ -314,10 +314,34 @@ html[dir="rtl"] .lang-toggle {
 }
 
 .site-nav-links a {
+    position: relative;
     padding: 0.45rem 0.7rem;
     border-radius: 999px;
     border: 1px solid rgba(59, 130, 246, 0.14);
     background-color: rgba(59, 130, 246, 0.08);
+}
+
+.site-nav-links a::after {
+    position: absolute;
+    bottom: 0.25rem;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    content: "";
+    transform: translateX(-50%);
+    transition: width var(--transition-normal);
+}
+
+.site-nav-links a[aria-current="location"] {
+    border-color: var(--primary-color);
+    background-color: rgba(59, 130, 246, 0.16);
+    color: var(--primary-color);
+}
+
+.site-nav-links a[aria-current="location"]::after {
+    width: calc(100% - 1.2rem);
 }
 
 .site-nav-links a:hover,

@@ -1136,6 +1136,37 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    const sectionNavigation = Array.from(document.querySelectorAll('.site-nav-links a[href^="#"]'))
+        .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
+        .filter(({ section }) => section);
+    let sectionNavigationFrame = 0;
+    function updateSectionNavigation() {
+        sectionNavigationFrame = 0;
+        const activationPoint = window.innerHeight * 0.4;
+        const activeLink = sectionNavigation
+            .filter(({ section }) => section.getBoundingClientRect().top <= activationPoint)
+            .sort((first, second) => second.section.getBoundingClientRect().top - first.section.getBoundingClientRect().top)[0]
+            ?.link;
+
+        if (!activeLink) return;
+
+        sectionNavigation.forEach(({ link }) => {
+            if (link === activeLink) {
+                link.setAttribute('aria-current', 'location');
+            } else {
+                link.removeAttribute('aria-current');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', () => {
+        if (!sectionNavigationFrame) {
+            sectionNavigationFrame = window.requestAnimationFrame(updateSectionNavigation);
+        }
+    }, { passive: true });
+    window.addEventListener('resize', updateSectionNavigation);
+    updateSectionNavigation();
+
     // Scroll-triggered reveal animations
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
