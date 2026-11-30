@@ -55,6 +55,22 @@ document.addEventListener('DOMContentLoaded', () => {
             { text: '0011 1010 0110', language: 'binary' },
             { text: '1101 0010 1001', language: 'binary' }
         ];
+        const mobileCodeSamples = [
+            { text: 'const', language: 'javascript' },
+            { text: 'return', language: 'javascript' },
+            { text: 'async', language: 'javascript' },
+            { text: 'def()', language: 'python' },
+            { text: 'print', language: 'python' },
+            { text: 'for x', language: 'python' },
+            { text: '<main>', language: 'html' },
+            { text: '</div>', language: 'html' },
+            { text: '<form>', language: 'html' },
+            { text: 'grid', language: 'css' },
+            { text: '@media', language: 'css' },
+            { text: 'flex', language: 'css' },
+            { text: '010101', language: 'binary' },
+            { text: '101010', language: 'binary' }
+        ];
         let nodes = [];
         let codeParticles = [];
         let width = 0;
@@ -83,13 +99,23 @@ document.addEventListener('DOMContentLoaded', () => {
                 vy: (Math.random() - 0.5) * 0.22
             }));
 
+            const edgeBandWidth = Math.min(280, Math.max(56, width * 0.2));
+            const availableSamples = width <= 1000 ? mobileCodeSamples : codeSamples;
             const codeCount = Math.min(28, Math.max(12, Math.round((width * height) / 40000)));
             codeParticles = Array.from({ length: codeCount }, (_, index) => {
-                const sample = codeSamples[index % codeSamples.length];
+                const sample = availableSamples[index % availableSamples.length];
+                const size = 10.5 + Math.random() * 2.5;
+                const side = index % 2 === 0 ? 'left' : 'right';
+                const textWidth = sample.text.length * size * 0.62 + size;
+                const edgeStart = side === 'left' ? 0 : width - edgeBandWidth;
+                const edgeSpace = Math.max(0, edgeBandWidth - textWidth);
+
                 return {
                     ...sample,
-                    x: Math.random() * width,
+                    x: edgeStart + Math.random() * edgeSpace,
                     y: Math.random() * height,
+                    side,
+                    textWidth,
                     vx: (Math.random() - 0.5) * 0.12,
                     vy: (Math.random() - 0.5) * 0.12,
                     visibleChars: reducedMotion
@@ -144,11 +170,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
             codeParticles.forEach((particle) => {
                 if (!reducedMotion) {
+                    const edgeBandWidth = Math.min(280, Math.max(56, width * 0.2));
+                    const minX = particle.side === 'left' ? 0 : width - edgeBandWidth;
+                    const maxX = (particle.side === 'left' ? edgeBandWidth : width) - particle.textWidth;
                     particle.x += particle.vx;
                     particle.y += particle.vy;
 
-                    if (particle.x < -180) particle.x = width + 20;
-                    if (particle.x > width + 20) particle.x = -180;
+                    if (particle.x < minX || particle.x > maxX) {
+                        particle.x = Math.min(maxX, Math.max(minX, particle.x));
+                        particle.vx *= -1;
+                    }
                     if (particle.y < -24) particle.y = height + 12;
                     if (particle.y > height + 12) particle.y = -24;
 
