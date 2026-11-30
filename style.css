@@ -270,26 +270,22 @@ html[dir="rtl"] .lang-toggle {
     display: inline-block;
     padding: 0;
     border: 0;
-    background: linear-gradient(110deg, var(--text-color), var(--primary-color), var(--nav-accent-color), var(--text-color));
-    background-size: 220% 100%;
-    background-position: left center;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    color: inherit;
     font: inherit;
     letter-spacing: inherit;
     cursor: pointer;
-    transition: background-position 0.6s ease, filter 0.3s ease, transform 0.3s ease;
+    transition: filter 0.3s ease, transform 0.3s ease;
 }
 
 .name-interaction:hover,
 .name-interaction:focus-visible {
-    background-position: right center;
-    filter: drop-shadow(0 0 14px rgba(var(--nav-accent-rgb), 0.7));
+    filter: brightness(1.12) drop-shadow(0 0 14px rgba(255, 255, 255, 0.85));
 }
 
 .name-interaction:focus-visible {
-    outline: 2px solid var(--nav-accent-color);
+    outline: 2px solid #fff;
     outline-offset: 6px;
     border-radius: 0.2rem;
 }
@@ -300,8 +296,7 @@ html[dir="rtl"] .lang-toggle {
 
 @keyframes nameInteractionGlow {
     35% {
-        background-position: right center;
-        filter: drop-shadow(0 0 22px rgba(var(--nav-accent-rgb), 0.95)) drop-shadow(0 0 38px rgba(96, 165, 250, 0.6));
+        filter: brightness(1.2) drop-shadow(0 0 22px rgba(255, 255, 255, 1)) drop-shadow(0 0 38px rgba(255, 255, 255, 0.7));
         transform: scale(1.06);
     }
     70% {
