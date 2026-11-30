@@ -33,7 +33,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const maxConnectionDistance = 180;
+        const codeSamples = [
+            { text: 'const app = ready;', language: 'javascript' },
+            { text: 'async function build()', language: 'javascript' },
+            { text: 'return result;', language: 'javascript' },
+            { text: 'items.map(item => item.name)', language: 'javascript' },
+            { text: 'def create_app():', language: 'python' },
+            { text: 'print("Hello, world")', language: 'python' },
+            { text: 'for item in projects:', language: 'python' },
+            { text: 'return {"status": "ok"}', language: 'python' },
+            { text: '<main class="portfolio">', language: 'html' },
+            { text: '<section id="projects">', language: 'html' },
+            { text: '<button aria-label="Explore">', language: 'html' },
+            { text: '</section>', language: 'html' },
+            { text: 'display: grid;', language: 'css' },
+            { text: 'gap: 1.25rem;', language: 'css' },
+            { text: 'color: var(--primary);', language: 'css' },
+            { text: '@media (max-width: 768px)', language: 'css' },
+            { text: '0101 0010 1101', language: 'binary' },
+            { text: '1010 1100 0101', language: 'binary' },
+            { text: '0011 1010 0110', language: 'binary' },
+            { text: '1101 0010 1001', language: 'binary' }
+        ];
         let nodes = [];
+        let codeParticles = [];
         let width = 0;
         let height = 0;
         let animationFrame = 0;
@@ -60,12 +83,33 @@ document.addEventListener('DOMContentLoaded', () => {
                 vy: (Math.random() - 0.5) * 0.22
             }));
 
+            const codeCount = Math.min(28, Math.max(12, Math.round((width * height) / 40000)));
+            codeParticles = Array.from({ length: codeCount }, (_, index) => {
+                const sample = codeSamples[index % codeSamples.length];
+                return {
+                    ...sample,
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.12,
+                    vy: (Math.random() - 0.5) * 0.12,
+                    visibleChars: reducedMotion
+                        ? sample.text.length
+                        : sample.text.length * (0.45 + Math.random() * 0.5),
+                    pauseFrames: 45 + Math.random() * 90,
+                    opacity: 0.32 + Math.random() * 0.16,
+                    size: 11 + Math.random() * 3
+                };
+            });
+
             drawNetwork();
         }
 
         function drawNetwork() {
             context.clearRect(0, 0, width, height);
             const accentColor = getComputedStyle(document.body).getPropertyValue('--primary-color').trim();
+            const codeColors = document.body.getAttribute('data-theme') === 'dark'
+                ? { javascript: '#facc15', python: '#7dd3fc', html: '#fb923c', css: '#c4b5fd', binary: '#6ee7b7' }
+                : { javascript: '#a16207', python: '#1d4ed8', html: '#c2410c', css: '#7e22ce', binary: '#047857' };
             context.fillStyle = accentColor;
             context.strokeStyle = accentColor;
             context.lineWidth = 1.2;
@@ -96,6 +140,38 @@ document.addEventListener('DOMContentLoaded', () => {
                 context.beginPath();
                 context.arc(node.x, node.y, 1.8, 0, Math.PI * 2);
                 context.fill();
+            });
+
+            codeParticles.forEach((particle) => {
+                if (!reducedMotion) {
+                    particle.x += particle.vx;
+                    particle.y += particle.vy;
+
+                    if (particle.x < -180) particle.x = width + 20;
+                    if (particle.x > width + 20) particle.x = -180;
+                    if (particle.y < -24) particle.y = height + 12;
+                    if (particle.y > height + 12) particle.y = -24;
+
+                    if (particle.visibleChars < particle.text.length) {
+                        particle.visibleChars = Math.min(particle.text.length, particle.visibleChars + 0.09);
+                    } else if (particle.pauseFrames > 0) {
+                        particle.pauseFrames -= 1;
+                    } else {
+                        particle.visibleChars = 0;
+                        particle.pauseFrames = 45 + Math.random() * 90;
+                    }
+                }
+
+                const visibleText = particle.text.slice(0, Math.floor(particle.visibleChars));
+                const typing = !reducedMotion && particle.visibleChars < particle.text.length;
+                const caret = typing && Math.floor(performance.now() / 450) % 2 === 0 ? '|' : '';
+                context.globalAlpha = particle.opacity;
+                context.fillStyle = codeColors[particle.language];
+                context.font = `500 ${particle.size}px ui-monospace, SFMono-Regular, Consolas, monospace`;
+                context.shadowColor = context.fillStyle;
+                context.shadowBlur = 7;
+                context.fillText(`${visibleText}${caret}`, particle.x, particle.y);
+                context.shadowBlur = 0;
             });
 
             if (pointer) {
