@@ -96,8 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         ? sample.text.length
                         : sample.text.length * (0.45 + Math.random() * 0.5),
                     pauseFrames: 45 + Math.random() * 90,
-                    opacity: 0.32 + Math.random() * 0.16,
-                    size: 11 + Math.random() * 3
+                    opacity: 0.18 + Math.random() * 0.09,
+                    size: 10.5 + Math.random() * 2.5
                 };
             });
 
@@ -108,8 +108,8 @@ document.addEventListener('DOMContentLoaded', () => {
             context.clearRect(0, 0, width, height);
             const accentColor = getComputedStyle(document.body).getPropertyValue('--primary-color').trim();
             const codeColors = document.body.getAttribute('data-theme') === 'dark'
-                ? { javascript: '#facc15', python: '#7dd3fc', html: '#fb923c', css: '#c4b5fd', binary: '#6ee7b7' }
-                : { javascript: '#a16207', python: '#1d4ed8', html: '#c2410c', css: '#7e22ce', binary: '#047857' };
+                ? { javascript: '#f0abfc', python: '#5eead4', html: '#fb7185', css: '#c084fc', binary: '#a3e635' }
+                : { javascript: '#a21caf', python: '#0f766e', html: '#be123c', css: '#7e22ce', binary: '#4d7c0f' };
             context.fillStyle = accentColor;
             context.strokeStyle = accentColor;
             context.lineWidth = 1.2;
@@ -169,7 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 context.fillStyle = codeColors[particle.language];
                 context.font = `500 ${particle.size}px ui-monospace, SFMono-Regular, Consolas, monospace`;
                 context.shadowColor = context.fillStyle;
-                context.shadowBlur = 7;
+                context.shadowBlur = 3;
                 context.fillText(`${visibleText}${caret}`, particle.x, particle.y);
                 context.shadowBlur = 0;
             });
