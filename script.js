@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightboxCaption = document.getElementById('lightboxCaption');
     const lightboxClose = document.getElementById('lightboxClose');
     const themeToggle = document.getElementById('themeToggle');
+    const nameInteraction = document.getElementById('nameInteraction');
     const profileSkills = document.getElementById('profileSkills');
     const skillCategories = document.getElementById('skillCategories');
     const learningGoals = document.getElementById('learningGoals');
@@ -36,6 +37,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-contact-effect]').forEach((action) => {
         action.addEventListener('click', () => replayInteraction(action, 'is-activating', 1000));
     });
+
+    nameInteraction.addEventListener('click', () => replayInteraction(nameInteraction, 'is-activating', 1100));
 
     function initializeNetworkBackground() {
         const canvas = document.getElementById('networkBackground');

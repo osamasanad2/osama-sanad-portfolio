@@ -262,10 +262,51 @@ html[dir="rtl"] .lang-toggle {
     font-size: clamp(2rem, 4vw, 3.5rem);
     font-weight: 700;
     margin-bottom: 0.5rem;
-    background: linear-gradient(135deg, var(--text-color) 0%, var(--secondary-color) 100%);
+    color: var(--text-color);
+    letter-spacing: -0.02em;
+}
+
+.name-interaction {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    background: linear-gradient(110deg, var(--text-color), var(--primary-color), var(--nav-accent-color), var(--text-color));
+    background-size: 220% 100%;
+    background-position: left center;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    letter-spacing: -0.02em;
+    color: transparent;
+    font: inherit;
+    letter-spacing: inherit;
+    cursor: pointer;
+    transition: background-position 0.6s ease, filter 0.3s ease, transform 0.3s ease;
+}
+
+.name-interaction:hover,
+.name-interaction:focus-visible {
+    background-position: right center;
+    filter: drop-shadow(0 0 14px rgba(var(--nav-accent-rgb), 0.7));
+}
+
+.name-interaction:focus-visible {
+    outline: 2px solid var(--nav-accent-color);
+    outline-offset: 6px;
+    border-radius: 0.2rem;
+}
+
+.name-interaction.is-activating {
+    animation: nameInteractionGlow 1.1s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+@keyframes nameInteractionGlow {
+    35% {
+        background-position: right center;
+        filter: drop-shadow(0 0 22px rgba(var(--nav-accent-rgb), 0.95)) drop-shadow(0 0 38px rgba(96, 165, 250, 0.6));
+        transform: scale(1.06);
+    }
+    70% {
+        transform: scale(0.99);
+    }
 }
 
 .profile-title {
