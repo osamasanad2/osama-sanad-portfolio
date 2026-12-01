@@ -1425,6 +1425,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function applySavedPalette() {
         const savedPalette = localStorage.getItem('palette');
+        const paletteVersion = localStorage.getItem('palette-version');
+
+        if (paletteVersion !== '2') {
+            localStorage.setItem('palette-version', '2');
+            applyPalette('blue');
+            return;
+        }
+
         applyPalette(supportedPalettes.has(savedPalette) ? savedPalette : 'blue');
     }
 
