@@ -994,6 +994,186 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
+    translations.de = {
+        ...translations.en,
+        title: "Osama Saleh Sanad | Softwareentwickler",
+        keywords: "Osama Saleh Sanad, Softwareentwickler, Informatikstudent, University of the People, Softwareentwicklung, Künstliche Intelligenz, Cybersicherheit, Quantencomputing, KI-Sicherheit, KI-gesteuerte Cybersicherheit, Maschinelles Lernen, Intelligente Cybersicherheit",
+        locale: "de_DE",
+        professional_focus: "Berufliche Schwerpunkte",
+        brand_home_aria: "Startseite von Osama Saleh Sanad",
+        meta_description: "Osama Saleh Sanad ist Softwareentwickler und Informatikstudent an der University of the People mit Interesse an Web- und mobilen Anwendungen, KI-gesteuerter Cybersicherheit und intelligentem Cyberabwehr.",
+        og_description: "Softwareentwickler und Informatikstudent an der University of the People, der die Verbindung von künstlicher Intelligenz und Cybersicherheit untersucht.",
+        twitter_description: "Eine langfristige akademische und technische Entwicklung mit Fokus auf Softwareentwicklung, künstliche Intelligenz und Cybersicherheit.",
+        name: "Osama Saleh Sanad",
+        profile_title: "Softwareentwickler | Interesse an KI und Cybersicherheit | Gründer von Sanad Tech",
+        summary: "Ich entwickle Software, um zu verstehen, wie Dinge funktionieren und wie sie besser werden können. Als Informatikstudent baue ich meine Grundlagen in der Softwareentwicklung aus und erkunde, wie künstliche Intelligenz und Cybersicherheit sicherere Anwendungen ermöglichen können.",
+        location: "Gizeh, Ägypten",
+        view_cv: "Lebenslauf ansehen",
+        explore_projects: "Projekte erkunden",
+        research_cta: "Meine Forschungsrichtung erkunden",
+        nav_about: "Über mich",
+        nav_skills: "Fähigkeiten",
+        nav_research: "KI & Sicherheit",
+        nav_sanad: "Sanad Tech",
+        nav_projects: "Projekte",
+        nav_contact: "Kontakt",
+        nav_aria: "Hauptnavigation",
+        about_eyebrow: "Über mich",
+        about_heading: "Ein Entwickler, geprägt von Code und Gestaltung.",
+        about_intro: "Ich bin Osama, Informatikstudent an der University of the People und Softwareentwickler auf dem Weg zu einer Karriere in der Softwareentwicklung.",
+        about_approach_heading: "Mein Arbeitsansatz",
+        about_approach: "Ich lerne, indem ich Konzepte in praktische Projekte umsetze, Probleme in kleinere Schritte zerlege und das Ergebnis verbessere.",
+        about_ai_interest: "Mein besonderes Interesse gilt dem Schnittpunkt von künstlicher Intelligenz und Cybersicherheit.",
+        research_eyebrow: "Akademische & technische Interessen",
+        research_heading: "KI und Cybersicherheit stärken sich gegenseitig.",
+        research_intro: "Mein langfristiges Interesse liegt in der Beziehung zwischen künstlicher Intelligenz und Cybersicherheit.",
+        ai_for_security_heading: "KI für Cybersicherheit",
+        ai_for_security: "Erkundung, wie maschinelles Lernen und Datenanalyse Bedrohungs- und Anomalieerkennung sowie Sicherheitsanalysen unterstützen können.",
+        security_for_ai_heading: "Cybersicherheit für KI",
+        security_for_ai: "Erlernen der Absicherung von KI-Anwendungen und Modellen, einschließlich KI-Sicherheit und adversarialem maschinellem Lernen.",
+        intelligent_defense_heading: "Intelligente Cyberabwehr",
+        intelligent_defense: "Ich interessiere mich dafür, wie intelligente Systeme Sicherheitsteams beim Erkennen und Beheben von Bedrohungen unterstützen können.",
+        research_note: "Dies sind Bereiche, die ich durch zukünftige Studien und Forschung vertiefen möchte.",
+        skills_eyebrow: "Technisches Werkzeug",
+        skills_heading: "Fähigkeiten im Kontext.",
+        skills_intro: "Ein wachsender Werkzeugkasten in Software, Mobilentwicklung, Netzwerken und Gestaltung.",
+        skill_levels_aria: "Erfahrungsstufen der Fähigkeiten",
+        skill_level_project: "In Projekten verwendet",
+        skill_level_working: "Praktische Kenntnisse",
+        skill_level_foundational: "Grundkenntnisse",
+        roadmap_heading: "Aktuelle Lernroute",
+        roadmap_intro: "Bereiche, in denen ich mich im Laufe meines Informatikstudiums weiter vertiefen möchte.",
+        experience_eyebrow: "Erfahrung",
+        experience_heading: "Erfahrung durch praktische Arbeit.",
+        experience_intro: "Meine Erfahrung umfasst unabhängige Softwareprojekte, akademische Entwicklung und technische Gestaltungsarbeit.",
+        education_eyebrow: "Ausbildung",
+        education_heading: "Informatik — laufendes Studium.",
+        education_program: "Informatik",
+        education_status: "Universitätsstudium · laufend",
+        education_description: "Ich entwickle akademische Grundlagen in der Informatik durch Studium und praktische Projekte.",
+        academic_eyebrow: "Zukünftige akademische Ausrichtung",
+        academic_heading: "Schritte zu vertiefter Forschung.",
+        academic_intro: "Langfristig strebe ich weiterführende Studien im Bereich künstliche Intelligenz und Cybersicherheit an.",
+        academic_ai_security: "KI für Cybersicherheit",
+        academic_secure_ai: "Cybersicherheit für KI-Systeme",
+        academic_intelligent_defense: "Intelligente Cyberabwehr",
+        academic_research: "Forschung zu KI und Cybersicherheit",
+        academic_note: "Dies ist ein zukünftiges akademisches Ziel, kein bestehender Abschluss oder bestätigtes Programm.",
+        interests_eyebrow: "Interessengebiete",
+        interests_heading: "Fragen, die ich weiter erforsche.",
+        sanad_eyebrow: "Gründer · Sanad Tech",
+        sanad_description: "Sanad Tech ist meine Initiative, die Technologie, Ingenieurwesen und Gestaltung verbindet.",
+        sanad_link: "Sanad-Tech-Plattform ansehen",
+        projects_eyebrow: "Ausgewählte Arbeiten",
+        projects_heading: "Projekte, die das Lernen greifbar machen.",
+        projects_intro: "Eine Auswahl von Software- und Anwendungsprojekten.",
+        gallery_filters_aria: "Visual-Portfolio filtern",
+        gallery_aria: "Portfolio für Ingenieur- und Visual Design",
+        contact_eyebrow: "Kontakt",
+        contact_heading: "Haben Sie ein durchdachtes Projekt im Sinn?",
+        contact_description: "Ich freue mich über Gespräche über Softwareentwicklung, KI-Projekte, Cybersicherheit und technische Zusammenarbeit.",
+        contact_button: "Gespräch beginnen",
+        email: "E-Mail",
+        footer_tagline: "Durchdacht entwickeln. Stetig lernen.",
+        close_preview: "Vorschau schließen",
+        switch_language: "Sprache wechseln",
+        theme_toggle: "Farbschema wechseln",
+        palette_toggle: "Farbpalette auswählen",
+        palette_heading: "Farbpaletten",
+        palette_blue: "Elektrisches Blau",
+        palette_emerald: "Mitternachtsgrün",
+        palette_coral: "Sonnenuntergangskoralle",
+        palette_arctic: "Arktisches Eis",
+        palette_champagne: "Champagnergold",
+        palette_rose: "Gedämpftes Rosa",
+        palette_lime: "Cyber-Limette",
+        palette_teal: "Türkisfarbenes Meer",
+        palette_amethyst: "Amethyst",
+        palette_copper: "Gebranntes Kupfer",
+        skill_level_project: "In Projekten verwendet",
+        skill_level_working: "Praktische Kenntnisse",
+        skill_level_foundational: "Grundkenntnisse",
+        filter_all: "Alle",
+        filter_decor: "Innenarchitektur",
+        filter_facad: "Fassaden",
+        filter_graphic: "Grafikdesign",
+        filter_plan: "Technische Pläne",
+        filter_uiux: "UI/UX",
+        filter_villa: "Villen",
+        github_ready: "GitHub-Profil",
+        github_missing: "GitHub-Profil",
+        github_card_title: "Meinen Code erkunden",
+        github_card_description: "Durchstöbern Sie Repositorys und verfolgen Sie meine laufenden Projekte.",
+        github_cta: "GitHub besuchen",
+        github_setup_note: "Mein GitHub-Profil enthält Code und Projektupdates.",
+        project_repo: "Repository ansehen",
+        project_live: "Live-Projekt",
+        project_repo_missing: "Repository-Link nicht angegeben",
+        project_live_missing: "Live-Demo nicht angegeben",
+        stack_label: "Technologien",
+        project_overview: "Übersicht",
+        project_problem: "Ziel",
+        project_features: "Hauptfunktionen",
+        project_contribution: "Mein Beitrag",
+        project_type: "Projekt",
+        empty_state: "In diesem Bereich sind noch keine Arbeiten verfügbar.",
+        error_state: "Daten konnten nicht geladen werden. Prüfen Sie, ob das Skript generate_data.py ausgeführt wurde.",
+        content: {
+            "Full-Stack Development": "Full-Stack-Entwicklung",
+            "Web & Mobile Applications": "Web- und Mobilanwendungen",
+            "Computer Science": "Informatik",
+            "AI & Cybersecurity Interests": "Interessen in KI und Cybersicherheit",
+            "Engineering Design": "Ingenieurgestaltung",
+            "Programming Languages": "Programmiersprachen",
+            "Web Development": "Webentwicklung",
+            "Mobile Development": "Mobile Entwicklung",
+            "Networking & Cybersecurity": "Netzwerke & Cybersicherheit",
+            "Artificial Intelligence": "Künstliche Intelligenz",
+            "Engineering & Technical Design": "Ingenieur- und Technisches Design",
+            "Creative & Professional": "Kreativität & Berufliches",
+            "Object-Oriented Programming": "Objektorientierte Programmierung",
+            "Problem Solving": "Problemlösung",
+            "Android Development": "Android-Entwicklung",
+            "Cross-Platform App Development": "Plattformübergreifende App-Entwicklung",
+            "UI/UX Design": "UI/UX-Design",
+            "Graphic Design": "Grafikdesign",
+            "Cybersecurity": "Cybersicherheit",
+            "Quantum Computing": "Quantencomputing",
+            "AI Technologies": "KI-Technologien",
+            "Engineering Technology": "Ingenieurtechnik",
+            "Git & GitHub": "Git und GitHub",
+            "Computer Networking": "Computernetzwerke",
+            "Networking Fundamentals": "Grundlagen von Netzwerken",
+            "Cybersecurity Fundamentals": "Grundlagen der Cybersicherheit",
+            "Network Security Concepts": "Netzwerksicherheitskonzepte",
+            "Linux Terminal": "Linux-Terminal",
+            "Artificial Intelligence Fundamentals": "Grundlagen der künstlichen Intelligenz",
+            "Machine Learning Fundamentals": "Grundlagen des maschinellen Lernens",
+            "AI Security": "KI-Sicherheit",
+            "Intelligent Cyber Defense": "Intelligente Cyberabwehr",
+            "Computer Science Student": "Informatikstudent",
+            "Engineering Mindset": "Ingenieurmäßige Denkweise",
+            "Technology Meets Design": "Technologie trifft Gestaltung",
+            "AI & Cybersecurity": "KI & Cybersicherheit",
+            "Independent Software Projects": "Unabhängige Softwareprojekte",
+            "Engineering & Visual Design": "Ingenieur- und Visual Design",
+            "Sanad Tech": "Sanad Tech",
+            "Web Applications": "Webanwendungen",
+            "Mobile Application Development": "Entwicklung mobiler Anwendungen",
+            "AI for Cybersecurity": "KI für Cybersicherheit",
+            "Cybersecurity for AI Systems": "Cybersicherheit für KI-Systeme",
+            "AI and Cybersecurity Research": "Forschung zu KI und Cybersicherheit",
+            "Personal Portfolio Website": "Persönliche Portfolio-Webseite",
+            "Gallery Data Generator": "Generator für Galerie-Daten",
+            "Sanad Islamic App": "Islamische Sanad-App",
+            "Sanad Tech Platform": "Sanad-Tech-Plattform",
+            "Ibrahim Islamic App": "Islamische Ibrahim-App",
+            "Light and dark themes": "Helles und dunkles Farbschema",
+            "Responsive layouts": "Responsive Layouts",
+            "Filterable gallery for visual work": "Filterbare Galerie für visuelle Arbeiten"
+        }
+    };
+
     const defaultProfileConfig = {
         githubUrl: "",
         githubLabel: "",
@@ -1009,7 +1189,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const siteConfig = typeof profileConfig !== 'undefined' ? profileConfig : defaultProfileConfig;
-    const supportedLanguages = ['en', 'ar'];
+    const supportedLanguages = ['en', 'ar', 'de'];
     const supportedPalettes = new Set([
         'blue', 'emerald', 'coral', 'arctic', 'champagne', 'rose',
         'lime', 'teal', 'amethyst', 'copper'
@@ -1021,9 +1201,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function getLocalizedText(value) {
         if (typeof value === 'string') {
-            return currentLang === 'ar'
-                ? (translations.ar.content[value] || value)
-                : value;
+            if (currentLang === 'ar') {
+                return translations.ar.content[value] || value;
+            }
+            if (currentLang === 'de') {
+                return translations.de.content[value] || value;
+            }
+            return value;
         }
 
         if (!value || typeof value !== 'object') {
@@ -1466,7 +1650,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        langToggle.textContent = currentLang === 'ar' ? 'EN' : 'AR';
+        langToggle.textContent = currentLang === 'en' ? 'AR' : currentLang === 'ar' ? 'DE' : 'EN';
         langToggle.setAttribute('aria-label', translations[currentLang].switch_language);
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
@@ -1482,7 +1666,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     langToggle.addEventListener('click', () => {
-        currentLang = currentLang === 'en' ? 'ar' : 'en';
+        currentLang = currentLang === 'en' ? 'ar' : currentLang === 'ar' ? 'de' : 'en';
         localStorage.setItem('language', currentLang);
         applyLanguage();
     });
