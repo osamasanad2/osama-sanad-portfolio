@@ -8,6 +8,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightboxCaption = document.getElementById('lightboxCaption');
     const lightboxClose = document.getElementById('lightboxClose');
     const themeToggle = document.getElementById('themeToggle');
+    const palettePicker = document.getElementById('palettePicker');
+    const paletteToggle = document.getElementById('paletteToggle');
+    const paletteMenu = document.getElementById('paletteMenu');
+    const paletteOptions = document.querySelectorAll('.palette-option');
     const nameInteraction = document.getElementById('nameInteraction');
     const profileSkills = document.getElementById('profileSkills');
     const skillCategories = document.getElementById('skillCategories');
@@ -196,12 +200,15 @@ document.addEventListener('DOMContentLoaded', () => {
             const now = performance.now();
             context.clearRect(0, 0, width, height);
             const accentColor = getComputedStyle(document.body).getPropertyValue('--primary-color').trim();
+            const accentRgb = getComputedStyle(document.body).getPropertyValue('--primary-rgb').trim();
+            const endColor = getComputedStyle(document.body).getPropertyValue('--palette-end-bright').trim()
+                || getComputedStyle(document.body).getPropertyValue('--palette-end').trim();
+            const endRgb = getComputedStyle(document.body).getPropertyValue('--palette-end-bright-rgb').trim()
+                || getComputedStyle(document.body).getPropertyValue('--palette-end-rgb').trim();
             const codeColors = document.body.getAttribute('data-theme') === 'dark'
-                ? { javascript: '#f0abfc', python: '#5eead4', html: '#fb7185', css: '#c084fc', binary: '#a3e635' }
-                : { javascript: '#a21caf', python: '#0f766e', html: '#be123c', css: '#7e22ce', binary: '#4d7c0f' };
-            const galaxyColors = document.body.getAttribute('data-theme') === 'dark'
-                ? ['#5eead4', '#60a5fa', '#a6b97a']
-                : ['#0f766e', '#3b82f6', '#66733c'];
+                ? { javascript: endColor, python: accentColor, html: endColor, css: accentColor, binary: accentColor }
+                : { javascript: accentColor, python: endColor, html: accentColor, css: endColor, binary: accentColor };
+            const galaxyColors = [accentColor, endColor, accentColor];
             const codeBandTop = getCodeBandTop();
             const sectionPulseAge = sectionPulse ? now - sectionPulse.startedAt : Infinity;
 
@@ -218,13 +225,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     galaxy.x, galaxy.y, 0,
                     galaxy.x, galaxy.y, galaxy.radius
                 );
-                nebula.addColorStop(0, document.body.getAttribute('data-theme') === 'dark'
-                    ? 'rgba(94, 234, 212, 0.16)'
-                    : 'rgba(15, 118, 110, 0.09)');
-                nebula.addColorStop(0.48, document.body.getAttribute('data-theme') === 'dark'
-                    ? 'rgba(96, 165, 250, 0.065)'
-                    : 'rgba(59, 130, 246, 0.045)');
-                nebula.addColorStop(1, 'rgba(59, 130, 246, 0)');
+                nebula.addColorStop(0, `rgba(${accentRgb}, ${document.body.getAttribute('data-theme') === 'dark' ? 0.16 : 0.09})`);
+                nebula.addColorStop(0.48, `rgba(${endRgb}, ${document.body.getAttribute('data-theme') === 'dark' ? 0.065 : 0.045})`);
+                nebula.addColorStop(1, `rgba(${endRgb}, 0)`);
                 context.globalAlpha = 1;
                 context.fillStyle = nebula;
                 context.fillRect(
@@ -622,7 +625,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (reducedMotion) {
             new MutationObserver(drawNetwork).observe(document.body, {
                 attributes: true,
-                attributeFilter: ['data-theme']
+                attributeFilter: ['data-theme', 'data-palette']
             });
         }
 
@@ -710,6 +713,18 @@ document.addEventListener('DOMContentLoaded', () => {
             close_preview: "Close preview",
             switch_language: "Switch language",
             theme_toggle: "Toggle color theme",
+            palette_toggle: "Choose a color palette",
+            palette_heading: "Color palettes",
+            palette_blue: "Electric Blue",
+            palette_emerald: "Midnight Emerald",
+            palette_coral: "Sunset Coral",
+            palette_arctic: "Arctic Ice",
+            palette_champagne: "Champagne Gold",
+            palette_rose: "Dusty Rose",
+            palette_lime: "Cyber Lime",
+            palette_teal: "Teal Ocean",
+            palette_amethyst: "Amethyst",
+            palette_copper: "Burnt Copper",
             skill_level_project: "Used in projects",
             skill_level_working: "Working knowledge",
             skill_level_foundational: "Foundational knowledge",
@@ -830,6 +845,18 @@ document.addEventListener('DOMContentLoaded', () => {
             close_preview: "إغلاق المعاينة",
             switch_language: "Switch to English",
             theme_toggle: "تبديل السمة اللونية",
+            palette_toggle: "اختيار لوحة الألوان",
+            palette_heading: "لوحات الألوان",
+            palette_blue: "أزرق كهربائي",
+            palette_emerald: "زمرد منتصف الليل",
+            palette_coral: "مرجان الغروب",
+            palette_arctic: "جليد القطب",
+            palette_champagne: "ذهب الشمبانيا",
+            palette_rose: "وردي هادئ",
+            palette_lime: "ليموني سيبراني",
+            palette_teal: "محيط فيروزي",
+            palette_amethyst: "جمشت",
+            palette_copper: "نحاس محروق",
             github_ready: "حساب GitHub",
             github_missing: "حساب GitHub",
             github_card_title: "تصفّح شيفرتي",
@@ -983,6 +1010,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const siteConfig = typeof profileConfig !== 'undefined' ? profileConfig : defaultProfileConfig;
     const supportedLanguages = ['en', 'ar'];
+    const supportedPalettes = new Set([
+        'blue', 'emerald', 'coral', 'arctic', 'champagne', 'rose',
+        'lime', 'teal', 'amethyst', 'copper'
+    ]);
     let currentLang = supportedLanguages.includes(localStorage.getItem('language'))
         ? localStorage.getItem('language')
         : 'en';
@@ -1380,6 +1411,28 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    function applyPalette(palette) {
+        if (!supportedPalettes.has(palette)) {
+            return;
+        }
+
+        document.body.setAttribute('data-palette', palette);
+        localStorage.setItem('palette', palette);
+        paletteOptions.forEach((option) => {
+            option.setAttribute('aria-pressed', String(option.dataset.palette === palette));
+        });
+    }
+
+    function applySavedPalette() {
+        const savedPalette = localStorage.getItem('palette');
+        applyPalette(supportedPalettes.has(savedPalette) ? savedPalette : 'blue');
+    }
+
+    function setPaletteMenuOpen(isOpen) {
+        paletteMenu.hidden = !isOpen;
+        paletteToggle.setAttribute('aria-expanded', String(isOpen));
+    }
+
     function applyLanguage() {
         document.documentElement.lang = currentLang;
         document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
@@ -1408,6 +1461,7 @@ document.addEventListener('DOMContentLoaded', () => {
         langToggle.textContent = currentLang === 'ar' ? 'English' : 'العربية';
         langToggle.setAttribute('aria-label', translations[currentLang].switch_language);
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
+        paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
         renderHeroSkills();
         renderSkillCategories();
         renderLearningGoals();
@@ -1425,6 +1479,24 @@ document.addEventListener('DOMContentLoaded', () => {
         applyLanguage();
     });
 
+    paletteToggle.addEventListener('click', () => {
+        setPaletteMenuOpen(paletteMenu.hidden);
+    });
+
+    paletteOptions.forEach((option) => {
+        option.addEventListener('click', () => {
+            applyPalette(option.dataset.palette);
+            setPaletteMenuOpen(false);
+            paletteToggle.focus();
+        });
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!palettePicker.contains(event.target)) {
+            setPaletteMenuOpen(false);
+        }
+    });
+
     filterBtns.forEach((btn) => {
         btn.addEventListener('click', () => setActiveFilter(btn.dataset.filter));
     });
@@ -1440,11 +1512,16 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.key === 'Escape' && lightbox.classList.contains('active')) {
             closeLightbox();
         }
+        if (event.key === 'Escape' && !paletteMenu.hidden) {
+            setPaletteMenuOpen(false);
+            paletteToggle.focus();
+        }
     });
 
     themeToggle.addEventListener('click', toggleTheme);
 
     applySavedTheme();
+    applySavedPalette();
     applyLanguage();
     renderExperience();
     renderInterests();
