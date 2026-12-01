@@ -1466,7 +1466,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        langToggle.textContent = currentLang === 'ar' ? 'English' : 'العربية';
+        langToggle.textContent = currentLang === 'ar' ? 'EN' : 'AR';
         langToggle.setAttribute('aria-label', translations[currentLang].switch_language);
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
