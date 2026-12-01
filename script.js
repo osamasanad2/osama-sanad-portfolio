@@ -134,8 +134,8 @@ document.addEventListener('DOMContentLoaded', () => {
             nodes = Array.from({ length: nodeCount }, () => ({
                 x: Math.random() * width,
                 y: Math.random() * height,
-                vx: (Math.random() - 0.5) * 0.22,
-                vy: (Math.random() - 0.5) * 0.22
+                vx: (Math.random() - 0.5) * 0.36,
+                vy: (Math.random() - 0.5) * 0.36
             }));
 
             const edgeBandWidth = Math.min(280, Math.max(56, width * 0.2));
@@ -164,8 +164,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     pendingSample: null,
                     transitionStartedAt: 0,
                     transitionSampleApplied: false,
-                    vx: (Math.random() - 0.5) * 0.12,
-                    vy: (Math.random() - 0.5) * 0.12,
+                    vx: (Math.random() - 0.5) * 0.18,
+                    vy: (Math.random() - 0.5) * 0.18,
                     visibleChars: reducedMotion
                         ? sample.text.length
                         : sample.text.length * (0.45 + Math.random() * 0.5),
@@ -223,7 +223,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? 1 - sectionPulseAge / 1300
                 : 0;
             galaxies.forEach((galaxy) => {
-                const rotation = reducedMotion ? 0 : now * 0.000035 * galaxy.direction;
+                const rotation = reducedMotion ? 0 : now * 0.000052 * galaxy.direction;
                 const nebula = context.createRadialGradient(
                     galaxy.x, galaxy.y, 0,
                     galaxy.x, galaxy.y, galaxy.radius
@@ -271,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 );
                 context.stroke();
 
-                const planetAngle = galaxy.phase + (reducedMotion ? 0 : now * 0.0002 * galaxy.direction);
+                const planetAngle = galaxy.phase + (reducedMotion ? 0 : now * 0.00030 * galaxy.direction);
                 context.globalAlpha = 0.75 + sectionGlow * 0.2;
                 context.fillStyle = galaxyColors[0];
                 context.shadowColor = galaxyColors[0];
