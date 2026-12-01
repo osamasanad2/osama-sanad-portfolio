@@ -26,6 +26,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const linkedinContact = document.getElementById('linkedinContact');
     const linkedinContactText = document.getElementById('linkedinContactText');
     const langToggle = document.getElementById('langToggle');
+    const languagePicker = document.getElementById('languagePicker');
+    const languageMenu = document.getElementById('languageMenu');
+    const languageOptions = document.querySelectorAll('.language-option');
     const interactionTimers = new WeakMap();
 
     function replayInteraction(element, activeClass, duration) {
@@ -1650,8 +1653,11 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        langToggle.textContent = currentLang === 'en' ? 'AR' : currentLang === 'ar' ? 'DE' : 'EN';
+        langToggle.textContent = currentLang.toUpperCase();
         langToggle.setAttribute('aria-label', translations[currentLang].switch_language);
+        languageOptions.forEach((option) => {
+            option.setAttribute('aria-pressed', String(option.dataset.language === currentLang));
+        });
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
         renderHeroSkills();
@@ -1665,14 +1671,29 @@ document.addEventListener('DOMContentLoaded', () => {
         renderCurrentGallery();
     }
 
+    function setLanguageMenuOpen(isOpen) {
+        languageMenu.hidden = !isOpen;
+        langToggle.setAttribute('aria-expanded', String(isOpen));
+    }
+
     langToggle.addEventListener('click', () => {
-        currentLang = currentLang === 'en' ? 'ar' : currentLang === 'ar' ? 'de' : 'en';
-        localStorage.setItem('language', currentLang);
-        applyLanguage();
+        setLanguageMenuOpen(languageMenu.hidden);
+        setPaletteMenuOpen(false);
+    });
+
+    languageOptions.forEach((option) => {
+        option.addEventListener('click', () => {
+            currentLang = option.dataset.language;
+            localStorage.setItem('language', currentLang);
+            applyLanguage();
+            setLanguageMenuOpen(false);
+            langToggle.focus();
+        });
     });
 
     paletteToggle.addEventListener('click', () => {
         setPaletteMenuOpen(paletteMenu.hidden);
+        setLanguageMenuOpen(false);
     });
 
     paletteOptions.forEach((option) => {
@@ -1686,6 +1707,9 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('click', (event) => {
         if (!palettePicker.contains(event.target)) {
             setPaletteMenuOpen(false);
+        }
+        if (!languagePicker.contains(event.target)) {
+            setLanguageMenuOpen(false);
         }
     });
 
@@ -1707,6 +1731,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.key === 'Escape' && !paletteMenu.hidden) {
             setPaletteMenuOpen(false);
             paletteToggle.focus();
+        }
+        if (event.key === 'Escape' && !languageMenu.hidden) {
+            setLanguageMenuOpen(false);
+            langToggle.focus();
         }
     });
 

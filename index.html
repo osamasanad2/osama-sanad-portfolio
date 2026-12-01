@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=23">
+    <link rel="stylesheet" href="style.css?v=25">
 </head>
 <body data-palette="blue">
     <canvas id="networkBackground" class="network-background" aria-hidden="true"></canvas>
@@ -52,7 +52,14 @@
                         <button class="palette-option" type="button" data-palette="copper" aria-pressed="false"><span class="palette-swatch swatch-copper" aria-hidden="true"></span><span data-i18n="palette_copper">Burnt Copper</span></button>
                     </div>
                 </div>
-                <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">AR</button>
+                <div class="language-picker" id="languagePicker">
+                    <button class="lang-toggle" id="langToggle" type="button" aria-label="Choose language" aria-expanded="false" aria-controls="languageMenu">EN</button>
+                    <div class="language-menu" id="languageMenu" role="menu" hidden>
+                        <button class="language-option" type="button" role="menuitem" data-language="en" aria-pressed="true">English</button>
+                        <button class="language-option" type="button" role="menuitem" data-language="ar" aria-pressed="false">العربية</button>
+                        <button class="language-option" type="button" role="menuitem" data-language="de" aria-pressed="false">Deutsch</button>
+                    </div>
+                </div>
             </div>
         </div>
         <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
@@ -302,6 +309,6 @@
 
     <script src="profile-data.js?v=2"></script>
     <script src="data.js?v=2"></script>
-    <script src="script.js?v=30"></script>
+    <script src="script.js?v=31"></script>
 </body>
 </html>
