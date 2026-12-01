@@ -1414,10 +1414,21 @@ body:not([data-theme="dark"]) .site-nav-links a {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     gap: 1rem;
+    position: relative;
+    z-index: 2;
 }
 
 .skill-category {
     padding: 1.35rem;
+    min-height: 100%;
+}
+
+.skill-category-visible {
+    opacity: 1;
+    transform: none;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-md);
 }
 
 .skill-category h3 {

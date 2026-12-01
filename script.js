@@ -1280,7 +1280,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         skillCategories.innerHTML = categories
             .map((category) => `
-                <article class="skill-category info-card reveal">
+                <article class="skill-category info-card skill-category-visible">
                     <h3>${getLocalizedText(category.title)}</h3>
                     <p>${getLocalizedText(category.description)}</p>
                     <ul class="skill-category-list">
