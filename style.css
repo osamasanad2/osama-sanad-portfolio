@@ -267,11 +267,33 @@ html[dir="rtl"] body {
 }
 
 /* Theme & Lang Toggle */
-.theme-toggle {
-    position: fixed;
-    bottom: 2rem;
-    width: 3.5rem;
+.topbar {
+    position: relative;
+    z-index: 4;
+    max-width: 1200px;
     height: 3.5rem;
+    margin: -5rem auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar .site-brand {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.topbar-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.theme-toggle {
+    position: relative;
+    width: 2.75rem;
+    height: 2.75rem;
     border-radius: 50%;
     background-color: var(--card-bg);
     color: var(--text-color);
@@ -288,12 +310,11 @@ html[dir="rtl"] body {
 }
 
 .theme-toggle {
-    left: 2rem;
+    left: auto;
 }
 
 html[dir="ltr"] .theme-toggle {
-    left: auto;
-    right: 2rem;
+    right: auto;
 }
 
 .theme-toggle:hover {
@@ -303,20 +324,20 @@ html[dir="ltr"] .theme-toggle {
 }
 
 .palette-picker {
-    position: fixed;
-    bottom: 6.25rem;
-    left: 2rem;
+    position: relative;
+    bottom: auto;
+    left: auto;
     z-index: 101;
 }
 
 html[dir="ltr"] .palette-picker {
-    right: 2rem;
+    right: auto;
     left: auto;
 }
 
 .palette-toggle {
-    width: 3.5rem;
-    height: 3.5rem;
+    width: 2.75rem;
+    height: 2.75rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -341,8 +362,10 @@ html[dir="ltr"] .palette-picker {
 
 .palette-menu {
     position: absolute;
-    bottom: calc(100% + 0.75rem);
-    left: 0;
+    top: calc(100% + 0.75rem);
+    bottom: auto;
+    right: 0;
+    left: auto;
     width: min(18rem, calc(100vw - 2rem));
     padding: 0.85rem;
     display: grid;
@@ -355,8 +378,19 @@ html[dir="ltr"] .palette-picker {
     box-shadow: var(--shadow-lg);
 }
 
+html[dir="rtl"] .palette-menu {
+    right: auto;
+    left: 0;
+}
+
 .palette-menu[hidden] {
     display: none;
+}
+
+.palette-menu {
+    max-height: min(70vh, 30rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
 }
 
 .palette-menu-title {
@@ -413,12 +447,12 @@ html[dir="ltr"] .palette-picker {
 .swatch-copper { --swatch-color: #a14e22; }
 
 .lang-toggle {
-    position: fixed;
-    bottom: 2rem;
-    left: 2rem;
+    position: relative;
+    bottom: auto;
+    left: auto;
     z-index: 100;
-    min-width: 5.5rem;
-    height: 3.5rem;
+    min-width: 4.5rem;
+    height: 2.75rem;
     padding: 0 1rem;
     border: 1px solid var(--border-color);
     border-radius: 999px;
@@ -431,7 +465,7 @@ html[dir="ltr"] .palette-picker {
 }
 
 html[dir="rtl"] .lang-toggle {
-    right: 2rem;
+    right: auto;
     left: auto;
 }
 
@@ -2271,6 +2305,15 @@ html[dir="rtl"] #linkedinContact {
         padding: 6rem 1rem 4rem;
     }
 
+    .topbar {
+        height: 3rem;
+        margin: -4.5rem auto 2rem;
+    }
+
+    .topbar-controls {
+        gap: 0.35rem;
+    }
+
     .site-nav {
         margin: 0 auto 3.5rem;
     }
@@ -2362,8 +2405,6 @@ html[dir="rtl"] #linkedinContact {
     }
     
     .theme-toggle {
-        bottom: 1rem;
-        left: 1rem;
         width: 3rem;
         height: 3rem;
         font-size: 1.2rem;
@@ -2371,20 +2412,33 @@ html[dir="rtl"] #linkedinContact {
 
     html[dir="ltr"] .theme-toggle {
         left: auto;
-        right: 1rem;
+        right: auto;
     }
 
     .lang-toggle {
-        bottom: 1rem;
-        left: 1rem;
         min-width: 4.5rem;
         height: 3rem;
         padding: 0 0.8rem;
     }
 
     html[dir="rtl"] .lang-toggle {
-        right: 1rem;
+        right: auto;
         left: auto;
+    }
+
+    .palette-picker {
+        bottom: auto;
+        left: auto;
+    }
+
+    html[dir="ltr"] .palette-picker {
+        right: auto;
+        left: auto;
+    }
+
+    .palette-menu {
+        width: min(18rem, calc(100vw - 2rem));
+        max-height: calc(100vh - 8rem);
     }
 }
 

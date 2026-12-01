@@ -21,66 +21,39 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=17">
+    <link rel="stylesheet" href="style.css?v=19">
 </head>
 <body data-palette="blue">
     <canvas id="networkBackground" class="network-background" aria-hidden="true"></canvas>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
-        <i class="fas fa-moon"></i>
-    </button>
-    <div class="palette-picker" id="palettePicker">
-        <button class="palette-toggle" id="paletteToggle" type="button" aria-label="Choose a color palette" aria-expanded="false" aria-controls="paletteMenu">
-            <i class="fas fa-palette" aria-hidden="true"></i>
-        </button>
-        <div class="palette-menu" id="paletteMenu" role="group" aria-labelledby="paletteMenuTitle" hidden>
-            <p class="palette-menu-title" id="paletteMenuTitle" data-i18n="palette_heading">Color palettes</p>
-            <button class="palette-option" type="button" data-palette="blue" aria-pressed="true">
-                <span class="palette-swatch swatch-blue" aria-hidden="true"></span>
-                <span data-i18n="palette_blue">Electric Blue</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="emerald" aria-pressed="false">
-                <span class="palette-swatch swatch-emerald" aria-hidden="true"></span>
-                <span data-i18n="palette_emerald">Midnight Emerald</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="coral" aria-pressed="false">
-                <span class="palette-swatch swatch-coral" aria-hidden="true"></span>
-                <span data-i18n="palette_coral">Sunset Coral</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="arctic" aria-pressed="false">
-                <span class="palette-swatch swatch-arctic" aria-hidden="true"></span>
-                <span data-i18n="palette_arctic">Arctic Ice</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="champagne" aria-pressed="false">
-                <span class="palette-swatch swatch-champagne" aria-hidden="true"></span>
-                <span data-i18n="palette_champagne">Champagne Gold</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="rose" aria-pressed="false">
-                <span class="palette-swatch swatch-rose" aria-hidden="true"></span>
-                <span data-i18n="palette_rose">Dusty Rose</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="lime" aria-pressed="false">
-                <span class="palette-swatch swatch-lime" aria-hidden="true"></span>
-                <span data-i18n="palette_lime">Cyber Lime</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="teal" aria-pressed="false">
-                <span class="palette-swatch swatch-teal" aria-hidden="true"></span>
-                <span data-i18n="palette_teal">Teal Ocean</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="amethyst" aria-pressed="false">
-                <span class="palette-swatch swatch-amethyst" aria-hidden="true"></span>
-                <span data-i18n="palette_amethyst">Amethyst</span>
-            </button>
-            <button class="palette-option" type="button" data-palette="copper" aria-pressed="false">
-                <span class="palette-swatch swatch-copper" aria-hidden="true"></span>
-                <span data-i18n="palette_copper">Burnt Copper</span>
-            </button>
-        </div>
-    </div>
-    <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">العربية</button>
-
     <header class="hero" id="home">
-        <div class="site-brand">
-            <a class="brand-mark" href="#home" aria-label="Osama Saleh Sanad home" data-i18n-aria="brand_home_aria">OSS<span>.</span></a>
+        <div class="topbar">
+            <div class="site-brand">
+                <a class="brand-mark" href="#home" aria-label="Osama Saleh Sanad home" data-i18n-aria="brand_home_aria">OSS<span>.</span></a>
+            </div>
+            <div class="topbar-controls" aria-label="Page settings">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="palette-picker" id="palettePicker">
+                    <button class="palette-toggle" id="paletteToggle" type="button" aria-label="Choose a color palette" aria-expanded="false" aria-controls="paletteMenu">
+                        <i class="fas fa-palette" aria-hidden="true"></i>
+                    </button>
+                    <div class="palette-menu" id="paletteMenu" role="group" aria-labelledby="paletteMenuTitle" hidden>
+                        <p class="palette-menu-title" id="paletteMenuTitle" data-i18n="palette_heading">Color palettes</p>
+                        <button class="palette-option" type="button" data-palette="blue" aria-pressed="true"><span class="palette-swatch swatch-blue" aria-hidden="true"></span><span data-i18n="palette_blue">Electric Blue</span></button>
+                        <button class="palette-option" type="button" data-palette="emerald" aria-pressed="false"><span class="palette-swatch swatch-emerald" aria-hidden="true"></span><span data-i18n="palette_emerald">Midnight Emerald</span></button>
+                        <button class="palette-option" type="button" data-palette="coral" aria-pressed="false"><span class="palette-swatch swatch-coral" aria-hidden="true"></span><span data-i18n="palette_coral">Sunset Coral</span></button>
+                        <button class="palette-option" type="button" data-palette="arctic" aria-pressed="false"><span class="palette-swatch swatch-arctic" aria-hidden="true"></span><span data-i18n="palette_arctic">Arctic Ice</span></button>
+                        <button class="palette-option" type="button" data-palette="champagne" aria-pressed="false"><span class="palette-swatch swatch-champagne" aria-hidden="true"></span><span data-i18n="palette_champagne">Champagne Gold</span></button>
+                        <button class="palette-option" type="button" data-palette="rose" aria-pressed="false"><span class="palette-swatch swatch-rose" aria-hidden="true"></span><span data-i18n="palette_rose">Dusty Rose</span></button>
+                        <button class="palette-option" type="button" data-palette="lime" aria-pressed="false"><span class="palette-swatch swatch-lime" aria-hidden="true"></span><span data-i18n="palette_lime">Cyber Lime</span></button>
+                        <button class="palette-option" type="button" data-palette="teal" aria-pressed="false"><span class="palette-swatch swatch-teal" aria-hidden="true"></span><span data-i18n="palette_teal">Teal Ocean</span></button>
+                        <button class="palette-option" type="button" data-palette="amethyst" aria-pressed="false"><span class="palette-swatch swatch-amethyst" aria-hidden="true"></span><span data-i18n="palette_amethyst">Amethyst</span></button>
+                        <button class="palette-option" type="button" data-palette="copper" aria-pressed="false"><span class="palette-swatch swatch-copper" aria-hidden="true"></span><span data-i18n="palette_copper">Burnt Copper</span></button>
+                    </div>
+                </div>
+                <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">العربية</button>
+            </div>
         </div>
         <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
             <div class="site-nav-links">
@@ -329,6 +302,6 @@
 
     <script src="profile-data.js?v=2"></script>
     <script src="data.js?v=2"></script>
-    <script src="script.js?v=27"></script>
+    <script src="script.js?v=28"></script>
 </body>
 </html>
