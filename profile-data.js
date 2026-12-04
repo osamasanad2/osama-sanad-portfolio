@@ -221,6 +221,21 @@ const profileConfig = {
             liveUrl: ""
         },
         {
+            name: "Sanad Academy",
+            overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
+            problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
+            featureHeading: "Planned Learning Scope",
+            features: [
+                "Planned courses and lessons",
+                "Planned in-browser code editor",
+                "Planned learner progress tracking and certificates"
+            ],
+            contribution: "Founder of Sanad Academy; developing the platform concept and learning vision.",
+            stack: [],
+            repoUrl: "https://github.com/osamasanad2/sanad-academy",
+            liveUrl: ""
+        },
+        {
             name: "Ibrahim Islamic App",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",

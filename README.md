@@ -1,6 +1,6 @@
 # Osama Saleh Sanad — Portfolio
 
-A bilingual English/Arabic portfolio presenting Osama Saleh Sanad's software development work, computer science education, interest in AI and cybersecurity, and engineering-design background.
+A bilingual English/Arabic portfolio presenting Osama Saleh Sanad's software development work, computer science education, Sanad Academy, interest in AI and cybersecurity, and engineering-design background.
 
 ## Features
 
@@ -12,6 +12,7 @@ A bilingual English/Arabic portfolio presenting Osama Saleh Sanad's software dev
 - Motion effects respect the user's reduced-motion preference
 - Software development, AI and cybersecurity interest, education, and project sections
 - Skill categories labeled by experience level
+- A Sanad Academy section and project entry for an Arabic-first programming-learning platform, including its bilingual teaching approach and planned technology learning paths
 - Filterable gallery for engineering and visual design work
 - Data generator for gallery items using Python
 

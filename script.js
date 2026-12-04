@@ -646,7 +646,7 @@ document.addEventListener('DOMContentLoaded', () => {
             og_description: "Software developer and University of the People computer science student exploring how artificial intelligence and cybersecurity can strengthen each other.",
             twitter_description: "Connecting software development, artificial intelligence, and cybersecurity through a long-term academic and technical journey.",
             name: "Osama Saleh Sanad",
-            profile_title: "Software Engineer | AI & Cybersecurity Interests | Architectural & Graphic Designer",
+            profile_title: "Software Engineer | Founder of Sanad Academy | AI & Cybersecurity Interests | Architectural & Graphic Designer",
             summary: "I build software to understand how things work—and how they can work better. As a computer science student, I am developing my software foundations while exploring how artificial intelligence and cybersecurity can shape safer, more capable applications.",
             location: "Giza, Egypt",
             view_cv: "View CV",
@@ -655,7 +655,7 @@ document.addEventListener('DOMContentLoaded', () => {
             nav_about: "About",
             nav_skills: "Skills",
             nav_research: "AI & Security",
-            nav_sanad: "Sanad Tech",
+            nav_academy: "Sanad Academy",
             nav_projects: "Projects",
             nav_contact: "Contact",
             nav_aria: "Main navigation",
@@ -699,9 +699,9 @@ document.addEventListener('DOMContentLoaded', () => {
             academic_note: "This is a future academic goal, not a completed qualification or confirmed program of study.",
             interests_eyebrow: "Areas of Interest",
             interests_heading: "Questions I want to keep exploring.",
-            sanad_eyebrow: "Founder · Sanad Tech",
-            sanad_description: "Sanad Tech is my initiative bringing together technology, engineering, and design. It reflects my interest in creating a space where software development, digital engineering, emerging technologies, and creative problem-solving can meet.",
-            sanad_link: "View the Sanad Tech Platform",
+            academy_eyebrow: "Founder · Sanad Academy",
+            academy_description: "Sanad Academy is an Arabic-first programming-learning platform designed to support learners worldwide. It teaches in Arabic while retaining English technical terminology, with learning paths across AI, cybersecurity, computing, programming, and mathematics. Its learning vision includes courses, lessons, an in-browser code editor, progress tracking, and certificates.",
+            academy_link: "View the Sanad Academy repository",
             projects_eyebrow: "Selected Work",
             projects_heading: "Projects that make the learning tangible.",
             projects_intro: "A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.",
@@ -768,7 +768,7 @@ document.addEventListener('DOMContentLoaded', () => {
             og_description: "مطور برمجيات وطالب علوم حاسوب في جامعة الشعب، يستكشف سبل التكامل بين الذكاء الاصطناعي والأمن السيبراني.",
             twitter_description: "أجمع بين تطوير البرمجيات والذكاء الاصطناعي والأمن السيبراني ضمن مسار أكاديمي وتقني طويل الأمد.",
             name: "أسامة صالح سند",
-            profile_title: "مهندس برمجيات | مهتم بالذكاء الاصطناعي والأمن السيبراني | مصمم معماري وجرافيك",
+            profile_title: "مهندس برمجيات | مؤسس أكاديمية سند | مهتم بالذكاء الاصطناعي والأمن السيبراني | مصمم معماري وجرافيك",
             summary: "أطوّر البرمجيات لأفهم كيف تعمل وكيف يمكن تحسينها. بصفتي طالب علوم حاسوب، أبني أساسًا متينًا في تطوير البرمجيات، وأستكشف دور الذكاء الاصطناعي والأمن السيبراني في إنشاء تطبيقات أكثر أمانًا وكفاءة.",
             location: "الجيزة، مصر",
             view_cv: "عرض السيرة الذاتية",
@@ -777,7 +777,7 @@ document.addEventListener('DOMContentLoaded', () => {
             nav_about: "نبذة عني",
             nav_skills: "المهارات",
             nav_research: "الذكاء الاصطناعي والأمن",
-            nav_sanad: "Sanad Tech",
+            nav_academy: "أكاديمية سند",
             nav_projects: "المشاريع",
             nav_contact: "تواصل معي",
             nav_aria: "التنقل الرئيسي",
@@ -824,9 +824,9 @@ document.addEventListener('DOMContentLoaded', () => {
             academic_note: "هذا هدف أكاديمي مستقبلي، وليس مؤهلًا حاصلًا عليه أو برنامجًا دراسيًا مؤكدًا.",
             interests_eyebrow: "مجالات الاهتمام",
             interests_heading: "أسئلة أواصل استكشافها.",
-            sanad_eyebrow: "مؤسس · Sanad Tech",
-            sanad_description: "Sanad Tech مبادرة تجمع التقنية والهندسة والتصميم. وتعكس اهتمامي بإنشاء مساحة تلتقي فيها البرمجيات والهندسة الرقمية والتقنيات الناشئة وحل المشكلات بأساليب إبداعية.",
-            sanad_link: "استكشف منصة Sanad Tech",
+            academy_eyebrow: "مؤسس · أكاديمية سند",
+            academy_description: "أكاديمية سند منصة لتعلم البرمجة، تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم. تقدم الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية، وتستهدف مسارات في الذكاء الاصطناعي والأمن السيبراني والحوسبة والبرمجة والرياضيات. وتشمل رؤيتها التعليمية دورات ودروسًا ومحررًا برمجيًا داخل المتصفح وتتبع التقدم وشهادات.",
+            academy_link: "عرض مستودع أكاديمية سند",
             projects_eyebrow: "أعمال مختارة",
             projects_heading: "مشاريع تحوّل التعلم إلى تطبيق.",
             projects_intro: "مجموعة من مشاريع البرمجيات والتطبيقات. يوضح كل مشروع غايته ونطاقه الموثق، مع تمييز التفاصيل التي لا تزال بحاجة إلى استكمال.",
@@ -982,6 +982,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Sanad Tech Platform": "منصة Sanad Tech",
                 "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.": "موقع ثنائي اللغة لمنصة Sanad Tech يعرض خدمات التقنية والهندسة والتصميم.",
                 "Provides a central online presence for the platform and a way to explore its services and creative work.": "يوفر حضورًا إلكترونيًا موحدًا للمنصة ومساحة لاستكشاف خدماتها وأعمالها الإبداعية.",
+                "Sanad Academy": "أكاديمية سند",
+                "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "منصة لتعلم البرمجة تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم، ويكون الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية.",
+                "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "توفير مسارات تعليمية منظمة في البرمجة والتقنية، من أساسيات علوم الحاسوب والخوارزميات إلى الذكاء الاصطناعي والأمن السيبراني والحوسبة والرياضيات.",
+                "Planned Learning Scope": "المسارات والميزات المخطط لها",
+                "Planned courses and lessons": "دورات ودروس مخطط لها",
+                "Planned in-browser code editor": "محرر برمجي داخل المتصفح ضمن الخطة",
+                "Planned learner progress tracking and certificates": "تتبع تقدم المتعلمين والشهادات ضمن الخطة",
+                "Founder of Sanad Academy; developing the platform concept and learning vision.": "مؤسس أكاديمية سند، وأعمل على تطوير فكرة المنصة ورؤيتها التعليمية.",
                 "Interactive portfolio gallery": "معرض أعمال تفاعلي",
                 "Service detail views": "صفحات تفصيلية للخدمات",
                 "WhatsApp integration": "تكامل مع WhatsApp",
@@ -1008,7 +1016,7 @@ document.addEventListener('DOMContentLoaded', () => {
         og_description: "Softwareentwickler und Informatikstudent an der University of the People, der die Verbindung von künstlicher Intelligenz und Cybersicherheit untersucht.",
         twitter_description: "Eine langfristige akademische und technische Entwicklung mit Fokus auf Softwareentwicklung, künstliche Intelligenz und Cybersicherheit.",
         name: "Osama Saleh Sanad",
-        profile_title: "Softwareentwickler | Interesse an KI und Cybersicherheit | Gründer von Sanad Tech",
+        profile_title: "Softwareentwickler | Gründer der Sanad Academy | Interesse an KI und Cybersicherheit | Architektur- und Grafikdesigner",
         summary: "Ich entwickle Software, um zu verstehen, wie Dinge funktionieren und wie sie besser werden können. Als Informatikstudent baue ich meine Grundlagen in der Softwareentwicklung aus und erkunde, wie künstliche Intelligenz und Cybersicherheit sicherere Anwendungen ermöglichen können.",
         location: "Gizeh, Ägypten",
         view_cv: "Lebenslauf ansehen",
@@ -1017,7 +1025,7 @@ document.addEventListener('DOMContentLoaded', () => {
         nav_about: "Über mich",
         nav_skills: "Fähigkeiten",
         nav_research: "KI & Sicherheit",
-        nav_sanad: "Sanad Tech",
+        nav_academy: "Sanad Academy",
         nav_projects: "Projekte",
         nav_contact: "Kontakt",
         nav_aria: "Hauptnavigation",
@@ -1064,9 +1072,9 @@ document.addEventListener('DOMContentLoaded', () => {
         academic_note: "Dies ist ein zukünftiges akademisches Ziel, kein bestehender Abschluss oder bestätigtes Programm.",
         interests_eyebrow: "Interessengebiete",
         interests_heading: "Fragen, die ich weiter erforsche.",
-        sanad_eyebrow: "Gründer · Sanad Tech",
-        sanad_description: "Sanad Tech ist meine Initiative, die Technologie, Ingenieurwesen und Gestaltung verbindet.",
-        sanad_link: "Sanad-Tech-Plattform ansehen",
+        academy_eyebrow: "Gründer · Sanad Academy",
+        academy_description: "Sanad Academy ist eine arabisch ausgerichtete Plattform zum Programmierenlernen für Lernende weltweit. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch. Geplant sind Lernpfade zu KI, Cybersicherheit, Informatik, Programmierung und Mathematik sowie Kurse, Lektionen, ein Code-Editor im Browser, Lernfortschritt und Zertifikate.",
+        academy_link: "Sanad-Academy-Repository ansehen",
         projects_eyebrow: "Ausgewählte Arbeiten",
         projects_heading: "Projekte, die das Lernen greifbar machen.",
         projects_intro: "Eine Auswahl von Software- und Anwendungsprojekten.",
@@ -1170,7 +1178,15 @@ document.addEventListener('DOMContentLoaded', () => {
             "Gallery Data Generator": "Generator für Galerie-Daten",
             "Sanad Islamic App": "Islamische Sanad-App",
             "Sanad Tech Platform": "Sanad-Tech-Plattform",
+            "Sanad Academy": "Sanad Academy",
             "Ibrahim Islamic App": "Islamische Ibrahim-App",
+            "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "Eine arabisch ausgerichtete Plattform zum Programmierenlernen für arabischsprachige Lernende und ein weltweites Publikum. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch.",
+            "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "Strukturierte Lernpfade für Programmierung und Technologie anbieten – von Informatikgrundlagen und Algorithmen bis hin zu KI, Cybersicherheit, Informatik und Mathematik.",
+            "Planned Learning Scope": "Geplanter Lernumfang",
+            "Planned courses and lessons": "Geplante Kurse und Lektionen",
+            "Planned in-browser code editor": "Geplanter Code-Editor im Browser",
+            "Planned learner progress tracking and certificates": "Geplante Lernfortschrittsverfolgung und Zertifikate",
+            "Founder of Sanad Academy; developing the platform concept and learning vision.": "Gründer der Sanad Academy; entwickelt das Plattformkonzept und die Lernvision.",
             "Light and dark themes": "Helles und dunkles Farbschema",
             "Responsive layouts": "Responsive Layouts",
             "Filterable gallery for visual work": "Filterbare Galerie für visuelle Arbeiten"
@@ -1364,6 +1380,7 @@ document.addEventListener('DOMContentLoaded', () => {
         programmingProjects.innerHTML = projects
             .map((project) => {
                 const stack = Array.isArray(project.stack) ? project.stack : [];
+                const features = Array.isArray(project.features) ? project.features : [];
                 const repoLink = project.repoUrl
                     ? `<a href="${project.repoUrl}" class="project-link" target="_blank" rel="noopener">${translations[currentLang].project_repo}</a>`
                     : '';
@@ -1384,18 +1401,18 @@ document.addEventListener('DOMContentLoaded', () => {
                             <h4>${translations[currentLang].project_problem}</h4>
                             <p>${getLocalizedText(project.problem)}</p>
                         </div>
-                        <div class="project-detail">
-                            <h4>${translations[currentLang].project_features}</h4>
-                            <ul>${project.features.map((feature) => `<li>${getLocalizedText(feature)}</li>`).join('')}</ul>
-                        </div>
+                        ${features.length ? `<div class="project-detail">
+                            <h4>${getLocalizedText(project.featureHeading || translations[currentLang].project_features)}</h4>
+                            <ul>${features.map((feature) => `<li>${getLocalizedText(feature)}</li>`).join('')}</ul>
+                        </div>` : ''}
                         <div class="project-detail">
                             <h4>${translations[currentLang].project_contribution}</h4>
                             <p>${getLocalizedText(project.contribution)}</p>
                         </div>
-                        <div class="project-stack-label">${translations[currentLang].stack_label}</div>
+                        ${stack.length ? `<div class="project-stack-label">${translations[currentLang].stack_label}</div>
                         <div class="project-stack">
                             ${stack.map((item) => `<span class="stack-tag">${item}</span>`).join('')}
-                        </div>
+                        </div>` : ''}
                         <div class="project-links">
                             ${repoLink || `<span class="project-link-placeholder">${translations[currentLang].project_repo_missing}</span>`}
                             ${liveLink || `<span class="project-link-placeholder">${translations[currentLang].project_live_missing}</span>`}
