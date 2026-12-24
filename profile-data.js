@@ -238,6 +238,7 @@ const profileConfig = {
         },
         {
             name: "Sanad Tech Platform",
+            image: "project-previews/sanad-tech.webp",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
@@ -248,7 +249,7 @@ const profileConfig = {
             contribution: "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.",
             stack: ["HTML", "CSS", "JavaScript", "GSAP"],
             repoUrl: "https://github.com/osamasanad2/SanadTech_platform",
-            liveUrl: ""
+            liveUrl: "https://osamasanad2.github.io/SanadTech_platform/"
         },
         {
             name: "Ibrahim Islamic App",
