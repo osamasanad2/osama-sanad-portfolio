@@ -167,21 +167,22 @@ const profileConfig = {
     programmingProjects: [
         {
             name: "Sanad Academy",
+            image: "project-previews/sanad-academy.svg",
             overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
-            featureHeading: "Planned Learning Scope",
             features: [
-                "Planned courses and lessons",
-                "Planned in-browser code editor",
-                "Planned learner progress tracking and certificates"
+                "7 complete courses (171 lessons) covering HTML, CSS, JavaScript, React, Angular, Python, and Java",
+                "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates",
+                "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture"
             ],
-            contribution: "Founder of Sanad Academy; developing the platform concept and learning vision.",
-            stack: [],
+            contribution: "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.",
+            stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL"],
             repoUrl: "https://github.com/osamasanad2/sanad-academy",
             liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
         },
         {
             name: "SanadLingo",
+            image: "project-previews/sanad-lingo.svg",
             overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
             problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
             features: [
@@ -196,6 +197,7 @@ const profileConfig = {
         },
         {
             name: "Personal Portfolio Website",
+            image: "project-previews/portfolio.svg",
             overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
             problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
             features: [
@@ -210,6 +212,7 @@ const profileConfig = {
         },
         {
             name: "Gallery Data Generator",
+            image: "project-previews/gallery-generator.svg",
             overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
             problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
             features: [
@@ -223,6 +226,7 @@ const profileConfig = {
         },
         {
             name: "Sanad Islamic App",
+            image: "project-previews/sanad-islamic.svg",
             overview: "An Android application project centered on daily Islamic practices and prayer information.",
             problem: "Brings commonly used daily worship features together in one mobile application.",
             features: [
@@ -230,13 +234,14 @@ const profileConfig = {
                 "Prayer times and adhan notifications",
                 "Duas and reminders"
             ],
-            contribution: "Individual responsibilities and implemented modules are to be documented.",
+            contribution: "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.",
             stack: ["Kotlin", "Android Jetpack", "MVVM", "Room"],
             repoUrl: "https://github.com/osamasanad2/Sanad_islamic_app",
             liveUrl: ""
         },
         {
             name: "Sanad Tech Platform",
+            image: "project-previews/sanad-tech.svg",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
@@ -244,13 +249,14 @@ const profileConfig = {
                 "Service detail views",
                 "WhatsApp integration"
             ],
-            contribution: "Specific design and development responsibilities are to be documented.",
+            contribution: "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.",
             stack: ["HTML", "CSS", "JavaScript", "GSAP"],
             repoUrl: "https://github.com/osamasanad2/SanadTech_platform",
             liveUrl: ""
         },
         {
             name: "Ibrahim Islamic App",
+            image: "project-previews/ibrahim-islamic.svg",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",
             features: [
@@ -258,7 +264,7 @@ const profileConfig = {
                 "Azkar, tasbeeh, duas, and qibla tools",
                 "Additional tools including zakat calculation and a Hijri calendar"
             ],
-            contribution: "Specific responsibilities and personally implemented features are to be documented.",
+            contribution: "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.",
             stack: ["Flutter", "Dart", "Firebase", "Google Maps", "Gemini AI", "Hive", "Riverpod"],
             repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app",
             liveUrl: ""

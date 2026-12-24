@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Personal developer and designer portfolio UI mockup">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="50%" stop-color="#11182c"/>
+      <stop offset="100%" stop-color="#0a1020"/>
+    </linearGradient>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+
+  <!-- Browser Window -->
+  <rect x="36" y="24" width="728" height="402" rx="14" fill="#0d1324" stroke="#23304d" stroke-width="1.5"/>
+
+  <!-- Top Navbar -->
+  <rect x="36" y="24" width="728" height="44" rx="14" fill="#121a30"/>
+  <rect x="36" y="54" width="728" height="14" fill="#121a30"/>
+  <line x1="36" y1="68" x2="764" y2="68" stroke="#23304d" stroke-width="1"/>
+
+  <circle cx="60" cy="46" r="4.5" fill="#f87171"/>
+  <circle cx="76" cy="46" r="4.5" fill="#fbbf24"/>
+  <circle cx="92" cy="46" r="4.5" fill="#34d399"/>
+
+  <text x="122" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#f8fafc">OSAMA<tspan fill="#60a5fa">.</tspan></text>
+
+  <!-- Nav links -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">
+    <text x="340" y="50" fill="#f8fafc" font-weight="600">Projects</text>
+    <text x="406" y="50">Skills</text>
+    <text x="456" y="50">Gallery</text>
+    <text x="514" y="50">Contact</text>
+  </g>
+
+  <!-- Dark / Light Theme Toggle Indicator -->
+  <rect x="668" y="34" width="76" height="24" rx="12" fill="#0b1020" stroke="#334155" stroke-width="1"/>
+  <circle cx="682" cy="46" r="8" fill="#6366f1"/>
+  <path d="M684 42 A4.5 4.5 0 1 0 684 50 A3.5 3.5 0 1 1 684 42 Z" fill="#f8fafc"/>
+  <circle cx="728" cy="46" r="4.5" fill="#fbbf24" opacity="0.85"/>
+  <text x="705" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#94a3b8">UI</text>
+
+  <!-- Hero Section -->
+  <rect x="58" y="86" width="684" height="122" rx="12" fill="#131c33" stroke="#253457" stroke-width="1"/>
+  <!-- Avatar circle -->
+  <circle cx="116" cy="147" r="34" fill="#1e2b4d" stroke="url(#heroGrad)" stroke-width="2.5"/>
+  <text x="116" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#93c5fd">OS</text>
+
+  <rect x="170" y="104" width="136" height="20" rx="10" fill="#1d2b4f"/>
+  <text x="238" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#60a5fa">DEVELOPER &amp; DESIGNER</text>
+
+  <text x="170" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">Osama Sanad</text>
+  <text x="170" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8">Crafting bilingual web apps, Flutter experiences &amp; clean visual systems.</text>
+
+  <!-- CTA Buttons -->
+  <rect x="594" y="128" width="126" height="34" rx="9" fill="url(#heroGrad)"/>
+  <text x="657" y="149" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#090d1a">View Projects</text>
+
+  <!-- Project Grid Header -->
+  <text x="60" y="232" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">Featured Projects</text>
+  <rect x="656" y="218" width="86" height="20" rx="10" fill="#17233f"/>
+  <text x="699" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#93c5fd">All • Web • App</text>
+
+  <!-- Project Card 1 -->
+  <rect x="58" y="246" width="216" height="158" rx="12" fill="#131c33" stroke="#253457" stroke-width="1"/>
+  <rect x="70" y="258" width="192" height="78" rx="8" fill="#0b1528"/>
+  <rect x="82" y="272" width="76" height="10" rx="4" fill="#38bdf8" opacity="0.8"/>
+  <rect x="82" y="290" width="144" height="8" rx="4" fill="#334155"/>
+  <rect x="82" y="306" width="110" height="8" rx="4" fill="#1e293b"/>
+  <text x="72" y="358" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Sanad Academy</text>
+  <text x="72" y="376" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">EdTech • Interactive Code</text>
+  <rect x="72" y="384" width="44" height="12" rx="6" fill="#1e3a5f"/>
+  <rect x="122" y="384" width="50" height="12" rx="6" fill="#1e3a5f"/>
+
+  <!-- Project Card 2 -->
+  <rect x="292" y="246" width="216" height="158" rx="12" fill="#131c33" stroke="#3b82f6" stroke-width="1.2"/>
+  <rect x="304" y="258" width="192" height="78" rx="8" fill="#0d2233"/>
+  <rect x="372" y="266" width="56" height="62" rx="8" fill="#14b8a6" opacity="0.25" stroke="#2dd4bf" stroke-width="1"/>
+  <circle cx="400" cy="297" r="12" fill="#fbbf24" opacity="0.85"/>
+  <text x="306" y="358" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Sanad Lingo</text>
+  <text x="306" y="376" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Flutter • Gamified Learning</text>
+  <rect x="306" y="384" width="48" height="12" rx="6" fill="#134e4a"/>
+  <rect x="360" y="384" width="46" height="12" rx="6" fill="#1e3a5f"/>
+
+  <!-- Project Card 3 -->
+  <rect x="526" y="246" width="216" height="158" rx="12" fill="#131c33" stroke="#253457" stroke-width="1"/>
+  <rect x="538" y="258" width="192" height="78" rx="8" fill="#171530"/>
+  <rect x="550" y="270" width="52" height="52" rx="8" fill="#6366f1" opacity="0.3"/>
+  <rect x="610" y="270" width="52" height="52" rx="8" fill="#818cf8" opacity="0.25"/>
+  <rect x="670" y="270" width="48" height="52" rx="8" fill="#38bdf8" opacity="0.25"/>
+  <text x="540" y="358" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">Sanad Tech</text>
+  <text x="540" y="376" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">Bilingual Web • Showcase</text>
+  <rect x="540" y="384" width="44" height="12" rx="6" fill="#312e81"/>
+  <rect x="590" y="384" width="54" height="12" rx="6" fill="#1e3a5f"/>
+</svg>

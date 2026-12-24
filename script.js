@@ -980,22 +980,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Morning and evening adhkar, daily wird, and tasbeeh": "أذكار الصباح والمساء والورد اليومي والتسبيح",
                 "Prayer times and adhan notifications": "مواقيت الصلاة وتنبيهات الأذان",
                 "Duas and reminders": "الأدعية والتذكيرات",
-                "Individual responsibilities and implemented modules are to be documented.": "سيُضاف لاحقًا توثيق المسؤوليات الفردية والوحدات المنفذة.",
+                "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.": "بنيت واجهة تطبيق Flutter ولوحة العبادات اليومية وعرض مواقيت الصلاة ووحدات الأذكار والتسبيح التفاعلية.",
                 "Sanad Tech Platform": "منصة Sanad Tech",
                 "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.": "موقع ثنائي اللغة لمنصة Sanad Tech يعرض خدمات التقنية والهندسة والتصميم.",
                 "Provides a central online presence for the platform and a way to explore its services and creative work.": "يوفر حضورًا إلكترونيًا موحدًا للمنصة ومساحة لاستكشاف خدماتها وأعمالها الإبداعية.",
                 "Sanad Academy": "أكاديمية سند",
                 "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "منصة لتعلم البرمجة تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم، ويكون الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية.",
                 "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "توفير مسارات تعليمية منظمة في البرمجة والتقنية، من أساسيات علوم الحاسوب والخوارزميات إلى الذكاء الاصطناعي والأمن السيبراني والحوسبة والرياضيات.",
-                "Planned Learning Scope": "المسارات والميزات المخطط لها",
-                "Planned courses and lessons": "دورات ودروس مخطط لها",
-                "Planned in-browser code editor": "محرر برمجي داخل المتصفح ضمن الخطة",
-                "Planned learner progress tracking and certificates": "تتبع تقدم المتعلمين والشهادات ضمن الخطة",
-                "Founder of Sanad Academy; developing the platform concept and learning vision.": "مؤسس أكاديمية سند، وأعمل على تطوير فكرة المنصة ورؤيتها التعليمية.",
+                "7 complete courses (171 lessons) covering HTML, CSS, JavaScript, React, Angular, Python, and Java": "7 مقررات كاملة (171 درسًا) تغطي HTML وCSS وJavaScript وReact وAngular وPython وJava",
+                "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates": "محررات شيفرة تفاعلية داخل المتصفح، واختبارات اجتياز للوحدات، وامتحانات نهائية، وشهادات قابلة للطباعة",
+                "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture": "واجهة ثنائية اللغة (عربي/إنجليزي) بدعم كامل لـ RTL/LTR مع واجهة خلفية مبنية بـ Django 5 وعقد OpenAPI",
+                "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "المؤسس ومطور Full-Stack؛ صممت معمارية منصة Next.js ثنائية اللغة ومنهج المقررات والمحررات التفاعلية وواجهة Django الخلفية.",
                 "Interactive portfolio gallery": "معرض أعمال تفاعلي",
                 "Service detail views": "صفحات تفصيلية للخدمات",
                 "WhatsApp integration": "تكامل مع WhatsApp",
-                "Specific design and development responsibilities are to be documented.": "سيُضاف لاحقًا توثيق مسؤوليات التصميم والتطوير المحددة.",
+                "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.": "صممت وطوّرت الموقع المتجاوب ثنائي اللغة، وحركات التمرير بـ GSAP، ونافذة عرض الأعمال التفاعلية، والتكامل المباشر مع WhatsApp.",
                 "Ibrahim Islamic App": "تطبيق إبراهيم الإسلامي",
                 "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.": "مشروع تطبيق Flutter يجمع أدوات القرآن والصلاة والعبادات وخدمات المجتمع.",
                 "Offers a range of everyday Islamic resources within one mobile experience.": "يوفر مجموعة من الموارد الإسلامية اليومية ضمن تجربة واحدة للهواتف.",
@@ -1009,7 +1008,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction": "أنماط أسئلة تفاعلية: اختيار من متعدد، ملء الفراغ، صح أو خطأ، وتوقع المخرجات",
                 "Unit checkpoints, XP and crown-based progression, and English/Arabic UI": "اختبارات نهاية الوحدات، ونظام نقاط XP والتيجان للتقدم، وواجهة بالعربية والإنجليزية",
                 "Designed and developed the Flutter application, course structure, and interactive learning flow.": "تصميم وتطوير تطبيق Flutter وبنية المسارات وتجربة التعلم التفاعلية.",
-                "Specific responsibilities and personally implemented features are to be documented.": "سيُضاف لاحقًا توثيق المسؤوليات والميزات التي نُفذت شخصيًا."
+                "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.": "طوّرت معمارية تطبيق Flutter ووحدات القرآن ومواقيت الصلاة، ودمجت المساعد الذكي والتخزين المحلي للعمل دون إنترنت."
             }
         }
     };
@@ -1192,11 +1191,13 @@ document.addEventListener('DOMContentLoaded', () => {
             "Ibrahim Islamic App": "Islamische Ibrahim-App",
             "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "Eine arabisch ausgerichtete Plattform zum Programmierenlernen für arabischsprachige Lernende und ein weltweites Publikum. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch.",
             "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "Strukturierte Lernpfade für Programmierung und Technologie anbieten – von Informatikgrundlagen und Algorithmen bis hin zu KI, Cybersicherheit, Informatik und Mathematik.",
-            "Planned Learning Scope": "Geplanter Lernumfang",
-            "Planned courses and lessons": "Geplante Kurse und Lektionen",
-            "Planned in-browser code editor": "Geplanter Code-Editor im Browser",
-            "Planned learner progress tracking and certificates": "Geplante Lernfortschrittsverfolgung und Zertifikate",
-            "Founder of Sanad Academy; developing the platform concept and learning vision.": "Gründer der Sanad Academy; entwickelt das Plattformkonzept und die Lernvision.",
+            "7 complete courses (171 lessons) covering HTML, CSS, JavaScript, React, Angular, Python, and Java": "7 vollständige Kurse (171 Lektionen) zu HTML, CSS, JavaScript, React, Angular, Python und Java",
+            "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates": "Interaktive Code-Editoren im Browser, Einheiten-Quizze, Abschlussprüfungen und druckbare Zertifikate",
+            "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture": "Zweisprachige Arabisch/Englisch-Oberfläche (RTL/LTR) mit Django-5- und OpenAPI-Backend-Architektur",
+            "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "Gründer und Full-Stack-Entwickler; entwarf die zweisprachige Next.js-Plattform, den Lehrplan, die interaktiven Editoren und die Django-Backend-API.",
+            "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.": "Entwicklung der mobilen Flutter-Oberfläche, des täglichen Gottesdienst-Dashboards, der Gebetszeitenansicht sowie interaktiver Adhkar- und Tasbih-Module.",
+            "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.": "Entwurf und Entwicklung der zweisprachigen responsiven Webseite, GSAP-Scroll-Animationen, des interaktiven Portfolio-Modals und der WhatsApp-Kontaktintegration.",
+            "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.": "Entwicklung der Flutter-Anwendungsarchitektur, der Koran- und Gebetszeiten-Module, der KI-Assistenten-Integration und des Offline-first-Speichers.",
             "Light and dark themes": "Helles und dunkles Farbschema",
             "Responsive layouts": "Responsive Layouts",
             "SanadLingo": "SanadLingo",
@@ -1404,8 +1405,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 const liveLink = project.liveUrl
                     ? `<a href="${project.liveUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_live}</a>`
                     : '';
+                const previewImage = project.image
+                    ? `<div class="project-preview"><img src="${project.image}" alt="${getLocalizedText(project.name)}" loading="lazy" decoding="async"></div>`
+                    : '';
                 return `
                     <article class="project-card">
+                        ${previewImage}
                         <div class="project-card-top">
                             <h3>${getLocalizedText(project.name)}</h3>
                             <span class="project-badge">${translations[currentLang].project_type}</span>

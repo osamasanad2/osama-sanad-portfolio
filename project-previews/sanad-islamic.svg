@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Sanad Islamic Android app mobile UI mockup">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06191a"/>
+      <stop offset="50%" stop-color="#0a2626"/>
+      <stop offset="100%" stop-color="#071824"/>
+    </linearGradient>
+    <linearGradient id="emeraldCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f4c45"/>
+      <stop offset="100%" stop-color="#09302e"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f3d27a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.25" r="0.5">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+
+  <!-- Subtle Geometric Pattern Accent -->
+  <g stroke="#d4af37" stroke-width="1" fill="none" opacity="0.12">
+    <polygon points="90,45 110,65 90,85 70,65"/>
+    <polygon points="710,365 730,385 710,405 690,385"/>
+    <circle cx="710" cy="70" r="32"/>
+    <circle cx="90" cy="380" r="28"/>
+  </g>
+
+  <!-- Left Feature Summary -->
+  <rect x="48" y="64" width="118" height="24" rx="12" fill="#0d3533" stroke="#d4af37" stroke-width="1"/>
+  <text x="107" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#f3d27a">ANDROID APP</text>
+
+  <text x="48" y="126" font-family="system-ui, sans-serif" font-size="27" font-weight="800" fill="#f8fafc">Sanad Islamic</text>
+  <text x="48" y="152" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Prayer times, daily adhkar &amp; tasbeeh</text>
+
+  <!-- Floating Adhkar Card Left -->
+  <rect x="48" y="182" width="224" height="108" rx="14" fill="#0c282b" stroke="#1a4e4c" stroke-width="1.2"/>
+  <text x="66" y="206" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f3d27a">MORNING ADHKAR</text>
+  <text x="254" y="206" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#34d399">أذكار الصباح</text>
+  <text x="66" y="236" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">سبحان الله وبحمده</text>
+  <text x="66" y="256" font-family="system-ui, sans-serif" font-size="10.5" fill="#94a3b8">SubhanAllahi wa bihamdihi</text>
+  <rect x="66" y="270" width="188" height="6" rx="3" fill="#07191b"/>
+  <rect x="66" y="270" width="132" height="6" rx="3" fill="url(#goldGrad)"/>
+
+  <!-- Tasbeeh Counter Card Left -->
+  <rect x="48" y="306" width="224" height="86" rx="14" fill="#0c282b" stroke="#1a4e4c" stroke-width="1.2"/>
+  <circle cx="92" cy="349" r="24" fill="#0f4c45" stroke="#d4af37" stroke-width="2"/>
+  <text x="92" y="355" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#f3d27a">33</text>
+  <text x="130" y="342" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Digital Tasbeeh</text>
+  <text x="130" y="360" font-family="system-ui, sans-serif" font-size="10.5" fill="#94a3b8">Haptic tap counter • 33/100</text>
+
+  <!-- Center Phone Frame -->
+  <rect x="314" y="22" width="244" height="406" rx="34" fill="#081619" stroke="#255452" stroke-width="3"/>
+  <rect x="326" y="34" width="220" height="382" rx="24" fill="#0a2024"/>
+  <rect x="402" y="40" width="68" height="12" rx="6" fill="#051012"/>
+
+  <!-- Phone Header: Next Prayer Card -->
+  <rect x="342" y="64" width="188" height="106" rx="16" fill="url(#emeraldCard)" stroke="#d4af37" stroke-width="1.2"/>
+  <!-- Crescent -->
+  <path d="M510 80 A10 10 0 1 0 510 100 A7.5 7.5 0 1 1 510 80 Z" fill="#f3d27a"/>
+  <text x="358" y="88" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#a7f3d0">NEXT PRAYER • MAGHRIB</text>
+  <text x="358" y="122" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#ffffff">06:18 PM</text>
+  <text x="358" y="144" font-family="system-ui, sans-serif" font-size="10.5" fill="#f3d27a">In 1h 24m • Sana'a</text>
+
+  <!-- Prayer Times List -->
+  <g font-family="system-ui, sans-serif" font-size="11.5">
+    <rect x="342" y="182" width="188" height="30" rx="8" fill="#0f2d32"/>
+    <text x="356" y="201" fill="#cbd5e1">Fajr</text>
+    <text x="516" y="201" text-anchor="end" fill="#94a3b8">04:52 AM</text>
+
+    <rect x="342" y="218" width="188" height="30" rx="8" fill="#0f2d32"/>
+    <text x="356" y="237" fill="#cbd5e1">Dhuhr</text>
+    <text x="516" y="237" text-anchor="end" fill="#94a3b8">12:08 PM</text>
+
+    <rect x="342" y="254" width="188" height="30" rx="8" fill="#0f2d32"/>
+    <text x="356" y="273" fill="#cbd5e1">Asr</text>
+    <text x="516" y="273" text-anchor="end" fill="#94a3b8">03:32 PM</text>
+
+    <rect x="342" y="290" width="188" height="32" rx="8" fill="#13423d" stroke="#d4af37" stroke-width="1"/>
+    <text x="356" y="310" font-weight="700" fill="#f3d27a">Maghrib</text>
+    <text x="516" y="310" text-anchor="end" font-weight="700" fill="#f3d27a">06:18 PM</text>
+
+    <rect x="342" y="328" width="188" height="30" rx="8" fill="#0f2d32"/>
+    <text x="356" y="347" fill="#cbd5e1">Isha</text>
+    <text x="516" y="347" text-anchor="end" fill="#94a3b8">07:34 PM</text>
+  </g>
+
+  <!-- Bottom Tab Bar -->
+  <rect x="342" y="370" width="188" height="32" rx="10" fill="#0d292e"/>
+  <text x="376" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#f3d27a">Prayer</text>
+  <text x="436" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#94a3b8">Adhkar</text>
+  <text x="496" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#94a3b8">Tasbeeh</text>
+
+  <!-- Right Floating Hijri Date Card -->
+  <rect x="590" y="136" width="166" height="176" rx="16" fill="#0c282b" stroke="#1a4e4c" stroke-width="1.2"/>
+  <text x="673" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#34d399">HIJRI CALENDAR</text>
+  <text x="673" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="30" font-weight="800" fill="#f3d27a">14</text>
+  <text x="673" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Rajab 1448</text>
+  <line x1="614" y1="252" x2="732" y2="252" stroke="#1a4e4c" stroke-width="1"/>
+  <text x="673" y="276" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#94a3b8">Offline-first • Ad-free</text>
+  <text x="673" y="294" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#34d399">Arabic &amp; English</text>
+</svg>
