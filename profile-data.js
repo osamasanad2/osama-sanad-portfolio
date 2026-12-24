@@ -167,7 +167,7 @@ const profileConfig = {
     programmingProjects: [
         {
             name: "Sanad Academy",
-            image: "project-previews/sanad-academy.svg",
+            image: "project-previews/sanad-academy.webp",
             overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
             features: [
@@ -182,7 +182,6 @@ const profileConfig = {
         },
         {
             name: "SanadLingo",
-            image: "project-previews/sanad-lingo.svg",
             overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
             problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
             features: [
@@ -197,7 +196,7 @@ const profileConfig = {
         },
         {
             name: "Personal Portfolio Website",
-            image: "project-previews/portfolio.svg",
+            image: "project-previews/portfolio.webp",
             overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
             problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
             features: [
@@ -208,11 +207,10 @@ const profileConfig = {
             contribution: "Designed and built the portfolio, including its interactive gallery and content presentation.",
             stack: ["HTML", "CSS", "JavaScript", "Python"],
             repoUrl: "https://github.com/osamasanad2/osama-sanad-portfolio",
-            liveUrl: ""
+            liveUrl: "https://osamasanad2.github.io/osama-sanad-portfolio/"
         },
         {
             name: "Gallery Data Generator",
-            image: "project-previews/gallery-generator.svg",
             overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
             problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
             features: [
@@ -226,7 +224,6 @@ const profileConfig = {
         },
         {
             name: "Sanad Islamic App",
-            image: "project-previews/sanad-islamic.svg",
             overview: "An Android application project centered on daily Islamic practices and prayer information.",
             problem: "Brings commonly used daily worship features together in one mobile application.",
             features: [
@@ -241,7 +238,6 @@ const profileConfig = {
         },
         {
             name: "Sanad Tech Platform",
-            image: "project-previews/sanad-tech.svg",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
@@ -256,7 +252,6 @@ const profileConfig = {
         },
         {
             name: "Ibrahim Islamic App",
-            image: "project-previews/ibrahim-islamic.svg",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",
             features: [
