@@ -701,6 +701,7 @@ document.addEventListener('DOMContentLoaded', () => {
             interests_heading: "Questions I want to keep exploring.",
             academy_eyebrow: "Founder · Sanad Academy",
             academy_description: "Sanad Academy is an Arabic-first programming-learning platform designed to support learners worldwide. It teaches in Arabic while retaining English technical terminology, with learning paths across AI, cybersecurity, computing, programming, and mathematics. Its learning vision includes courses, lessons, an in-browser code editor, progress tracking, and certificates.",
+            academy_live_link: "Visit Sanad Academy",
             academy_link: "View the Sanad Academy repository",
             projects_eyebrow: "Selected Work",
             projects_heading: "Projects that make the learning tangible.",
@@ -826,6 +827,7 @@ document.addEventListener('DOMContentLoaded', () => {
             interests_heading: "أسئلة أواصل استكشافها.",
             academy_eyebrow: "مؤسس · أكاديمية سند",
             academy_description: "أكاديمية سند منصة لتعلم البرمجة، تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم. تقدم الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية، وتستهدف مسارات في الذكاء الاصطناعي والأمن السيبراني والحوسبة والبرمجة والرياضيات. وتشمل رؤيتها التعليمية دورات ودروسًا ومحررًا برمجيًا داخل المتصفح وتتبع التقدم وشهادات.",
+            academy_live_link: "زيارة موقع أكاديمية سند",
             academy_link: "عرض مستودع أكاديمية سند",
             projects_eyebrow: "أعمال مختارة",
             projects_heading: "مشاريع تحوّل التعلم إلى تطبيق.",
@@ -1000,6 +1002,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Prayer times, Quran reading, audio, and tafsir": "مواقيت الصلاة وقراءة القرآن والاستماع إليه والتفسير",
                 "Azkar, tasbeeh, duas, and qibla tools": "الأذكار والتسبيح والأدعية وأدوات القبلة",
                 "Additional tools including zakat calculation and a Hijri calendar": "أدوات إضافية تشمل حساب الزكاة والتقويم الهجري",
+                "SanadLingo": "SanadLingo",
+                "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.": "تطبيق Flutter تفاعلي لتعلم البرمجة بأسلوب اللعب عبر دروس قصيرة وتحديات برمجية ومكافآت قائمة على التقدم.",
+                "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.": "يجعل أساسيات البرمجة سهلة الوصول من خلال مهام تفاعلية قصيرة وتغذية راجعة فورية ومسار تعليمي واضح.",
+                "16 beginner programming tracks (112 lessons and 704 questions)": "16 مسارًا تأسيسيًا في البرمجة (112 درسًا و704 أسئلة)",
+                "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction": "أنماط أسئلة تفاعلية: اختيار من متعدد، ملء الفراغ، صح أو خطأ، وتوقع المخرجات",
+                "Unit checkpoints, XP and crown-based progression, and English/Arabic UI": "اختبارات نهاية الوحدات، ونظام نقاط XP والتيجان للتقدم، وواجهة بالعربية والإنجليزية",
+                "Designed and developed the Flutter application, course structure, and interactive learning flow.": "تصميم وتطوير تطبيق Flutter وبنية المسارات وتجربة التعلم التفاعلية.",
                 "Specific responsibilities and personally implemented features are to be documented.": "سيُضاف لاحقًا توثيق المسؤوليات والميزات التي نُفذت شخصيًا."
             }
         }
@@ -1074,6 +1083,7 @@ document.addEventListener('DOMContentLoaded', () => {
         interests_heading: "Fragen, die ich weiter erforsche.",
         academy_eyebrow: "Gründer · Sanad Academy",
         academy_description: "Sanad Academy ist eine arabisch ausgerichtete Plattform zum Programmierenlernen für Lernende weltweit. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch. Geplant sind Lernpfade zu KI, Cybersicherheit, Informatik, Programmierung und Mathematik sowie Kurse, Lektionen, ein Code-Editor im Browser, Lernfortschritt und Zertifikate.",
+        academy_live_link: "Sanad Academy besuchen",
         academy_link: "Sanad-Academy-Repository ansehen",
         projects_eyebrow: "Ausgewählte Arbeiten",
         projects_heading: "Projekte, die das Lernen greifbar machen.",
@@ -1189,6 +1199,13 @@ document.addEventListener('DOMContentLoaded', () => {
             "Founder of Sanad Academy; developing the platform concept and learning vision.": "Gründer der Sanad Academy; entwickelt das Plattformkonzept und die Lernvision.",
             "Light and dark themes": "Helles und dunkles Farbschema",
             "Responsive layouts": "Responsive Layouts",
+            "SanadLingo": "SanadLingo",
+            "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.": "Eine spielerische Flutter-App zum Programmierenlernen mit kurzen Lektionen, interaktiven Coding-Aufgaben und fortschrittsbezogenen Belohnungen.",
+            "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.": "Macht Programmiergrundlagen durch kurze interaktive Missionen, direktes Feedback und einen klaren Lernpfad leicht zugänglich.",
+            "16 beginner programming tracks (112 lessons and 704 questions)": "16 Einsteiger-Programmierpfade (112 Lektionen und 704 Fragen)",
+            "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction": "Interaktive Frageformate: Multiple Choice, Lückentext, Richtig/Falsch und Ausgabevorhersage",
+            "Unit checkpoints, XP and crown-based progression, and English/Arabic UI": "Einheiten-Checkpoints, XP- und Kronen-Fortschritt sowie englische und arabische Oberfläche",
+            "Designed and developed the Flutter application, course structure, and interactive learning flow.": "Entwurf und Entwicklung der Flutter-Anwendung, Kursstruktur und des interaktiven Lernablaufs.",
             "Filterable gallery for visual work": "Filterbare Galerie für visuelle Arbeiten"
         }
     };

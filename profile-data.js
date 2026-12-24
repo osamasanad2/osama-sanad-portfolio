@@ -166,6 +166,35 @@ const profileConfig = {
     ],
     programmingProjects: [
         {
+            name: "Sanad Academy",
+            overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
+            problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
+            featureHeading: "Planned Learning Scope",
+            features: [
+                "Planned courses and lessons",
+                "Planned in-browser code editor",
+                "Planned learner progress tracking and certificates"
+            ],
+            contribution: "Founder of Sanad Academy; developing the platform concept and learning vision.",
+            stack: [],
+            repoUrl: "https://github.com/osamasanad2/sanad-academy",
+            liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
+        },
+        {
+            name: "SanadLingo",
+            overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
+            problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
+            features: [
+                "16 beginner programming tracks (112 lessons and 704 questions)",
+                "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction",
+                "Unit checkpoints, XP and crown-based progression, and English/Arabic UI"
+            ],
+            contribution: "Designed and developed the Flutter application, course structure, and interactive learning flow.",
+            stack: ["Flutter", "Dart", "BLoC", "GoRouter", "Freezed", "Firebase"],
+            repoUrl: "https://github.com/osamasanad2/sanad-lingo",
+            liveUrl: ""
+        },
+        {
             name: "Personal Portfolio Website",
             overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
             problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
@@ -218,21 +247,6 @@ const profileConfig = {
             contribution: "Specific design and development responsibilities are to be documented.",
             stack: ["HTML", "CSS", "JavaScript", "GSAP"],
             repoUrl: "https://github.com/osamasanad2/SanadTech_platform",
-            liveUrl: ""
-        },
-        {
-            name: "Sanad Academy",
-            overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
-            problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
-            featureHeading: "Planned Learning Scope",
-            features: [
-                "Planned courses and lessons",
-                "Planned in-browser code editor",
-                "Planned learner progress tracking and certificates"
-            ],
-            contribution: "Founder of Sanad Academy; developing the platform concept and learning vision.",
-            stack: [],
-            repoUrl: "https://github.com/osamasanad2/sanad-academy",
             liveUrl: ""
         },
         {
