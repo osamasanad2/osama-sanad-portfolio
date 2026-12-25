@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=20261225i">
+    <link rel="stylesheet" href="style.css?v=20261225j">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -94,10 +94,10 @@
         </div>
         <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
         <div class="site-nav-links">
+            <a href="#projects" data-i18n="nav_projects">Projects</a>
             <a href="#about" data-i18n="nav_about">About</a>
             <a href="#skills" data-i18n="nav_skills">Skills</a>
             <a href="#research" data-i18n="nav_research">AI & Security</a>
-            <a href="#projects" data-i18n="nav_projects">Projects</a>
             <a href="#contact" data-i18n="nav_contact">Contact</a>
         </div>
         </nav>
@@ -115,7 +115,7 @@
                     <a href="mailto:osamasanad2@yahoo.com" class="contact-link contact-action" data-contact-effect="email"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
                     <a href="https://wa.me/201214633339" class="contact-link contact-action" data-contact-effect="whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <span dir="ltr">+201214633339</span></a>
                     <button type="button" class="contact-link contact-action contact-location" data-contact-effect="location" data-i18n-aria="location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">Giza, Egypt</span></button>
-                    <a href="cv.html?v=20261225i" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
+                    <a href="cv.html?v=20261225j" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
                     <a href="#" class="contact-link hidden" id="githubContact" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span id="githubContactText">GitHub</span></a>
                     <a href="#" class="contact-link hidden" id="linkedinContact" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> <span id="linkedinContactText">LinkedIn</span></a>
                 </div>
@@ -134,6 +134,24 @@
     </header>
 
     <main class="container">
+        <section class="section section-hidden" id="projects">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="projects_eyebrow">Selected Work</p>
+                <h2 data-i18n="projects_heading">Projects that make the learning tangible.</h2>
+                <p class="section-description" data-i18n="projects_intro">
+                    A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.
+                </p>
+            </div>
+            <article class="info-card github-card reveal" id="githubCard"></article>
+            <div class="project-filters reveal" id="projectFilters" role="group" aria-label="Filter software projects" data-i18n-aria="project_filters_aria">
+                <button class="filter-btn active" type="button" data-project-filter="all" aria-pressed="true" data-i18n="proj_filter_all">All</button>
+                <button class="filter-btn" type="button" data-project-filter="web" aria-pressed="false" data-i18n="proj_filter_web">Web</button>
+                <button class="filter-btn" type="button" data-project-filter="mobile" aria-pressed="false" data-i18n="proj_filter_mobile">Mobile</button>
+                <button class="filter-btn" type="button" data-project-filter="automation" aria-pressed="false" data-i18n="proj_filter_automation">Automation</button>
+            </div>
+            <div class="programming-projects" id="programmingProjects"></div>
+        </section>
+
         <section class="section section-hidden" id="about">
             <div class="section-header reveal">
                 <p class="section-eyebrow" data-i18n="about_eyebrow">About</p>
@@ -154,34 +172,6 @@
                 </article>
                 <div class="highlight-grid" id="programmingHighlights"></div>
             </div>
-        </section>
-
-        <section class="section section-hidden" id="research">
-            <div class="section-header reveal">
-                <p class="section-eyebrow" data-i18n="research_eyebrow">Academic & Technical Interest</p>
-                <h2 data-i18n="research_heading">AI and cybersecurity—stronger in conversation.</h2>
-                <p class="section-description" data-i18n="research_intro">
-                    My long-term technical interest is the relationship between artificial intelligence and cybersecurity. I want to build sound foundations in both fields before pursuing deeper study and research.
-                </p>
-            </div>
-            <div class="research-grid">
-                <article class="research-card info-card reveal">
-                    <div class="highlight-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h3 data-i18n="ai_for_security_heading">AI for Cybersecurity</h3>
-                    <p data-i18n="ai_for_security">Exploring how machine learning and data analysis could support threat and anomaly detection, network intrusion monitoring, malware classification, and security analysis.</p>
-                </article>
-                <article class="research-card info-card reveal">
-                    <div class="highlight-icon"><i class="fas fa-lock"></i></div>
-                    <h3 data-i18n="security_for_ai_heading">Cybersecurity for AI</h3>
-                    <p data-i18n="security_for_ai">Learning how to secure AI applications and models, including AI security, adversarial machine learning, privacy-preserving approaches, and large language model security.</p>
-                </article>
-                <article class="research-card info-card reveal">
-                    <div class="highlight-icon"><i class="fas fa-network-wired"></i></div>
-                    <h3 data-i18n="intelligent_defense_heading">Intelligent Cyber Defense</h3>
-                    <p data-i18n="intelligent_defense">Interested in how intelligent systems, automation, and careful analysis may help security teams identify, understand, and respond to threats.</p>
-                </article>
-            </div>
-            <p class="research-note" data-i18n="research_note">These are areas I aim to explore through future coursework and research; they are not claims of advanced practical expertise.</p>
         </section>
 
         <section class="section section-hidden" id="skills">
@@ -233,49 +223,6 @@
             </article>
         </section>
 
-        <section class="section section-hidden" id="academic-goals">
-            <div class="section-header reveal">
-                <p class="section-eyebrow" data-i18n="academic_eyebrow">Future Academic Direction</p>
-                <h2 data-i18n="academic_heading">Building toward deeper study.</h2>
-                <p class="section-description" data-i18n="academic_intro">
-                    My long-term ambition is to pursue postgraduate study, potentially at the master’s level, in a field connecting artificial intelligence and cybersecurity. I want to first strengthen my foundations in computer science, machine learning, and security.
-                </p>
-            </div>
-            <div class="academic-goal-strip reveal">
-                <span data-i18n="academic_ai_security">Artificial Intelligence for Cybersecurity</span>
-                <span data-i18n="academic_secure_ai">Cybersecurity for AI Systems</span>
-                <span data-i18n="academic_intelligent_defense">Intelligent Cyber Defense</span>
-                <span data-i18n="academic_research">AI & Cybersecurity Research</span>
-            </div>
-            <p class="research-note" data-i18n="academic_note">This is a future academic goal, not a completed qualification or confirmed program of study.</p>
-        </section>
-
-        <section class="section section-hidden" id="interests">
-            <div class="section-header reveal">
-                <p class="section-eyebrow" data-i18n="interests_eyebrow">Areas of Interest</p>
-                <h2 data-i18n="interests_heading">Questions I want to keep exploring.</h2>
-            </div>
-            <div class="interest-list" id="professionalInterests"></div>
-        </section>
-
-        <section class="section section-hidden" id="projects">
-            <div class="section-header reveal">
-                <p class="section-eyebrow" data-i18n="projects_eyebrow">Selected Work</p>
-                <h2 data-i18n="projects_heading">Projects that make the learning tangible.</h2>
-                <p class="section-description" data-i18n="projects_intro">
-                    A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.
-                </p>
-            </div>
-            <article class="info-card github-card reveal" id="githubCard"></article>
-            <div class="project-filters reveal" id="projectFilters" role="group" aria-label="Filter software projects" data-i18n-aria="project_filters_aria">
-                <button class="filter-btn active" type="button" data-project-filter="all" aria-pressed="true" data-i18n="proj_filter_all">All</button>
-                <button class="filter-btn" type="button" data-project-filter="web" aria-pressed="false" data-i18n="proj_filter_web">Web</button>
-                <button class="filter-btn" type="button" data-project-filter="mobile" aria-pressed="false" data-i18n="proj_filter_mobile">Mobile</button>
-                <button class="filter-btn" type="button" data-project-filter="automation" aria-pressed="false" data-i18n="proj_filter_automation">Automation</button>
-            </div>
-            <div class="programming-projects" id="programmingProjects"></div>
-        </section>
-
         <section class="section gallery-section-header section-hidden" id="gallerySection">
             <div class="section-header reveal">
                 <p class="section-eyebrow">Engineering & Visual Design</p>
@@ -298,6 +245,42 @@
             </ul>
         </section>
         <section class="gallery-grid" id="galleryGrid" aria-label="Engineering and visual design portfolio" data-i18n-aria="gallery_aria"></section>
+
+        <section class="section section-hidden" id="research">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="research_eyebrow">Academic & Technical Interest</p>
+                <h2 data-i18n="research_heading">AI and cybersecurity—stronger in conversation.</h2>
+                <p class="section-description" data-i18n="research_intro">
+                    My long-term technical interest is the relationship between artificial intelligence and cybersecurity. I want to build sound foundations in both fields before pursuing deeper study and research.
+                </p>
+            </div>
+            <div class="research-grid">
+                <article class="research-card info-card reveal">
+                    <div class="highlight-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 data-i18n="ai_for_security_heading">AI for Cybersecurity</h3>
+                    <p data-i18n="ai_for_security">Exploring how machine learning and data analysis could support threat and anomaly detection, network intrusion monitoring, malware classification, and security analysis.</p>
+                </article>
+                <article class="research-card info-card reveal">
+                    <div class="highlight-icon"><i class="fas fa-lock"></i></div>
+                    <h3 data-i18n="security_for_ai_heading">Cybersecurity for AI</h3>
+                    <p data-i18n="security_for_ai">Learning how to secure AI applications and models, including AI security, adversarial machine learning, privacy-preserving approaches, and large language model security.</p>
+                </article>
+                <article class="research-card info-card reveal">
+                    <div class="highlight-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3 data-i18n="intelligent_defense_heading">Intelligent Cyber Defense</h3>
+                    <p data-i18n="intelligent_defense">Interested in how intelligent systems, automation, and careful analysis may help security teams identify, understand, and respond to threats.</p>
+                </article>
+            </div>
+            <p class="research-note" data-i18n="research_note">These are areas I aim to explore through future coursework and research; they are not claims of advanced practical expertise.</p>
+        </section>
+
+        <section class="section section-hidden" id="interests">
+            <div class="section-header reveal">
+                <p class="section-eyebrow" data-i18n="interests_eyebrow">Areas of Interest</p>
+                <h2 data-i18n="interests_heading">Questions I want to keep exploring.</h2>
+            </div>
+            <div class="interest-list" id="professionalInterests"></div>
+        </section>
 
         <section class="section contact-section section-hidden" id="contact">
             <div class="contact-card reveal">
@@ -334,8 +317,8 @@
         <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
 
-    <script src="profile-data.js?v=20261225i"></script>
-    <script src="data.js?v=20261225i"></script>
-    <script src="script.js?v=20261225i"></script>
+    <script src="profile-data.js?v=20261225j"></script>
+    <script src="data.js?v=20261225j"></script>
+    <script src="script.js?v=20261225j"></script>
 </body>
 </html>
