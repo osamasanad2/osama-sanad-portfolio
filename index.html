@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=20261225n">
+    <link rel="stylesheet" href="style.css?v=20261225o">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -116,7 +116,7 @@
                     <a href="mailto:osamasanad2@yahoo.com" class="contact-link contact-action" data-contact-effect="email"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
                     <a href="https://wa.me/201214633339" class="contact-link contact-action" data-contact-effect="whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <span dir="ltr">+201214633339</span></a>
                     <button type="button" class="contact-link contact-action contact-location" data-contact-effect="location" data-i18n-aria="location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">Giza, Egypt</span></button>
-                    <a href="cv.html?v=20261225n" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
+                    <a href="cv.html?v=20261225o" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
                     <a href="#" class="contact-link hidden" id="githubContact" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span id="githubContactText">GitHub</span></a>
                     <a href="#" class="contact-link hidden" id="linkedinContact" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> <span id="linkedinContactText">LinkedIn</span></a>
                 </div>
@@ -290,10 +290,17 @@
                 <p data-i18n="contact_description">
                     I welcome conversations about software development opportunities, AI-related projects, cybersecurity learning and research, engineering technology, and thoughtful product collaboration.
                 </p>
-                <div class="hero-actions">
-                    <a class="hero-action-btn primary" href="mailto:osamasanad2@yahoo.com" data-i18n="contact_button">Start a Conversation</a>
-                    <a class="hero-action-btn secondary" href="https://wa.me/201214633339" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>&nbsp;<span data-i18n="whatsapp_button">Chat on WhatsApp</span></a>
-                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="contact-form-row">
+                        <input type="text" id="cfName" class="contact-input" placeholder="Your name" data-i18n-placeholder="cf_name_placeholder" required>
+                        <input type="text" id="cfTopic" class="contact-input" placeholder="Project or topic (e.g. Web, Flutter, Design)" data-i18n-placeholder="cf_topic_placeholder">
+                    </div>
+                    <textarea id="cfMessage" class="contact-input contact-textarea" rows="3" placeholder="Tell me briefly about your project or inquiry..." data-i18n-placeholder="cf_message_placeholder" required></textarea>
+                    <div class="hero-actions">
+                        <button type="submit" class="hero-action-btn primary" data-send-via="whatsapp"><i class="fab fa-whatsapp"></i>&nbsp;<span data-i18n="cf_send_whatsapp">Send via WhatsApp</span></button>
+                        <button type="button" class="hero-action-btn secondary" id="cfEmailBtn" data-send-via="email"><i class="fas fa-envelope"></i>&nbsp;<span data-i18n="cf_send_email">Send via Email</span></button>
+                    </div>
+                </form>
                 <div class="contact-socials">
                     <a href="mailto:osamasanad2@yahoo.com" data-i18n="email">Email</a>
                     <a href="https://wa.me/201214633339" target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp</a>
@@ -318,12 +325,22 @@
         <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
 
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+        <div class="project-modal-backdrop" data-close-modal></div>
+        <div class="project-modal-dialog">
+            <button type="button" class="project-modal-close" id="projectModalClose" aria-label="Close preview" data-i18n-aria="close_preview">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="project-modal-body" id="projectModalBody"></div>
+        </div>
+    </div>
+
     <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria="back_to_top_aria">
         <i class="fas fa-arrow-up"></i>
     </button>
 
-    <script src="profile-data.js?v=20261225n"></script>
-    <script src="data.js?v=20261225n"></script>
-    <script src="script.js?v=20261225n"></script>
+    <script src="profile-data.js?v=20261225o"></script>
+    <script src="data.js?v=20261225o"></script>
+    <script src="script.js?v=20261225o"></script>
 </body>
 </html>

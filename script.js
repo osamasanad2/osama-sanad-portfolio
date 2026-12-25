@@ -729,10 +729,22 @@ document.addEventListener('DOMContentLoaded', () => {
         copy_email_copied: "Kopiert!",
         copy_email_aria: "E-Mail-Adresse kopieren",
         back_to_top_aria: "Nach oben",
+        project_details: "Details",
+        cf_name_placeholder: "Ihr Name",
+        cf_topic_placeholder: "Projekt oder Thema (z. B. Web, Flutter, Design)",
+        cf_message_placeholder: "Erzählen Sie kurz von Ihrem Projekt oder Anliegen...",
+        cf_send_whatsapp: "Über WhatsApp senden",
+        cf_send_email: "Per E-Mail senden",
             copy_email: "Copy",
             copy_email_copied: "Copied!",
             copy_email_aria: "Copy email address",
             back_to_top_aria: "Back to top",
+            project_details: "Details",
+            cf_name_placeholder: "Your name",
+            cf_topic_placeholder: "Project or topic (e.g. Web, Flutter, Design)",
+            cf_message_placeholder: "Tell me briefly about your project or inquiry...",
+            cf_send_whatsapp: "Send via WhatsApp",
+            cf_send_email: "Send via Email",
             footer_tagline: "Building thoughtfully. Learning continuously.",
             close_preview: "Close preview",
             switch_language: "Switch language",
@@ -882,6 +894,12 @@ document.addEventListener('DOMContentLoaded', () => {
             copy_email_copied: "تم النسخ!",
             copy_email_aria: "نسخ البريد الإلكتروني",
             back_to_top_aria: "العودة للأعلى",
+            project_details: "التفاصيل",
+            cf_name_placeholder: "اسمك",
+            cf_topic_placeholder: "نوع المشروع أو الموضوع (ويب، Flutter، تصميم...)",
+            cf_message_placeholder: "اكتب نبذة سريعة عن مشروعك أو استفسارك...",
+            cf_send_whatsapp: "إرسال عبر واتساب",
+            cf_send_email: "إرسال عبر البريد",
             footer_tagline: "أبني بعناية، وأتعلم باستمرار.",
             close_preview: "إغلاق المعاينة",
             switch_language: "Switch to English",
@@ -1464,6 +1482,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         programmingProjects.innerHTML = projects
             .map((project) => {
+                const projectIndex = allProjects.indexOf(project);
                 const stack = Array.isArray(project.stack) ? project.stack : [];
                 const features = Array.isArray(project.features) ? project.features : [];
                 const repoLink = project.repoUrl
@@ -1476,7 +1495,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     ? 'project-preview project-preview--mobile'
                     : 'project-preview';
                 const previewImage = project.image
-                    ? `<div class="${previewClass}"><img src="${project.image}" alt="${getLocalizedText(project.name)}" loading="lazy" decoding="async"></div>`
+                    ? `<button type="button" class="${previewClass} project-preview-trigger" data-open-project="${projectIndex}" aria-label="${getLocalizedText(project.name)}"><img src="${project.image}" alt="${getLocalizedText(project.name)}" loading="lazy" decoding="async"></button>`
                     : '';
                 return `
                     <article class="project-card">
@@ -1508,6 +1527,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <div class="project-links">
                             ${repoLink || `<span class="project-link-placeholder">${translations[currentLang].project_repo_missing}</span>`}
                             ${liveLink || `<span class="project-link-placeholder">${translations[currentLang].project_live_missing}</span>`}
+                            <button type="button" class="project-link secondary project-details-btn" data-open-project="${projectIndex}"><i class="fas fa-expand" aria-hidden="true"></i> ${translations[currentLang].project_details || 'Details'}</button>
                         </div>
                     </article>
                 `;
@@ -1752,6 +1772,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (translations[currentLang][key] !== undefined) {
                 element.textContent = translations[currentLang][key];
+            }
+        });
+
+        document.querySelectorAll('[data-i18n-placeholder]').forEach((element) => {
+            const key = element.getAttribute('data-i18n-placeholder');
+            if (translations[currentLang][key]) {
+                element.setAttribute('placeholder', translations[currentLang][key]);
             }
         });
 
@@ -2031,6 +2058,178 @@ document.addEventListener('DOMContentLoaded', () => {
                     icon.className = "far fa-copy";
                 }
             }, 2000);
+        });
+    }
+
+    // 1. Sticky Glass Navbar + Scroll Spy
+    const siteNavEl = document.querySelector(".site-nav");
+    const navLinks = Array.from(document.querySelectorAll('.site-nav-links a[href^="#"]'));
+    const trackedSections = navLinks
+        .map((link) => document.querySelector(link.getAttribute("href")))
+        .filter(Boolean);
+
+    if (siteNavEl) {
+        const navSpacer = document.createElement("div");
+        navSpacer.className = "site-nav-spacer";
+        navSpacer.setAttribute("aria-hidden", "true");
+        siteNavEl.parentNode.insertBefore(navSpacer, siteNavEl.nextSibling);
+
+        let navOriginTop = siteNavEl.getBoundingClientRect().top + window.scrollY;
+        const syncNavMetrics = () => {
+            if (!siteNavEl.classList.contains("is-floating")) {
+                navOriginTop = siteNavEl.getBoundingClientRect().top + window.scrollY;
+                navSpacer.style.height = siteNavEl.offsetHeight + "px";
+            }
+        };
+        window.addEventListener("resize", syncNavMetrics, { passive: true });
+        syncNavMetrics();
+
+        const updateStickyAndSpy = () => {
+            const scrollY = window.scrollY || document.documentElement.scrollTop;
+            const shouldFloat = scrollY > navOriginTop - 12;
+            siteNavEl.classList.toggle("is-floating", shouldFloat);
+            navSpacer.classList.toggle("active", shouldFloat);
+
+            const probeY = scrollY + 180;
+            let activeId = "";
+            for (const sec of trackedSections) {
+                if (sec.offsetTop <= probeY) {
+                    activeId = sec.id;
+                }
+            }
+            navLinks.forEach((link) => {
+                const isMatch = activeId && link.getAttribute("href") === "#" + activeId;
+                if (isMatch) {
+                    link.setAttribute("aria-current", "location");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+        };
+
+        window.addEventListener("scroll", updateStickyAndSpy, { passive: true });
+        updateStickyAndSpy();
+    }
+
+    // 2. Project Details Modal
+    const projectModal = document.getElementById("projectModal");
+    const projectModalBody = document.getElementById("projectModalBody");
+    const projectModalClose = document.getElementById("projectModalClose");
+
+    function closeProjectModal() {
+        if (!projectModal) return;
+        projectModal.hidden = true;
+        document.body.style.overflow = "";
+    }
+
+    function openProjectModal(index) {
+        if (!projectModal || !projectModalBody) return;
+        const allProjects = Array.isArray(siteConfig.programmingProjects) ? siteConfig.programmingProjects : [];
+        const project = allProjects[index];
+        if (!project) return;
+
+        const stack = Array.isArray(project.stack) ? project.stack : [];
+        const features = Array.isArray(project.features) ? project.features : [];
+        const repoLink = project.repoUrl
+            ? `<a href="${project.repoUrl}" class="project-link" target="_blank" rel="noopener">${translations[currentLang].project_repo}</a>`
+            : "";
+        const liveLink = project.liveUrl
+            ? `<a href="${project.liveUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_live}</a>`
+            : "";
+
+        projectModalBody.innerHTML = `
+            ${project.image ? `<div class="project-modal-media"><img src="${project.image}" alt="${getLocalizedText(project.name)}"></div>` : ""}
+            <div class="project-card-top">
+                <h3 id="projectModalTitle">${getLocalizedText(project.name)}</h3>
+                <span class="project-badge">${translations[currentLang].project_type}</span>
+            </div>
+            <div class="project-detail">
+                <h4>${translations[currentLang].project_overview}</h4>
+                <p>${getLocalizedText(project.overview)}</p>
+            </div>
+            <div class="project-detail">
+                <h4>${translations[currentLang].project_problem}</h4>
+                <p>${getLocalizedText(project.problem)}</p>
+            </div>
+            ${features.length ? `<div class="project-detail">
+                <h4>${getLocalizedText(project.featureHeading || translations[currentLang].project_features)}</h4>
+                <ul>${features.map((f) => `<li>${getLocalizedText(f)}</li>`).join("")}</ul>
+            </div>` : ""}
+            <div class="project-detail">
+                <h4>${translations[currentLang].project_contribution}</h4>
+                <p>${getLocalizedText(project.contribution)}</p>
+            </div>
+            ${stack.length ? `<div class="project-stack-label">${translations[currentLang].stack_label}</div>
+            <div class="project-stack">${stack.map((s) => `<span class="stack-tag">${s}</span>`).join("")}</div>` : ""}
+            <div class="project-links">
+                ${repoLink}
+                ${liveLink}
+            </div>
+        `;
+        projectModal.hidden = false;
+        document.body.style.overflow = "hidden";
+    }
+
+    if (programmingProjects) {
+        programmingProjects.addEventListener("click", (event) => {
+            const trigger = event.target.closest("[data-open-project]");
+            if (!trigger) return;
+            const idx = Number(trigger.getAttribute("data-open-project"));
+            if (!Number.isNaN(idx)) {
+                openProjectModal(idx);
+            }
+        });
+    }
+
+    if (projectModal) {
+        projectModal.addEventListener("click", (event) => {
+            if (event.target.hasAttribute("data-close-modal")) {
+                closeProjectModal();
+            }
+        });
+    }
+    if (projectModalClose) {
+        projectModalClose.addEventListener("click", closeProjectModal);
+    }
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && projectModal && !projectModal.hidden) {
+            closeProjectModal();
+        }
+    });
+
+    // 3. Smart Contact Form (WhatsApp & Email)
+    const contactForm = document.getElementById("contactForm");
+    const cfEmailBtn = document.getElementById("cfEmailBtn");
+
+    function buildContactPayload() {
+        const name = (document.getElementById("cfName")?.value || "").trim();
+        const topic = (document.getElementById("cfTopic")?.value || "").trim();
+        const message = (document.getElementById("cfMessage")?.value || "").trim();
+        const lines = [];
+        if (name) lines.push(`Name: ${name}`);
+        if (topic) lines.push(`Topic: ${topic}`);
+        if (message) lines.push(`Message: ${message}`);
+        return {
+            name,
+            topic: topic || "Portfolio Inquiry",
+            body: lines.length ? lines.join("\n") : "Hello Osama, I would like to discuss a project."
+        };
+    }
+
+    if (contactForm) {
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const payload = buildContactPayload();
+            const url = `https://wa.me/201214633339?text=${encodeURIComponent(payload.body)}`;
+            window.open(url, "_blank", "noopener");
+        });
+    }
+
+    if (cfEmailBtn) {
+        cfEmailBtn.addEventListener("click", () => {
+            const payload = buildContactPayload();
+            const mailto = `mailto:osamasanad2@yahoo.com?subject=${encodeURIComponent(payload.topic)}&body=${encodeURIComponent(payload.body)}`;
+            window.location.href = mailto;
         });
     }
 });
