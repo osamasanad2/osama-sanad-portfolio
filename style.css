@@ -2663,34 +2663,6 @@ html[dir="rtl"] #linkedinContact {
     transition: width 0.08s linear;
 }
 
-.copy-email-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    padding: 0.25rem 0.65rem;
-    border-radius: 999px;
-    border: 1px solid rgba(var(--primary-rgb), 0.42);
-    background: rgba(var(--primary-rgb), 0.14);
-    color: var(--text-color);
-    font: inherit;
-    font-size: 0.82rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), color var(--transition-fast);
-}
-
-.copy-email-btn:hover {
-    background: rgba(var(--primary-rgb), 0.28);
-    border-color: var(--primary-color);
-    transform: translateY(-1px);
-}
-
-.copy-email-btn.is-copied {
-    background: rgba(16, 185, 129, 0.22);
-    border-color: #10b981;
-    color: #34d399;
-}
-
 .back-to-top {
     position: fixed;
     inset-inline-end: 1.4rem;
