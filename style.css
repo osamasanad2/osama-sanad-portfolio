@@ -541,6 +541,7 @@ html[dir="rtl"] .lang-toggle {
 /* Hero Section */
 .hero {
     position: relative;
+    z-index: 30;
     padding: 8rem 2rem 6rem;
     text-align: center;
     overflow: hidden;
