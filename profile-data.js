@@ -182,20 +182,20 @@ const profileConfig = {
             liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
         },
         {
-            name: "SanadLingo",
-            category: "mobile",
-            image: "project-previews/sanad-lingo.webp",
-            overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
-            problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
+            name: "Sanad Tech Platform",
+            category: "web",
+            image: "project-previews/sanad-tech.webp?v=20261225",
+            overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
+            problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
-                "16 beginner programming tracks (112 lessons and 704 questions)",
-                "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction",
-                "Unit checkpoints, XP and crown-based progression, and English/Arabic UI"
+                "Interactive portfolio gallery",
+                "Service detail views",
+                "WhatsApp integration"
             ],
-            contribution: "Designed and developed the Flutter application, course structure, and interactive learning flow.",
-            stack: ["Flutter", "Dart", "BLoC", "GoRouter", "Freezed", "Firebase"],
-            repoUrl: "https://github.com/osamasanad2/sanad-lingo",
-            liveUrl: ""
+            contribution: "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.",
+            stack: ["HTML", "CSS", "JavaScript", "GSAP"],
+            repoUrl: "https://github.com/osamasanad2/SanadTech_platform",
+            liveUrl: "https://osamasanad2.github.io/SanadTech_platform/"
         },
         {
             name: "Personal Portfolio Website",
@@ -214,17 +214,35 @@ const profileConfig = {
             liveUrl: "https://osamasanad2.github.io/osama-sanad-portfolio/"
         },
         {
-            name: "Gallery Data Generator",
-            category: "automation",
-            overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
-            problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
+            name: "SanadLingo",
+            category: "mobile",
+            image: "project-previews/sanad-lingo.webp",
+            overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
+            problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
             features: [
-                "Scans gallery asset folders",
-                "Generates data for images, videos, and documents"
+                "16 beginner programming tracks (112 lessons and 704 questions)",
+                "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction",
+                "Unit checkpoints, XP and crown-based progression, and English/Arabic UI"
             ],
-            contribution: "Created the Python utility that builds the gallery data file.",
-            stack: ["Python", "Automation", "JavaScript"],
-            repoUrl: "",
+            contribution: "Designed and developed the Flutter application, course structure, and interactive learning flow.",
+            stack: ["Flutter", "Dart", "BLoC", "GoRouter", "Freezed", "Firebase"],
+            repoUrl: "https://github.com/osamasanad2/sanad-lingo",
+            liveUrl: ""
+        },
+        {
+            name: "Ibrahim Islamic App",
+            category: "mobile",
+            image: "project-previews/ibrahim-islamic.webp?v=20261225r",
+            overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
+            problem: "Offers a range of everyday Islamic resources within one mobile experience.",
+            features: [
+                "Prayer times, Quran reading, audio, and tafsir",
+                "Azkar, tasbeeh, duas, and qibla tools",
+                "Additional tools including zakat calculation and a Hijri calendar"
+            ],
+            contribution: "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.",
+            stack: ["Flutter", "Dart", "Firebase", "Google Maps", "Gemini AI", "Hive", "Riverpod"],
+            repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app",
             liveUrl: ""
         },
         {
@@ -244,35 +262,17 @@ const profileConfig = {
             liveUrl: ""
         },
         {
-            name: "Sanad Tech Platform",
-            category: "web",
-            image: "project-previews/sanad-tech.webp?v=20261225",
-            overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
-            problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
+            name: "Gallery Data Generator",
+            category: "automation",
+            overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
+            problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
             features: [
-                "Interactive portfolio gallery",
-                "Service detail views",
-                "WhatsApp integration"
+                "Scans gallery asset folders",
+                "Generates data for images, videos, and documents"
             ],
-            contribution: "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.",
-            stack: ["HTML", "CSS", "JavaScript", "GSAP"],
-            repoUrl: "https://github.com/osamasanad2/SanadTech_platform",
-            liveUrl: "https://osamasanad2.github.io/SanadTech_platform/"
-        },
-        {
-            name: "Ibrahim Islamic App",
-            category: "mobile",
-            image: "project-previews/ibrahim-islamic.webp?v=20261225r",
-            overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
-            problem: "Offers a range of everyday Islamic resources within one mobile experience.",
-            features: [
-                "Prayer times, Quran reading, audio, and tafsir",
-                "Azkar, tasbeeh, duas, and qibla tools",
-                "Additional tools including zakat calculation and a Hijri calendar"
-            ],
-            contribution: "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.",
-            stack: ["Flutter", "Dart", "Firebase", "Google Maps", "Gemini AI", "Hive", "Riverpod"],
-            repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app",
+            contribution: "Created the Python utility that builds the gallery data file.",
+            stack: ["Python", "Automation", "JavaScript"],
+            repoUrl: "",
             liveUrl: ""
         }
     ]
