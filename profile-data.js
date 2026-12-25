@@ -216,7 +216,7 @@ const profileConfig = {
         {
             name: "SanadLingo",
             category: "mobile",
-            image: "project-previews/sanad-lingo.webp",
+            image: "project-previews/sanad-lingo.webp?v=20261225t",
             overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
             problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
             features: [
