@@ -262,7 +262,7 @@ const profileConfig = {
         {
             name: "Ibrahim Islamic App",
             category: "mobile",
-            image: "project-previews/ibrahim-islamic.webp?v=20261225e",
+            image: "project-previews/ibrahim-islamic.webp?v=20261225r",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",
             features: [
