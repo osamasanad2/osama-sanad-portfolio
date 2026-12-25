@@ -3,20 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osama Saleh Sanad | CV</title>
+    <title>Osama Saleh Sanad | Curriculum Vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
     <style>
         @page {
             size: A4;
-            margin: 11mm 13mm;
+            margin: 13mm 15mm;
         }
 
         :root {
             color-scheme: light;
-            font-family: Arial, "DejaVu Sans", sans-serif;
-            color: #17243b;
-            background: #fff;
-            font-size: 8.5pt;
-            line-height: 1.3;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+            --navy: #0f2547;
+            --accent: #0b72cc;
+            --accent-soft: #eef5fc;
+            --accent-border: #cfe1f5;
+            --text: #1e293b;
+            --muted: #475569;
+            --subtle: #64748b;
+            --line: #cbd5e1;
+            --card-bg: #f8fafc;
+            font-family: "Inter", Arial, "DejaVu Sans", sans-serif;
+            color: var(--text);
+            background: #ffffff;
+            font-size: 9.3pt;
+            line-height: 1.5;
         }
 
         * {
@@ -25,6 +39,7 @@
 
         body {
             margin: 0;
+            background: #ffffff;
         }
 
         a {
@@ -32,63 +47,112 @@
             text-decoration: none;
         }
 
+        a:hover {
+            color: var(--accent);
+        }
+
+        /* Screen-only viewer toolbar */
+        .cv-toolbar {
+            display: none;
+        }
+
+        .cv-sheet {
+            width: 100%;
+        }
+
+        /* Header */
         .header {
             display: flex;
             align-items: center;
             gap: 6mm;
-            padding-bottom: 3mm;
-            border-bottom: 1.4px solid #142b52;
+            padding-bottom: 4.2mm;
+            border-bottom: 2px solid var(--navy);
         }
 
         .portrait {
-            width: 23mm;
-            height: 25mm;
+            width: 25mm;
+            height: 28mm;
             flex: 0 0 auto;
-            border-radius: 2mm;
+            border-radius: 2.8mm;
             object-fit: cover;
-            object-position: center 35%;
+            object-position: center 32%;
+            border: 1px solid var(--line);
         }
 
         .identity {
             min-width: 0;
+            flex: 1;
         }
 
         h1 {
-            margin: 0 0 1mm;
-            color: #142b52;
-            font-size: 23pt;
-            line-height: 1.05;
-            letter-spacing: 0.3pt;
+            margin: 0 0 1.2mm;
+            font-family: "Outfit", "Inter", Arial, sans-serif;
+            color: var(--navy);
+            font-size: 21pt;
+            font-weight: 700;
+            line-height: 1.08;
+            letter-spacing: 0.4pt;
         }
 
         .role {
-            margin: 0 0 1.5mm;
-            color: #0876d1;
-            font-size: 9.5pt;
-            font-weight: 700;
-        }
-
-        .contact {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.6mm 3mm;
-            color: #39465a;
-            font-size: 7.6pt;
+            margin: 0 0 2.2mm;
+            color: var(--accent);
+            font-size: 9.8pt;
+            font-weight: 600;
             line-height: 1.35;
         }
 
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.1mm 4.5mm;
+            color: var(--muted);
+            font-size: 8.5pt;
+            line-height: 1.42;
+        }
+
+        .contact-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 1.3mm;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        /* Sections */
         section {
-            margin-top: 3.2mm;
-            break-inside: avoid;
+            margin-top: 4.8mm;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            gap: 2.3mm;
+            margin: 0 0 2.6mm;
+            padding-bottom: 1.2mm;
+            border-bottom: 1px solid var(--line);
+            break-after: avoid;
+        }
+
+        .section-heading::before {
+            content: "";
+            width: 3mm;
+            height: 3mm;
+            border-radius: 0.8mm;
+            background: var(--accent);
+            flex: 0 0 auto;
         }
 
         h2 {
-            margin: 0 0 1.2mm;
-            padding-bottom: 0.8mm;
-            border-bottom: 0.6px solid #b8c5d5;
-            color: #142b52;
-            font-size: 9.2pt;
-            letter-spacing: 1.1pt;
+            margin: 0;
+            font-family: "Outfit", "Inter", Arial, sans-serif;
+            color: var(--navy);
+            font-size: 10.1pt;
+            font-weight: 700;
+            letter-spacing: 0.85pt;
             text-transform: uppercase;
         }
 
@@ -97,255 +161,532 @@
         }
 
         .summary {
-            color: #29364a;
-            font-size: 8.5pt;
-            line-height: 1.38;
+            color: var(--text);
+            font-size: 9.3pt;
+            line-height: 1.56;
         }
 
-        .education-row,
-        .entry-heading {
+        /* Education */
+        .edu-list {
             display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 3mm;
+            flex-direction: column;
+            gap: 2mm;
         }
 
         .education-row {
-            margin: 0 0 1.1mm;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 4mm;
         }
 
-        .education-title,
-        .entry-title {
-            font-size: 8.5pt;
-            font-weight: 700;
+        .education-title {
+            font-size: 9.3pt;
+            font-weight: 600;
+            color: var(--text);
         }
 
         .accent {
-            color: #0876d1;
+            color: var(--accent);
+            font-weight: 600;
         }
 
         .date,
         .entry-meta {
             flex: 0 0 auto;
-            color: #526177;
-            font-size: 7.7pt;
+            color: var(--subtle);
+            font-size: 8.5pt;
+            font-weight: 500;
         }
 
-        .skills {
+        /* Skills Grid */
+        .skills-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 0.7mm 5mm;
+            gap: 2.4mm 5mm;
         }
 
-        .skill-line {
-            color: #29364a;
-            font-size: 7.9pt;
-            line-height: 1.3;
-        }
-
-        .skill-line strong {
-            color: #17243b;
-        }
-
-        .note {
-            margin-top: 1mm;
-            color: #526177;
-            font-size: 7.3pt;
-            font-style: italic;
-        }
-
-        .entry {
-            margin-bottom: 1.8mm;
+        .skill-box {
+            padding: 2.2mm 3mm;
+            background: var(--card-bg);
+            border: 1px solid #e2e8f0;
+            border-left: 2.5px solid var(--accent);
+            border-radius: 1.8mm;
             break-inside: avoid;
         }
 
-        .entry:last-child {
-            margin-bottom: 0;
+        .skill-box-title {
+            font-size: 8.7pt;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.6mm;
         }
 
-        .entry-meta {
-            margin-left: auto;
-            text-align: right;
+        .skill-box-items {
+            color: var(--muted);
+            font-size: 8.4pt;
+            line-height: 1.42;
+        }
+
+        /* Projects */
+        .projects-list {
+            display: flex;
+            flex-direction: column;
+            gap: 3.1mm;
+        }
+
+        .project-item {
+            padding: 2.8mm 3.4mm;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 2mm;
+            break-inside: avoid;
+        }
+
+        .entry-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 3mm;
+            margin-bottom: 1mm;
+        }
+
+        .entry-title {
+            font-size: 9.6pt;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .project-links {
+            flex: 0 0 auto;
+            font-size: 8.2pt;
+            color: var(--accent);
+            font-weight: 600;
         }
 
         .entry-description {
-            margin-top: 0.4mm;
-            color: #29364a;
-            font-size: 8pt;
-            line-height: 1.3;
+            color: var(--text);
+            font-size: 8.9pt;
+            line-height: 1.48;
+            margin-bottom: 1.5mm;
         }
 
-        .project-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            column-gap: 6mm;
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.3mm;
         }
 
-        .project .entry-heading {
-            justify-content: flex-start;
+        .tag {
+            display: inline-block;
+            padding: 0.4mm 2.1mm;
+            background: var(--accent-soft);
+            border: 1px solid var(--accent-border);
+            color: var(--navy);
+            border-radius: 999px;
+            font-size: 7.7pt;
+            font-weight: 600;
         }
 
-        .project-stack {
-            color: #526177;
-            font-size: 7.4pt;
+        /* Experience */
+        .experience-list {
+            display: flex;
+            flex-direction: column;
+            gap: 3mm;
         }
 
+        .exp-item {
+            break-inside: avoid;
+        }
+
+        .exp-item .entry-description {
+            margin-bottom: 0;
+        }
+
+        /* Bottom 2-column info */
         .bottom-grid {
             display: grid;
-            grid-template-columns: 0.75fr 1.8fr;
-            gap: 6mm;
+            grid-template-columns: 0.85fr 1.65fr;
+            gap: 5.5mm;
+            margin-top: 4.8mm;
+            break-inside: avoid;
         }
 
         .bottom-grid section {
-            min-width: 0;
+            margin-top: 0;
         }
 
-        .interests {
-            color: #29364a;
-            font-size: 7.9pt;
-            line-height: 1.35;
+        .info-box {
+            padding: 2.8mm 3.4mm;
+            background: var(--card-bg);
+            border: 1px solid #e2e8f0;
+            border-radius: 2mm;
+            color: var(--text);
+            font-size: 8.8pt;
+            line-height: 1.52;
+        }
+
+        .lang-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.6mm 0;
+        }
+
+        .lang-row + .lang-row {
+            border-top: 1px dashed #cbd5e1;
+            margin-top: 0.9mm;
+            padding-top: 1.3mm;
         }
 
         @media screen {
             body {
-                width: 184mm;
-                min-height: 275mm;
-                margin: 12mm auto;
-                padding: 11mm 13mm;
-                box-shadow: 0 2mm 12mm #17243b22;
+                background: #eef2f7;
+                padding-bottom: 14mm;
+            }
+
+            .cv-toolbar {
+                position: sticky;
+                top: 0;
+                z-index: 20;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px 16px;
+                padding: 12px max(16px, calc((100% - 210mm) / 2));
+                background: rgba(15, 37, 71, 0.96);
+                backdrop-filter: blur(8px);
+                color: #ffffff;
+                box-shadow: 0 2px 12px rgba(15, 37, 71, 0.18);
+            }
+
+            .cv-toolbar-title {
+                font-family: "Outfit", sans-serif;
+                font-size: 1rem;
+                font-weight: 600;
+                letter-spacing: 0.01em;
+            }
+
+            .cv-toolbar-actions {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+
+            .toolbar-btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                padding: 7px 14px;
+                border-radius: 999px;
+                border: 1px solid rgba(255, 255, 255, 0.28);
+                background: rgba(255, 255, 255, 0.1);
+                color: #ffffff;
+                font-family: inherit;
+                font-size: 0.86rem;
+                font-weight: 600;
+                cursor: pointer;
+                transition: background 0.2s ease, transform 0.2s ease;
+            }
+
+            .toolbar-btn:hover {
+                background: rgba(255, 255, 255, 0.22);
+                color: #ffffff;
+                transform: translateY(-1px);
+            }
+
+            .toolbar-btn.primary {
+                background: #0b72cc;
+                border-color: #3b95e6;
+            }
+
+            .toolbar-btn.primary:hover {
+                background: #0960ad;
+            }
+
+            .cv-sheet {
+                width: min(210mm, calc(100% - 24px));
+                margin: 10mm auto 0;
+                padding: 13mm 15mm;
+                background: #ffffff;
+                border-radius: 3mm;
+                box-shadow: 0 4mm 16mm rgba(15, 37, 71, 0.1);
+            }
+        }
+
+        @media screen and (max-width: 680px) {
+            .cv-sheet {
+                padding: 6mm 5mm;
+                margin-top: 5mm;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4mm;
+            }
+
+            .skills-grid,
+            .bottom-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .education-row,
+            .entry-heading {
+                flex-direction: column;
+                gap: 0.6mm;
             }
         }
     </style>
 </head>
 <body>
-    <header class="header">
-        <img class="portrait" src="cv-profile.jpg" alt="Portrait of Osama Saleh Sanad">
-        <div class="identity">
-            <h1>OSAMA SALEH SANAD</h1>
-            <p class="role">Computer Science Student &nbsp;|&nbsp; Software Developer &nbsp;|&nbsp; AI &amp; Cybersecurity Interests</p>
-            <div class="contact">
-                <a href="mailto:osamasanad2@yahoo.com">osamasanad2@yahoo.com</a>
-                <span>+20 122 437 2180</span>
-                <span>Giza, Egypt</span>
-                <a href="https://www.linkedin.com/in/osama-sanad-29702136b/">linkedin.com/in/osama-sanad-29702136b</a>
-                <a href="https://github.com/osamasanad2">github.com/osamasanad2</a>
-                <a href="https://osamasanad2.github.io/osama-sanad-portfolio">Portfolio</a>
-            </div>
+    <div class="cv-toolbar" role="region" aria-label="CV actions">
+        <a class="toolbar-btn" href="index.html">← Back to Portfolio</a>
+        <span class="cv-toolbar-title">Osama Saleh Sanad — Curriculum Vitae</span>
+        <div class="cv-toolbar-actions">
+            <button class="toolbar-btn" type="button" onclick="window.print()">Print CV</button>
+            <a class="toolbar-btn primary" href="cv.Osama%20Sanadpdf.pdf" target="_blank" rel="noopener">Open PDF Version</a>
         </div>
-    </header>
+    </div>
 
-    <main>
-        <section>
-            <h2>Professional Summary</h2>
-            <p class="summary">
-                Computer Science student at University of the People building web and mobile applications through study and independent projects. Founder of Sanad Tech, bringing together technology, engineering, and design. Combines hands-on software projects with a background in architectural visualization and graphic design. Developing foundations in software engineering, networking, and cybersecurity, with a strong interest in the intersection of AI and security.
-            </p>
-        </section>
-
-        <section>
-            <h2>Education</h2>
-            <div class="education-row">
-                <p class="education-title">Bachelor of Science in Computer Science <span class="accent">| University of the People</span></p>
-                <span class="date">In progress</span>
-            </div>
-            <div class="education-row">
-                <p class="education-title">Diploma in Building Technician <span class="accent">| Yemeni Chinese Institute</span></p>
-                <span class="date">2023</span>
-            </div>
-            <div class="education-row">
-                <p class="education-title">Secondary School Certificate</p>
-                <span class="date">2018</span>
-            </div>
-        </section>
-
-        <section>
-            <h2>Technical Skills</h2>
-            <div class="skills">
-                <p class="skill-line"><strong>Programming:</strong> Python, JavaScript, Dart, Java, OOP, Git &amp; GitHub</p>
-                <p class="skill-line"><strong>Web:</strong> HTML, CSS, React, Angular, Node.js, Express.js</p>
-                <p class="skill-line"><strong>Mobile:</strong> Flutter, Android development, cross-platform applications</p>
-                <p class="skill-line"><strong>Networking &amp; Security:</strong> Networking fundamentals, Linux, Cisco Packet Tracer, cybersecurity fundamentals</p>
-                <p class="skill-line"><strong>AI:</strong> Artificial intelligence and machine learning fundamentals</p>
-                <p class="skill-line"><strong>Design:</strong> UI/UX, graphic design, Revit, AutoCAD, Lumion, 3D visualization</p>
-            </div>
-            <p class="note">Skills reflect a mix of project experience, working knowledge, and foundational learning.</p>
-        </section>
-
-        <section>
-            <h2>Selected Projects</h2>
-            <div class="project-grid">
-                <article class="entry project">
-                    <div class="entry-heading">
-                        <p class="entry-title">Personal Portfolio Website</p>
-                    </div>
-                    <p class="entry-description">Designed and built a responsive bilingual portfolio with an interactive project gallery and light/dark themes.</p>
-                    <p class="project-stack">HTML · CSS · JavaScript · Python</p>
-                </article>
-                <article class="entry project">
-                    <div class="entry-heading">
-                        <p class="entry-title">Gallery Data Generator</p>
-                    </div>
-                    <p class="entry-description">Created a Python utility that scans project folders and generates gallery data for the portfolio.</p>
-                    <p class="project-stack">Python · Automation · JavaScript</p>
-                </article>
-                <article class="entry project">
-                    <div class="entry-heading">
-                        <p class="entry-title">Sanad Islamic App</p>
-                    </div>
-                    <p class="entry-description">Android application project for daily practices, prayer information, and reminders.</p>
-                    <p class="project-stack">Kotlin · Android · MVVM · Room</p>
-                </article>
-                <article class="entry project">
-                    <div class="entry-heading">
-                        <p class="entry-title">Ibrahim Islamic App</p>
-                    </div>
-                    <p class="entry-description">Flutter application project bringing Quran, prayer, and daily-use tools together.</p>
-                    <p class="project-stack">Flutter · Dart · Firebase · Riverpod</p>
-                </article>
-            </div>
-        </section>
-
-        <section>
-            <h2>Professional Experience</h2>
-            <article class="entry">
-                <div class="entry-heading">
-                    <p class="entry-title">Founder <span class="accent">| Sanad Tech</span></p>
+    <div class="cv-sheet">
+        <header class="header">
+            <img class="portrait" src="cv-profile.jpg" alt="Portrait of Osama Saleh Sanad">
+            <div class="identity">
+                <h1>OSAMA SALEH SANAD</h1>
+                <p class="role">Software Developer &nbsp;|&nbsp; Founder of Sanad Academy &nbsp;|&nbsp; Computer Science Student</p>
+                <div class="contact-grid">
+                    <span class="contact-item"><span class="contact-label">Phone / WhatsApp:</span> <a href="https://wa.me/201214633339" dir="ltr">+201214633339</a></span>
+                    <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:osamasanad2@yahoo.com">osamasanad2@yahoo.com</a></span>
+                    <span class="contact-item"><span class="contact-label">Location:</span> Giza, Egypt</span>
+                    <span class="contact-item"><span class="contact-label">GitHub:</span> <a href="https://github.com/osamasanad2">github.com/osamasanad2</a></span>
+                    <span class="contact-item"><span class="contact-label">LinkedIn:</span> <a href="https://www.linkedin.com/in/osama-sanad-29702136b/">linkedin.com/in/osama-sanad-29702136b</a></span>
+                    <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://osamasanad2.github.io/osama-sanad-portfolio/">osamasanad2.github.io/osama-sanad-portfolio</a></span>
                 </div>
-                <p class="entry-description">Leading an initiative that brings together software development, engineering, and creative design.</p>
-            </article>
-            <article class="entry">
-                <div class="entry-heading">
-                    <p class="entry-title">Architectural &amp; Interior Designer <span class="accent">| Freelance</span></p>
-                    <span class="entry-meta">2025 – Present</span>
-                </div>
-                <p class="entry-description">Design architectural facades and interior layouts; produce 3D models and visualizations with Revit and Lumion.</p>
-            </article>
-            <article class="entry">
-                <div class="entry-heading">
-                    <p class="entry-title">Graphic Designer <span class="accent">| Freelance</span></p>
-                    <span class="entry-meta">2024 – Present</span>
-                </div>
-                <p class="entry-description">Create logos, posters, and visual materials using Adobe Photoshop and Illustrator.</p>
-            </article>
-            <article class="entry">
-                <div class="entry-heading">
-                    <p class="entry-title">Site Supervisor <span class="accent">| Freelance</span></p>
-                    <span class="entry-meta">2020 – Present</span>
-                </div>
-                <p class="entry-description">Supervise residential construction and help ensure construction work and reinforced-concrete formwork are carried out accurately.</p>
-            </article>
-        </section>
+            </div>
+        </header>
 
-        <div class="bottom-grid">
+        <main>
             <section>
-                <h2>Languages</h2>
-                <p class="interests">Arabic: Native<br>English: Upper-Intermediate (B2)</p>
+                <div class="section-heading">
+                    <h2>Professional Summary</h2>
+                </div>
+                <p class="summary">
+                    Software developer and Computer Science undergraduate at the University of the People building full-stack web platforms and cross-platform Flutter mobile applications. Founder of <strong>Sanad Academy</strong>, an Arabic-first interactive programming platform, and <strong>Sanad Tech</strong>, an initiative uniting software development, engineering, and visual design. Brings a disciplined architectural and graphic design background to user interface clarity, alongside growing academic focus on networking, cybersecurity, and AI security.
+                </p>
             </section>
+
             <section>
-                <h2>AI &amp; Cybersecurity Interests</h2>
-                <p class="interests">Interested in AI for cybersecurity, including threat detection and intelligent defense, and in securing AI systems. These are developing learning and future academic interests, not claims of advanced expertise.</p>
+                <div class="section-heading">
+                    <h2>Education</h2>
+                </div>
+                <div class="edu-list">
+                    <div class="education-row">
+                        <p class="education-title">Bachelor of Science in Computer Science <span class="accent">| University of the People</span></p>
+                        <span class="date">In Progress</span>
+                    </div>
+                    <div class="education-row">
+                        <p class="education-title">Diploma in Building Technician <span class="accent">| Yemeni Chinese Institute</span></p>
+                        <span class="date">2023</span>
+                    </div>
+                    <div class="education-row">
+                        <p class="education-title">Secondary School Certificate</p>
+                        <span class="date">2018</span>
+                    </div>
+                </div>
             </section>
-        </div>
-    </main>
+
+            <section>
+                <div class="section-heading">
+                    <h2>Technical Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-box">
+                        <p class="skill-box-title">Programming Languages &amp; Core</p>
+                        <p class="skill-box-items">JavaScript, TypeScript, Python, Dart, Java, OOP, Problem Solving, Git &amp; GitHub</p>
+                    </div>
+                    <div class="skill-box">
+                        <p class="skill-box-title">Web Development</p>
+                        <p class="skill-box-items">HTML5, CSS3, Next.js, React, Angular, Tailwind CSS, Node.js, Express.js, Django, PostgreSQL</p>
+                    </div>
+                    <div class="skill-box">
+                        <p class="skill-box-title">Mobile Application Development</p>
+                        <p class="skill-box-items">Flutter, Dart, BLoC, Riverpod, GoRouter, Android Development, Firebase, Hive</p>
+                    </div>
+                    <div class="skill-box">
+                        <p class="skill-box-title">Networking, Security &amp; AI Foundations</p>
+                        <p class="skill-box-items">Computer Networking, Linux Terminal, Cisco Packet Tracer, Cybersecurity &amp; AI/ML Fundamentals</p>
+                    </div>
+                    <div class="skill-box" style="grid-column: 1 / -1;">
+                        <p class="skill-box-title">Engineering, Architectural &amp; Visual Design</p>
+                        <p class="skill-box-items">UI/UX Design, Digital Product Design, Graphic Design (Photoshop, Illustrator), Autodesk Revit, AutoCAD, Lumion, 3D Architectural Visualization</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-heading">
+                    <h2>Featured Software Projects</h2>
+                </div>
+                <div class="projects-list">
+                    <article class="project-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Sanad Academy — Interactive Programming Platform</p>
+                            <span class="project-links"><a href="https://osamasanad2.github.io/sanad-academy/ar/">Live Platform</a> &nbsp;·&nbsp; <a href="https://github.com/osamasanad2/sanad-academy">GitHub</a></span>
+                        </div>
+                        <p class="entry-description">
+                            Founded and architected an Arabic-first bilingual programming platform teaching in Arabic while preserving English technical terminology. Built 7 complete courses (171 lessons) with interactive in-browser code editors, gated unit quizzes, final exams, and printable completion certificates.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Tailwind CSS</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">SanadLingo — Gamified Coding Mobile App</p>
+                            <span class="project-links"><a href="https://github.com/osamasanad2/sanad-lingo">GitHub</a></span>
+                        </div>
+                        <p class="entry-description">
+                            Designed and developed a gamified Flutter learning app turning programming fundamentals into short interactive missions across 16 beginner tracks (112 lessons and 704 coding questions), featuring XP progression, unit checkpoints, and an English/Arabic interface.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">BLoC</span>
+                            <span class="tag">GoRouter</span>
+                            <span class="tag">Freezed</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Sanad Tech Platform — Bilingual Technology &amp; Design Studio</p>
+                            <span class="project-links"><a href="https://osamasanad2.github.io/SanadTech_platform/">Live Site</a> &nbsp;·&nbsp; <a href="https://github.com/osamasanad2/SanadTech_platform">GitHub</a></span>
+                        </div>
+                        <p class="entry-description">
+                            Designed and built a bilingual (Arabic/English) web platform presenting software development, graphic design, and engineering services with GSAP scroll animations, an interactive portfolio showcase, and direct WhatsApp client workflows.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">GSAP</span>
+                            <span class="tag">Responsive UI</span>
+                        </div>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Ibrahim Islamic App — Comprehensive Spiritual Companion</p>
+                            <span class="project-links"><a href="https://github.com/osamasanad2/ibrahim_islamic_app">GitHub</a></span>
+                        </div>
+                        <p class="entry-description">
+                            Developed a cross-platform Flutter application integrating Quran reading, audio recitation, tafsir, accurate prayer times, Qibla compass, adhkar, Hijri calendar, AI assistant integration, and offline-first local storage.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Riverpod</span>
+                            <span class="tag">Hive</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Gemini AI</span>
+                        </div>
+                    </article>
+
+                    <article class="project-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Multilingual Developer Portfolio &amp; Python Gallery Automation</p>
+                            <span class="project-links"><a href="https://osamasanad2.github.io/osama-sanad-portfolio/">Live Site</a> &nbsp;·&nbsp; <a href="https://github.com/osamasanad2/osama-sanad-portfolio">GitHub</a></span>
+                        </div>
+                        <p class="entry-description">
+                            Built a trilingual (English/Arabic/German) portfolio featuring dynamic color palettes, dark/light themes, and a Python automation script that scans design asset directories to generate structured gallery data automatically.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML5 &amp; CSS3</span>
+                            <span class="tag">Python Automation</span>
+                            <span class="tag">i18n (EN/AR/DE)</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-heading">
+                    <h2>Professional &amp; Creative Experience</h2>
+                </div>
+                <div class="experience-list">
+                    <article class="exp-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Founder &amp; Software Developer <span class="accent">| Sanad Academy &amp; Sanad Tech</span></p>
+                            <span class="entry-meta">2025 – Present</span>
+                        </div>
+                        <p class="entry-description">
+                            Leading an educational and technical initiative focused on accessible Arabic programming education, full-stack web solutions, mobile applications, and digital visual identity.
+                        </p>
+                    </article>
+
+                    <article class="exp-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Architectural &amp; Interior Designer <span class="accent">| Freelance</span></p>
+                            <span class="entry-meta">2025 – Present</span>
+                        </div>
+                        <p class="entry-description">
+                            Design residential facades, floor plans, and interior spaces; deliver photorealistic 3D architectural models and client visualizations using Revit, AutoCAD, and Lumion.
+                        </p>
+                    </article>
+
+                    <article class="exp-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Graphic Designer <span class="accent">| Freelance</span></p>
+                            <span class="entry-meta">2024 – Present</span>
+                        </div>
+                        <p class="entry-description">
+                            Create brand identities, logos, social media campaigns, and print-ready visual assets using Adobe Photoshop and Illustrator.
+                        </p>
+                    </article>
+
+                    <article class="exp-item">
+                        <div class="entry-heading">
+                            <p class="entry-title">Site Supervisor <span class="accent">| Residential Construction</span></p>
+                            <span class="entry-meta">2020 – Present</span>
+                        </div>
+                        <p class="entry-description">
+                            Coordinate on-site residential execution, inspect structural and reinforced-concrete formwork, and ensure alignment with engineering drawings and quality standards.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <div class="bottom-grid">
+                <section>
+                    <div class="section-heading">
+                        <h2>Languages</h2>
+                    </div>
+                    <div class="info-box">
+                        <div class="lang-row"><strong>Arabic</strong> <span>Native</span></div>
+                        <div class="lang-row"><strong>English</strong> <span>Upper-Intermediate (B2)</span></div>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="section-heading">
+                        <h2>Academic &amp; Research Direction</h2>
+                    </div>
+                    <div class="info-box">
+                        Focused on the intersection of <strong>Artificial Intelligence and Cybersecurity</strong>—exploring intelligent threat detection, network defense, and securing AI systems as a long-term academic and postgraduate research path.
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
 </body>
 </html>

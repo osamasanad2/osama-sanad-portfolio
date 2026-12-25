@@ -1652,6 +1652,11 @@ body:not([data-theme="dark"]) .site-nav-links a {
     line-height: 1.8;
 }
 
+.contact-card .hero-actions {
+    justify-content: center;
+    margin: 0.4rem 0 0;
+}
+
 .contact-socials {
     margin-top: 0.5rem;
 }
