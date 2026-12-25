@@ -168,7 +168,7 @@ const profileConfig = {
         {
             name: "Sanad Academy",
             category: "web",
-            image: "project-previews/sanad-academy.webp",
+            image: "project-previews/sanad-academy.webp?v=20261225v",
             overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
             features: [
@@ -184,7 +184,7 @@ const profileConfig = {
         {
             name: "Sanad Tech Platform",
             category: "web",
-            image: "project-previews/sanad-tech.webp?v=20261225",
+            image: "project-previews/sanad-tech.webp?v=20261225v",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
@@ -200,7 +200,7 @@ const profileConfig = {
         {
             name: "Personal Portfolio Website",
             category: "web",
-            image: "project-previews/portfolio.webp",
+            image: "project-previews/portfolio.webp?v=20261225v",
             overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
             problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
             features: [
