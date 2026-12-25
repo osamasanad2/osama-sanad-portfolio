@@ -2087,8 +2087,16 @@ document.addEventListener('DOMContentLoaded', () => {
         const updateStickyAndSpy = () => {
             const scrollY = window.scrollY || document.documentElement.scrollTop;
             const shouldFloat = scrollY > navOriginTop - 12;
-            siteNavEl.classList.toggle("is-floating", shouldFloat);
-            navSpacer.classList.toggle("active", shouldFloat);
+            const isFloating = siteNavEl.classList.contains("is-floating");
+            if (shouldFloat && !isFloating) {
+                siteNavEl.classList.add("is-floating");
+                navSpacer.classList.add("active");
+                document.body.appendChild(siteNavEl);
+            } else if (!shouldFloat && isFloating) {
+                siteNavEl.classList.remove("is-floating");
+                navSpacer.classList.remove("active");
+                navSpacer.parentNode.insertBefore(siteNavEl, navSpacer);
+            }
 
             const probeY = scrollY + 180;
             let activeId = "";
