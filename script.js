@@ -703,6 +703,16 @@ document.addEventListener('DOMContentLoaded', () => {
             academy_description: "Sanad Academy is an Arabic-first programming-learning platform designed to support learners worldwide. It teaches in Arabic while retaining English technical terminology, with learning paths across AI, cybersecurity, computing, programming, and mathematics. Its learning vision includes courses, lessons, an in-browser code editor, progress tracking, and certificates.",
             academy_live_link: "Visit Sanad Academy",
             academy_link: "View the Sanad Academy repository",
+            impact_aria: "Key highlights",
+            impact_projects: "Software Projects",
+            impact_lessons: "Lessons in Sanad Academy",
+            impact_questions: "Interactive Questions in SanadLingo",
+            impact_languages: "Languages (AR · EN · DE)",
+            project_filters_aria: "Filter software projects",
+            proj_filter_all: "All",
+            proj_filter_web: "Web",
+            proj_filter_mobile: "Mobile",
+            proj_filter_automation: "Automation",
             projects_eyebrow: "Selected Work",
             projects_heading: "Projects that make the learning tangible.",
             projects_intro: "A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.",
@@ -831,6 +841,16 @@ document.addEventListener('DOMContentLoaded', () => {
             academy_description: "أكاديمية سند منصة لتعلم البرمجة، تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم. تقدم الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية، وتستهدف مسارات في الذكاء الاصطناعي والأمن السيبراني والحوسبة والبرمجة والرياضيات. وتشمل رؤيتها التعليمية دورات ودروسًا ومحررًا برمجيًا داخل المتصفح وتتبع التقدم وشهادات.",
             academy_live_link: "زيارة موقع أكاديمية سند",
             academy_link: "عرض مستودع أكاديمية سند",
+            impact_aria: "أبرز الأرقام",
+            impact_projects: "مشاريع برمجية",
+            impact_lessons: "درسًا في أكاديمية سند",
+            impact_questions: "سؤالًا تفاعليًا في SanadLingo",
+            impact_languages: "لغات (العربية · الإنجليزية · الألمانية)",
+            project_filters_aria: "تصفية المشاريع البرمجية",
+            proj_filter_all: "الكل",
+            proj_filter_web: "الويب",
+            proj_filter_mobile: "الموبايل",
+            proj_filter_automation: "الأتمتة",
             projects_eyebrow: "أعمال مختارة",
             projects_heading: "مشاريع تحوّل التعلم إلى تطبيق.",
             projects_intro: "مجموعة من مشاريع البرمجيات والتطبيقات. يوضح كل مشروع غايته ونطاقه الموثق، مع تمييز التفاصيل التي لا تزال بحاجة إلى استكمال.",
@@ -1088,6 +1108,16 @@ document.addEventListener('DOMContentLoaded', () => {
         academy_description: "Sanad Academy ist eine arabisch ausgerichtete Plattform zum Programmierenlernen für Lernende weltweit. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch. Geplant sind Lernpfade zu KI, Cybersicherheit, Informatik, Programmierung und Mathematik sowie Kurse, Lektionen, ein Code-Editor im Browser, Lernfortschritt und Zertifikate.",
         academy_live_link: "Sanad Academy besuchen",
         academy_link: "Sanad-Academy-Repository ansehen",
+        impact_aria: "Wichtige Kennzahlen",
+        impact_projects: "Softwareprojekte",
+        impact_lessons: "Lektionen in der Sanad Academy",
+        impact_questions: "Interaktive Fragen in SanadLingo",
+        impact_languages: "Sprachen (AR · EN · DE)",
+        project_filters_aria: "Softwareprojekte filtern",
+        proj_filter_all: "Alle",
+        proj_filter_web: "Web",
+        proj_filter_mobile: "Mobil",
+        proj_filter_automation: "Automatisierung",
         projects_eyebrow: "Ausgewählte Arbeiten",
         projects_heading: "Projekte, die das Lernen greifbar machen.",
         projects_intro: "Eine Auswahl von Software- und Anwendungsprojekten.",
@@ -1394,12 +1424,31 @@ document.addEventListener('DOMContentLoaded', () => {
             .join('');
     }
 
+    let currentProjectFilter = 'all';
+    const projectFiltersEl = document.getElementById('projectFilters');
+    if (projectFiltersEl) {
+        projectFiltersEl.addEventListener('click', (event) => {
+            const btn = event.target.closest('[data-project-filter]');
+            if (!btn) return;
+            currentProjectFilter = btn.getAttribute('data-project-filter') || 'all';
+            projectFiltersEl.querySelectorAll('[data-project-filter]').forEach((b) => {
+                const isActive = b === btn;
+                b.classList.toggle('active', isActive);
+                b.setAttribute('aria-pressed', String(isActive));
+            });
+            renderProgrammingProjects();
+        });
+    }
+
     function renderProgrammingProjects() {
         if (!programmingProjects) {
             return;
         }
 
-        const projects = Array.isArray(siteConfig.programmingProjects) ? siteConfig.programmingProjects : [];
+        const allProjects = Array.isArray(siteConfig.programmingProjects) ? siteConfig.programmingProjects : [];
+        const projects = currentProjectFilter === 'all'
+            ? allProjects
+            : allProjects.filter((project) => project.category === currentProjectFilter);
 
         programmingProjects.innerHTML = projects
             .map((project) => {

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osamasanad2.github.io/osama-sanad-portfolio/sitemap.xml

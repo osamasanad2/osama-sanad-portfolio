@@ -167,6 +167,7 @@ const profileConfig = {
     programmingProjects: [
         {
             name: "Sanad Academy",
+            category: "web",
             image: "project-previews/sanad-academy.webp",
             overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
@@ -182,6 +183,7 @@ const profileConfig = {
         },
         {
             name: "SanadLingo",
+            category: "mobile",
             overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
             problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
             features: [
@@ -196,6 +198,7 @@ const profileConfig = {
         },
         {
             name: "Personal Portfolio Website",
+            category: "web",
             image: "project-previews/portfolio.webp",
             overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
             problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
@@ -211,6 +214,7 @@ const profileConfig = {
         },
         {
             name: "Gallery Data Generator",
+            category: "automation",
             overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
             problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
             features: [
@@ -224,6 +228,7 @@ const profileConfig = {
         },
         {
             name: "Sanad Islamic App",
+            category: "mobile",
             overview: "An Android application project centered on daily Islamic practices and prayer information.",
             problem: "Brings commonly used daily worship features together in one mobile application.",
             features: [
@@ -238,6 +243,7 @@ const profileConfig = {
         },
         {
             name: "Sanad Tech Platform",
+            category: "web",
             image: "project-previews/sanad-tech.webp?v=20261225",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
@@ -253,6 +259,7 @@ const profileConfig = {
         },
         {
             name: "Ibrahim Islamic App",
+            category: "mobile",
             image: "project-previews/ibrahim-islamic.webp?v=20261225e",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",

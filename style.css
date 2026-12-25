@@ -2638,3 +2638,69 @@ html[dir="rtl"] #linkedinContact {
         transform: none;
     }
 }
+
+
+/* Impact Strip */
+.impact-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0 auto 3.25rem;
+}
+
+.impact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    border-radius: 1.15rem;
+    border: 1px solid var(--border-color);
+    background: var(--card-bg);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.impact-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(var(--primary-rgb), 0.45);
+    box-shadow: var(--shadow-md);
+}
+
+.impact-number {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(1.55rem, 3vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--primary-color);
+}
+
+.impact-label {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+    line-height: 1.35;
+}
+
+/* Software Projects Filter Bar */
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin: 1.5rem 0 1.75rem;
+}
+
+@media (max-width: 768px) {
+    .impact-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .impact-item {
+        padding: 1rem 0.75rem;
+    }
+}
