@@ -725,6 +725,14 @@ document.addEventListener('DOMContentLoaded', () => {
             whatsapp_button: "Chat on WhatsApp",
             email: "Email",
             whatsapp: "WhatsApp",
+        copy_email: "Kopieren",
+        copy_email_copied: "Kopiert!",
+        copy_email_aria: "E-Mail-Adresse kopieren",
+        back_to_top_aria: "Nach oben",
+            copy_email: "Copy",
+            copy_email_copied: "Copied!",
+            copy_email_aria: "Copy email address",
+            back_to_top_aria: "Back to top",
             footer_tagline: "Building thoughtfully. Learning continuously.",
             close_preview: "Close preview",
             switch_language: "Switch language",
@@ -870,6 +878,10 @@ document.addEventListener('DOMContentLoaded', () => {
             whatsapp_button: "تواصل عبر واتساب",
             email: "البريد الإلكتروني",
             whatsapp: "واتساب",
+            copy_email: "نسخ",
+            copy_email_copied: "تم النسخ!",
+            copy_email_aria: "نسخ البريد الإلكتروني",
+            back_to_top_aria: "العودة للأعلى",
             footer_tagline: "أبني بعناية، وأتعلم باستمرار.",
             close_preview: "إغلاق المعاينة",
             switch_language: "Switch to English",
@@ -1957,4 +1969,68 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.observe(el);
     });
 
+
+    // UX Polish: Scroll Progress Bar, Back to Top, Copy Email
+    const scrollProgressBar = document.getElementById("scrollProgress");
+    const backToTopBtn = document.getElementById("backToTop");
+    const copyEmailBtn = document.getElementById("copyEmailBtn");
+
+    function updateScrollUI() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (scrollProgressBar) {
+            const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+            scrollProgressBar.style.width = pct + "%";
+        }
+        if (backToTopBtn) {
+            backToTopBtn.classList.toggle("visible", scrollTop > 400);
+        }
+    }
+
+    window.addEventListener("scroll", updateScrollUI, { passive: true });
+    updateScrollUI();
+
+    if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
+
+    if (copyEmailBtn) {
+        let copyTimer = null;
+        copyEmailBtn.addEventListener("click", async () => {
+            const email = copyEmailBtn.getAttribute("data-copy-email") || "osamasanad2@yahoo.com";
+            try {
+                await navigator.clipboard.writeText(email);
+            } catch (_) {
+                const ta = document.createElement("textarea");
+                ta.value = email;
+                ta.style.position = "fixed";
+                ta.style.opacity = "0";
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand("copy");
+                document.body.removeChild(ta);
+            }
+            const label = copyEmailBtn.querySelector("span");
+            const icon = copyEmailBtn.querySelector("i");
+            copyEmailBtn.classList.add("is-copied");
+            if (label && translations[currentLang]) {
+                label.textContent = translations[currentLang].copy_email_copied || "Copied!";
+            }
+            if (icon) {
+                icon.className = "fas fa-check";
+            }
+            window.clearTimeout(copyTimer);
+            copyTimer = window.setTimeout(() => {
+                copyEmailBtn.classList.remove("is-copied");
+                if (label && translations[currentLang]) {
+                    label.textContent = translations[currentLang].copy_email || "Copy";
+                }
+                if (icon) {
+                    icon.className = "far fa-copy";
+                }
+            }, 2000);
+        });
+    }
 });
