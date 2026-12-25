@@ -1977,6 +1977,24 @@ body:not([data-theme="dark"]) .site-nav-links a {
     transform: scale(1.04);
 }
 
+.project-preview--mobile {
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+    background: radial-gradient(circle at 50% 35%, #162844 0%, #0b1424 100%);
+}
+
+.project-preview--mobile img {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 0.65rem;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
 .project-card-top {
     display: flex;
     justify-content: space-between;

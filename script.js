@@ -1405,8 +1405,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 const liveLink = project.liveUrl
                     ? `<a href="${project.liveUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_live}</a>`
                     : '';
+                const previewClass = project.imageType === 'mobile'
+                    ? 'project-preview project-preview--mobile'
+                    : 'project-preview';
                 const previewImage = project.image
-                    ? `<div class="project-preview"><img src="${project.image}" alt="${getLocalizedText(project.name)}" loading="lazy" decoding="async"></div>`
+                    ? `<div class="${previewClass}"><img src="${project.image}" alt="${getLocalizedText(project.name)}" loading="lazy" decoding="async"></div>`
                     : '';
                 return `
                     <article class="project-card">

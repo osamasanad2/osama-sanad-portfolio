@@ -238,7 +238,7 @@ const profileConfig = {
         },
         {
             name: "Sanad Tech Platform",
-            image: "project-previews/sanad-tech.webp",
+            image: "project-previews/sanad-tech.webp?v=20261225",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
@@ -253,6 +253,8 @@ const profileConfig = {
         },
         {
             name: "Ibrahim Islamic App",
+            image: "project-previews/ibrahim-islamic.webp",
+            imageType: "mobile",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",
             features: [
