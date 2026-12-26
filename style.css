@@ -3066,7 +3066,7 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
 }
 
 
-/* Rotating Theme-Aware Glowing Border around Glassy Navbar */
+/* Rotating Theme-Aware Glowing Border (Hover/Focus on Navbar & Slower on All Cards) */
 @property --nav-border-angle {
     syntax: "<angle>";
     initial-value: 0deg;
@@ -3088,7 +3088,7 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
     background: conic-gradient(
         from var(--nav-border-angle),
         transparent 0deg,
-        transparent 250deg,
+        transparent 245deg,
         rgba(var(--primary-rgb), 0.35) 285deg,
         var(--primary-color) 325deg,
         #ffffff 345deg,
@@ -3103,13 +3103,86 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
         linear-gradient(#fff 0 0) content-box,
         linear-gradient(#fff 0 0);
     mask-composite: exclude;
-    animation: navBorderOrbit 4.5s linear infinite;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    animation: navBorderOrbit 5.5s linear infinite;
     pointer-events: none;
     z-index: 2;
 }
 
+.site-nav:hover::before,
+.site-nav:focus-within::before {
+    opacity: 1;
+}
+
+.project-card,
+.info-card,
+.skills-panel,
+.skill-category,
+.experience-card,
+.contact-card {
+    position: relative;
+}
+
+.project-card::after,
+.info-card::after,
+.skills-panel::after,
+.skill-category::after,
+.experience-card::after,
+.contact-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1.5px;
+    border-radius: inherit;
+    background: conic-gradient(
+        from var(--nav-border-angle),
+        transparent 0deg,
+        transparent 240deg,
+        rgba(var(--primary-rgb), 0.28) 280deg,
+        var(--primary-color) 328deg,
+        rgba(255, 255, 255, 0.78) 346deg,
+        var(--primary-color) 356deg,
+        transparent 360deg
+    );
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    animation: navBorderOrbit 9.5s linear infinite;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.project-card:hover::after,
+.project-card:focus-within::after,
+.info-card:hover::after,
+.info-card:focus-within::after,
+.skills-panel:hover::after,
+.skills-panel:focus-within::after,
+.skill-category:hover::after,
+.skill-category:focus-within::after,
+.experience-card:hover::after,
+.experience-card:focus-within::after,
+.contact-card:hover::after,
+.contact-card:focus-within::after {
+    opacity: 0.9;
+}
+
 @media (prefers-reduced-motion: reduce) {
-    .site-nav::before {
+    .site-nav::before,
+    .project-card::after,
+    .info-card::after,
+    .skills-panel::after,
+    .skill-category::after,
+    .experience-card::after,
+    .contact-card::after {
         animation: none;
     }
 }
