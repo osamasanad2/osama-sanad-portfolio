@@ -3064,3 +3064,52 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
         padding: 1.25rem;
     }
 }
+
+
+/* Rotating Theme-Aware Glowing Border around Glassy Navbar */
+@property --nav-border-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes navBorderOrbit {
+    to {
+        --nav-border-angle: 360deg;
+    }
+}
+
+.site-nav::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1.8px;
+    border-radius: inherit;
+    background: conic-gradient(
+        from var(--nav-border-angle),
+        transparent 0deg,
+        transparent 250deg,
+        rgba(var(--primary-rgb), 0.35) 285deg,
+        var(--primary-color) 325deg,
+        #ffffff 345deg,
+        var(--primary-color) 355deg,
+        transparent 360deg
+    );
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: navBorderOrbit 4.5s linear infinite;
+    pointer-events: none;
+    z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-nav::before {
+        animation: none;
+    }
+}
