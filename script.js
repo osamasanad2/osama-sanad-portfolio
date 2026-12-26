@@ -652,6 +652,7 @@ document.addEventListener('DOMContentLoaded', () => {
             view_cv: "View CV",
             explore_projects: "Explore Projects",
             research_cta: "Explore My Research Direction",
+            nav_home: "Home",
             nav_about: "About",
             nav_skills: "Skills",
             nav_research: "AI & Security",
@@ -807,6 +808,7 @@ document.addEventListener('DOMContentLoaded', () => {
             view_cv: "عرض السيرة الذاتية",
             explore_projects: "استكشف مشاريعي",
             research_cta: "تعرّف على اهتماماتي البحثية",
+            nav_home: "الرئيسية",
             nav_about: "نبذة عني",
             nav_skills: "المهارات",
             nav_research: "الذكاء الاصطناعي والأمن",
@@ -1084,6 +1086,7 @@ document.addEventListener('DOMContentLoaded', () => {
         view_cv: "Lebenslauf ansehen",
         explore_projects: "Projekte erkunden",
         research_cta: "Meine Forschungsrichtung erkunden",
+        nav_home: "Startseite",
         nav_about: "Über mich",
         nav_skills: "Fähigkeiten",
         nav_research: "KI & Sicherheit",
@@ -2099,7 +2102,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             const probeY = scrollY + 180;
-            let activeId = "";
+            let activeId = "home";
             for (const sec of trackedSections) {
                 if (sec.offsetTop <= probeY) {
                     activeId = sec.id;
