@@ -1037,13 +1037,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "AI for Cybersecurity": "الذكاء الاصطناعي للأمن السيبراني",
                 "Cybersecurity for AI Systems": "الأمن السيبراني لأنظمة الذكاء الاصطناعي",
                 "AI and Cybersecurity Research": "أبحاث الذكاء الاصطناعي والأمن السيبراني",
-                "Personal Portfolio Website": "الموقع الشخصي للأعمال",
-                "A personal website bringing together software projects, professional direction, and a visual design portfolio.": "موقع شخصي يجمع المشاريع البرمجية والتوجه المهني ومعرض أعمال التصميم البصري.",
-                "Technical work and engineering design need a clear, accessible place to be presented together.": "تحتاج الأعمال التقنية والتصميم الهندسي إلى مساحة واضحة وسهلة الوصول لعرضها معًا.",
-                "Filterable gallery for visual work": "معرض قابل للتصفية للأعمال البصرية",
-                "Responsive layouts": "تصميمات متجاوبة مع مختلف الشاشات",
-                "Light and dark themes": "سمتان فاتحة وداكنة",
-                "Designed and built the portfolio, including its interactive gallery and content presentation.": "صممت ونفذت الموقع، بما في ذلك المعرض التفاعلي وطريقة عرض المحتوى.",
                 "Gallery Data Generator": "مولّد بيانات المعرض",
                 "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.": "أداة Python تفحص مجلدات المشاريع وتنشئ بيانات JavaScript المستخدمة في معرض الموقع.",
                 "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.": "يصبح تحديث قائمة المعرض يدويًا متكررًا عند إضافة الصور ومقاطع الفيديو والمستندات.",
@@ -1280,7 +1273,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "AI for Cybersecurity": "KI für Cybersicherheit",
             "Cybersecurity for AI Systems": "Cybersicherheit für KI-Systeme",
             "AI and Cybersecurity Research": "Forschung zu KI und Cybersicherheit",
-            "Personal Portfolio Website": "Persönliche Portfolio-Webseite",
             "Gallery Data Generator": "Generator für Galerie-Daten",
             "Sanad Islamic App": "Islamische Sanad-App",
             "Sanad Tech Platform": "Sanad-Tech-Plattform",
@@ -1295,8 +1287,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.": "Entwicklung der mobilen Flutter-Oberfläche, des täglichen Gottesdienst-Dashboards, der Gebetszeitenansicht sowie interaktiver Adhkar- und Tasbih-Module.",
             "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.": "Entwurf und Entwicklung der zweisprachigen responsiven Webseite, GSAP-Scroll-Animationen, des interaktiven Portfolio-Modals und der WhatsApp-Kontaktintegration.",
             "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.": "Entwicklung der Flutter-Anwendungsarchitektur, der Koran- und Gebetszeiten-Module, der KI-Assistenten-Integration und des Offline-first-Speichers.",
-            "Light and dark themes": "Helles und dunkles Farbschema",
-            "Responsive layouts": "Responsive Layouts",
             "SanadLingo": "SanadLingo",
             "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.": "Eine spielerische Flutter-App zum Programmierenlernen mit kurzen Lektionen, interaktiven Coding-Aufgaben und fortschrittsbezogenen Belohnungen.",
             "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.": "Macht Programmiergrundlagen durch kurze interaktive Missionen, direktes Feedback und einen klaren Lernpfad leicht zugänglich.",
@@ -1304,7 +1294,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction": "Interaktive Frageformate: Multiple Choice, Lückentext, Richtig/Falsch und Ausgabevorhersage",
             "Unit checkpoints, XP and crown-based progression, and English/Arabic UI": "Einheiten-Checkpoints, XP- und Kronen-Fortschritt sowie englische und arabische Oberfläche",
             "Designed and developed the Flutter application, course structure, and interactive learning flow.": "Entwurf und Entwicklung der Flutter-Anwendung, Kursstruktur und des interaktiven Lernablaufs.",
-            "Filterable gallery for visual work": "Filterbare Galerie für visuelle Arbeiten"
         }
     };
 

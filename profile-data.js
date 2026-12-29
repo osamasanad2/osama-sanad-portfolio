@@ -215,22 +215,6 @@ const profileConfig = {
             liveUrl: "https://osamasanad2.github.io/SanadTech_platform/"
         },
         {
-            name: "Personal Portfolio Website",
-            category: "web",
-            image: "project-previews/portfolio.webp?v=20261225v",
-            overview: "A personal website bringing together software projects, professional direction, and a visual design portfolio.",
-            problem: "Technical work and engineering design need a clear, accessible place to be presented together.",
-            features: [
-                "Filterable gallery for visual work",
-                "Responsive layouts",
-                "Light and dark themes"
-            ],
-            contribution: "Designed and built the portfolio, including its interactive gallery and content presentation.",
-            stack: ["HTML", "CSS", "JavaScript", "Python"],
-            repoUrl: "https://github.com/osamasanad2/osama-sanad-portfolio",
-            liveUrl: "https://osamasanad2.github.io/osama-sanad-portfolio/"
-        },
-        {
             name: "SanadLingo",
             category: "mobile",
             image: "project-previews/sanad-lingo.webp?v=20261225t",
