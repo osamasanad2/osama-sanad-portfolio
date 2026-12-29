@@ -702,6 +702,15 @@ document.addEventListener('DOMContentLoaded', () => {
             interests_eyebrow: "Areas of Interest",
             interests_heading: "Questions I want to keep exploring.",
             academy_eyebrow: "Founder · Sanad Academy",
+            academy_heading: "Sanad Academy — learning technology in Arabic.",
+            academy_stats_aria: "Sanad Academy in numbers",
+            academy_stat_courses: "Courses",
+            academy_stat_lessons: "Lessons",
+            academy_stat_fields: "Fields",
+            gallery_eyebrow: "Engineering & Visual Design",
+            gallery_heading: "A second lens: space, form, and visual communication.",
+            gallery_description: "Selected architectural, interior, graphic, and UI/UX work. This design background complements my software development journey.",
+            project_site: "Official Website",
             academy_description: "Sanad Academy is an Arabic-first programming-learning platform designed to support learners worldwide. It teaches in Arabic while retaining English technical terminology, with learning paths across AI, cybersecurity, computing, programming, and mathematics. Its learning vision includes courses, lessons, an in-browser code editor, progress tracking, and certificates.",
             academy_live_link: "Visit Sanad Academy",
             academy_link: "View the Sanad Academy repository",
@@ -862,6 +871,15 @@ document.addEventListener('DOMContentLoaded', () => {
             interests_eyebrow: "مجالات الاهتمام",
             interests_heading: "أسئلة أواصل استكشافها.",
             academy_eyebrow: "مؤسس · أكاديمية سند",
+            academy_heading: "أكاديمية سند — تعلّم التقنية بالعربية.",
+            academy_stats_aria: "أكاديمية سند بالأرقام",
+            academy_stat_courses: "مقررًا",
+            academy_stat_lessons: "درسًا",
+            academy_stat_fields: "مجالًا",
+            gallery_eyebrow: "الهندسة والتصميم البصري",
+            gallery_heading: "عدسة ثانية: الفراغ والشكل والتواصل البصري.",
+            gallery_description: "أعمال مختارة في العمارة والتصميم الداخلي والجرافيك وواجهات وتجربة المستخدم. تكمل هذه الخلفية التصميمية مسيرتي في تطوير البرمجيات.",
+            project_site: "الموقع الرسمي",
             academy_description: "أكاديمية سند منصة لتعلم البرمجة، تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم. تقدم الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية، وتستهدف مسارات في الذكاء الاصطناعي والأمن السيبراني والحوسبة والبرمجة والرياضيات. وتشمل رؤيتها التعليمية دورات ودروسًا ومحررًا برمجيًا داخل المتصفح وتتبع التقدم وشهادات.",
             academy_live_link: "زيارة موقع أكاديمية سند",
             academy_link: "عرض مستودع أكاديمية سند",
@@ -1045,7 +1063,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Sanad Academy": "أكاديمية سند",
                 "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "منصة لتعلم البرمجة تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم، ويكون الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية.",
                 "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "توفير مسارات تعليمية منظمة في البرمجة والتقنية، من أساسيات علوم الحاسوب والخوارزميات إلى الذكاء الاصطناعي والأمن السيبراني والحوسبة والرياضيات.",
-                "7 complete courses (171 lessons) covering HTML, CSS, JavaScript, React, Angular, Python, and Java": "7 مقررات كاملة (171 درسًا) تغطي HTML وCSS وJavaScript وReact وAngular وPython وJava",
+                "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity": "88 مقررًا و1,958 درسًا في 17 مجالًا، من أساسيات البرمجة إلى الذكاء الاصطناعي والأمن السيبراني",
                 "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates": "محررات شيفرة تفاعلية داخل المتصفح، واختبارات اجتياز للوحدات، وامتحانات نهائية، وشهادات قابلة للطباعة",
                 "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture": "واجهة ثنائية اللغة (عربي/إنجليزي) بدعم كامل لـ RTL/LTR مع واجهة خلفية مبنية بـ Django 5 وعقد OpenAPI",
                 "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "المؤسس ومطور Full-Stack؛ صممت معمارية منصة Next.js ثنائية اللغة ومنهج المقررات والمحررات التفاعلية وواجهة Django الخلفية.",
@@ -1066,7 +1084,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Interactive question formats: multiple choice, fill-in-the-blank, true/false, and output prediction": "أنماط أسئلة تفاعلية: اختيار من متعدد، ملء الفراغ، صح أو خطأ، وتوقع المخرجات",
                 "Unit checkpoints, XP and crown-based progression, and English/Arabic UI": "اختبارات نهاية الوحدات، ونظام نقاط XP والتيجان للتقدم، وواجهة بالعربية والإنجليزية",
                 "Designed and developed the Flutter application, course structure, and interactive learning flow.": "تصميم وتطوير تطبيق Flutter وبنية المسارات وتجربة التعلم التفاعلية.",
-                "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.": "طوّرت معمارية تطبيق Flutter ووحدات القرآن ومواقيت الصلاة، ودمجت المساعد الذكي والتخزين المحلي للعمل دون إنترنت."
+                "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.": "طوّرت معمارية تطبيق Flutter ووحدات القرآن ومواقيت الصلاة، ودمجت المساعد الذكي والتخزين المحلي للعمل دون إنترنت.",
+                "Sanad Arc": "سند آرك",
+                "An AI-supported BIM (Building Information Modeling) program in active development, bringing architecture, structure, and engineering disciplines together in one project model. The villa in this image was modeled inside Sanad Arc itself.": "برنامج نمذجة معلومات بناء (BIM) مدعوم بالذكاء الاصطناعي، قيد التطوير النشط، يجمع تخصصات العمارة والإنشاء والهندسة في نموذج مشروع واحد. الفلة في هذه الصورة نُمذجت داخل سند آرك نفسه.",
+                "Engineering tools are fragmented across separate programs; Sanad Arc explores one unified, manual-first BIM workspace where AI proposes commands and a deterministic core executes them.": "أدوات الهندسة مشتتة بين برامج منفصلة؛ يستكشف سند آرك مساحة عمل BIM موحدة تعتمد على العمل اليدوي أولًا، حيث يقترح الذكاء الاصطناعي الأوامر وينفذها نواة حتمية.",
+                "2D plan editor and interactive 3D view of the same building model (levels, grids, walls, floors, columns, beams, openings)": "محرر مسقط ثنائي الأبعاد وعرض ثلاثي الأبعاد تفاعلي لنموذج المبنى نفسه (مستويات ومحاور وجدران وأرضيات وأعمدة وكمرات وفتحات)",
+                "Deterministic Rust core compiled to WebAssembly; every edit runs through a single Command Bus with undo/redo": "نواة حتمية بلغة Rust تُجمَّع إلى WebAssembly؛ وكل تعديل يمر عبر ناقل أوامر واحد مع التراجع والإعادة",
+                "English-first interface with an Arabic RTL locale, local project save, and an official project website": "واجهة بالإنجليزية أولًا مع دعم عربي RTL، وحفظ محلي للمشروع، وموقع رسمي للمشروع",
+                "Founder and lead developer; designed the product vision and architecture, and direct its development milestone by milestone. It is a work in progress, not a finished product.": "المؤسس والمطور الرئيسي؛ صممت رؤية المنتج ومعماريته وأدير تطويره مرحلة بعد مرحلة. هو عمل قيد التقدم، وليس منتجًا مكتملًا."
             }
         }
     };
@@ -1263,7 +1288,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "Ibrahim Islamic App": "Islamische Ibrahim-App",
             "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "Eine arabisch ausgerichtete Plattform zum Programmierenlernen für arabischsprachige Lernende und ein weltweites Publikum. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch.",
             "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "Strukturierte Lernpfade für Programmierung und Technologie anbieten – von Informatikgrundlagen und Algorithmen bis hin zu KI, Cybersicherheit, Informatik und Mathematik.",
-            "7 complete courses (171 lessons) covering HTML, CSS, JavaScript, React, Angular, Python, and Java": "7 vollständige Kurse (171 Lektionen) zu HTML, CSS, JavaScript, React, Angular, Python und Java",
+            "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity": "88 Kurse und 1.958 Lektionen in 17 Bereichen, von Programmiergrundlagen bis KI und Cybersicherheit",
             "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates": "Interaktive Code-Editoren im Browser, Einheiten-Quizze, Abschlussprüfungen und druckbare Zertifikate",
             "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture": "Zweisprachige Arabisch/Englisch-Oberfläche (RTL/LTR) mit Django-5- und OpenAPI-Backend-Architektur",
             "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "Gründer und Full-Stack-Entwickler; entwarf die zweisprachige Next.js-Plattform, den Lehrplan, die interaktiven Editoren und die Django-Backend-API.",
@@ -1497,6 +1522,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 const liveLink = project.liveUrl
                     ? `<a href="${project.liveUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_live}</a>`
                     : '';
+                const siteLink = project.siteUrl
+                    ? `<a href="${project.siteUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_site}</a>`
+                    : '';
                 const previewClass = project.imageType === 'mobile'
                     ? 'project-preview project-preview--mobile'
                     : 'project-preview';
@@ -1533,6 +1561,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <div class="project-links">
                             ${repoLink || `<span class="project-link-placeholder">${translations[currentLang].project_repo_missing}</span>`}
                             ${liveLink || `<span class="project-link-placeholder">${translations[currentLang].project_live_missing}</span>`}
+                            ${siteLink}
                             <button type="button" class="project-link secondary project-details-btn" data-open-project="${projectIndex}"><i class="fas fa-expand" aria-hidden="true"></i> ${translations[currentLang].project_details || 'Details'}</button>
                         </div>
                     </article>
@@ -1988,19 +2017,35 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', updateSectionNavigation);
     updateSectionNavigation();
 
-    // Scroll-triggered reveal animations
-    const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                revealObserver.unobserve(entry.target);
+    // Scroll-triggered reveal animations. Content must never stay invisible:
+    // trigger as soon as any part approaches the viewport, reveal everything
+    // already passed (anchor jumps / fast scroll), and fall back to visible
+    // if IntersectionObserver is unavailable.
+    const revealTargets = Array.from(document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .section-hidden'));
+    function revealPassed() {
+        revealTargets.forEach((el) => {
+            if (!el.classList.contains('visible') && el.getBoundingClientRect().top < window.innerHeight * 1.05) {
+                el.classList.add('visible');
             }
         });
-    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
-    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .section-hidden').forEach((el) => {
-        revealObserver.observe(el);
-    });
+    }
+    if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting || entry.boundingClientRect.top < 0) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0, rootMargin: '0px 0px 12% 0px' });
+        revealTargets.forEach((el) => revealObserver.observe(el));
+    } else {
+        revealTargets.forEach((el) => el.classList.add('visible'));
+    }
+    window.addEventListener('scroll', revealPassed, { passive: true });
+    window.addEventListener('hashchange', revealPassed);
+    window.addEventListener('load', revealPassed);
+    revealPassed();
 
 
     // UX Polish: Scroll Progress Bar, Back to Top, Copy Email
@@ -2150,6 +2195,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const liveLink = project.liveUrl
             ? `<a href="${project.liveUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_live}</a>`
             : "";
+        const siteLink = project.siteUrl
+            ? `<a href="${project.siteUrl}" class="project-link secondary" target="_blank" rel="noopener">${translations[currentLang].project_site}</a>`
+            : "";
 
         projectModalBody.innerHTML = `
             ${project.image ? `<div class="project-modal-media"><img src="${project.image}" alt="${getLocalizedText(project.name)}"></div>` : ""}
@@ -2178,6 +2226,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="project-links">
                 ${repoLink}
                 ${liveLink}
+                ${siteLink}
             </div>
         `;
         projectModal.hidden = false;

@@ -166,13 +166,30 @@ const profileConfig = {
     ],
     programmingProjects: [
         {
+            name: "Sanad Arc",
+            category: "web",
+            image: (typeof window !== "undefined" && window.SANAD_ARC_VILLA_IMAGE) || "",
+            overview: "An AI-supported BIM (Building Information Modeling) program in active development, bringing architecture, structure, and engineering disciplines together in one project model. The villa in this image was modeled inside Sanad Arc itself.",
+            problem: "Engineering tools are fragmented across separate programs; Sanad Arc explores one unified, manual-first BIM workspace where AI proposes commands and a deterministic core executes them.",
+            features: [
+                "2D plan editor and interactive 3D view of the same building model (levels, grids, walls, floors, columns, beams, openings)",
+                "Deterministic Rust core compiled to WebAssembly; every edit runs through a single Command Bus with undo/redo",
+                "English-first interface with an Arabic RTL locale, local project save, and an official project website"
+            ],
+            contribution: "Founder and lead developer; designed the product vision and architecture, and direct its development milestone by milestone. It is a work in progress, not a finished product.",
+            stack: ["Rust", "WebAssembly", "React", "TypeScript", "Three.js"],
+            repoUrl: "https://github.com/osamasanad2/sanad-arc",
+            liveUrl: "https://osamasanad2.github.io/sanad-arc/",
+            siteUrl: "https://osamasanad2.github.io/sanad-arc-site/"
+        },
+        {
             name: "Sanad Academy",
             category: "web",
             image: "project-previews/sanad-academy.webp?v=20261225v",
             overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
             features: [
-                "7 complete courses (171 lessons) covering HTML, CSS, JavaScript, React, Angular, Python, and Java",
+                "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
                 "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates",
                 "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture"
             ],
