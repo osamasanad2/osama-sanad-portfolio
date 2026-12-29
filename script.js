@@ -701,16 +701,18 @@ document.addEventListener('DOMContentLoaded', () => {
             interests_eyebrow: "Areas of Interest",
             interests_heading: "Questions I want to keep exploring.",
             academy_eyebrow: "Founder · Sanad Academy",
-            academy_heading: "Sanad Academy — learning technology in Arabic.",
+            academy_heading: "Sanad Academy — multilingual technology learning in 16 languages.",
             academy_stats_aria: "Sanad Academy in numbers",
             academy_stat_courses: "Courses",
             academy_stat_lessons: "Lessons",
             academy_stat_fields: "Fields",
+            academy_stat_languages: "Languages",
+            academy_video_aria: "Visit Sanad Academy — scrolling preview of its homepage",
             gallery_eyebrow: "Engineering & Visual Design",
             gallery_heading: "A second lens: space, form, and visual communication.",
             gallery_description: "Selected architectural, interior, graphic, and UI/UX work. This design background complements my software development journey.",
             project_site: "Official Website",
-            academy_description: "Sanad Academy is an Arabic-first programming-learning platform designed to support learners worldwide. It teaches in Arabic while retaining English technical terminology, with learning paths across AI, cybersecurity, computing, programming, and mathematics. Its learning vision includes courses, lessons, an in-browser code editor, progress tracking, and certificates.",
+            academy_description: "Sanad Academy is a multilingual technology-learning platform, rooted in Arabic-first teaching and now available in 16 languages for learners worldwide. It offers learning paths across AI, cybersecurity, computing, programming, and mathematics, with courses, lessons, an in-browser code editor, progress tracking, and certificates.",
             academy_live_link: "Visit Sanad Academy",
             academy_link: "View the Sanad Academy repository",
             impact_aria: "Key highlights",
@@ -869,16 +871,18 @@ document.addEventListener('DOMContentLoaded', () => {
             interests_eyebrow: "مجالات الاهتمام",
             interests_heading: "أسئلة أواصل استكشافها.",
             academy_eyebrow: "مؤسس · أكاديمية سند",
-            academy_heading: "أكاديمية سند — تعلّم التقنية بالعربية.",
+            academy_heading: "أكاديمية سند — تعلّم التقنية بـ16 لغة.",
             academy_stats_aria: "أكاديمية سند بالأرقام",
             academy_stat_courses: "مقررًا",
             academy_stat_lessons: "درسًا",
             academy_stat_fields: "مجالًا",
+            academy_stat_languages: "لغة",
+            academy_video_aria: "زيارة أكاديمية سند — معاينة متحركة لصفحتها الرئيسية",
             gallery_eyebrow: "الهندسة والتصميم البصري",
             gallery_heading: "عدسة ثانية: الفراغ والشكل والتواصل البصري.",
             gallery_description: "أعمال مختارة في العمارة والتصميم الداخلي والجرافيك وواجهات وتجربة المستخدم. تكمل هذه الخلفية التصميمية مسيرتي في تطوير البرمجيات.",
             project_site: "الموقع الرسمي",
-            academy_description: "أكاديمية سند منصة لتعلم البرمجة، تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم. تقدم الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية، وتستهدف مسارات في الذكاء الاصطناعي والأمن السيبراني والحوسبة والبرمجة والرياضيات. وتشمل رؤيتها التعليمية دورات ودروسًا ومحررًا برمجيًا داخل المتصفح وتتبع التقدم وشهادات.",
+            academy_description: "أكاديمية سند منصة متعددة اللغات لتعلم التقنية، بدأت بالعربية أولًا وأصبحت متاحة الآن بـ16 لغة للمتعلمين حول العالم. تقدم مسارات في الذكاء الاصطناعي والأمن السيبراني والحوسبة والبرمجة والرياضيات، مع دورات ودروس ومحرر برمجي داخل المتصفح وتتبع للتقدم وشهادات.",
             academy_live_link: "زيارة موقع أكاديمية سند",
             academy_link: "عرض مستودع أكاديمية سند",
             impact_aria: "أبرز الأرقام",
@@ -1052,12 +1056,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.": "موقع ثنائي اللغة لمنصة Sanad Tech يعرض خدمات التقنية والهندسة والتصميم.",
                 "Provides a central online presence for the platform and a way to explore its services and creative work.": "يوفر حضورًا إلكترونيًا موحدًا للمنصة ومساحة لاستكشاف خدماتها وأعمالها الإبداعية.",
                 "Sanad Academy": "أكاديمية سند",
-                "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "منصة لتعلم البرمجة تبدأ بالناطقين بالعربية وتدعم المتعلمين حول العالم، ويكون الشرح بالعربية مع إبقاء المصطلحات التقنية باللغة الإنجليزية.",
+                "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.": "منصة متعددة اللغات لتعلم التقنية بـ16 لغة، بدأت بالعربية أولًا وصُممت للمتعلمين حول العالم.",
                 "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "توفير مسارات تعليمية منظمة في البرمجة والتقنية، من أساسيات علوم الحاسوب والخوارزميات إلى الذكاء الاصطناعي والأمن السيبراني والحوسبة والرياضيات.",
                 "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity": "88 مقررًا و1,958 درسًا في 17 مجالًا، من أساسيات البرمجة إلى الذكاء الاصطناعي والأمن السيبراني",
                 "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates": "محررات شيفرة تفاعلية داخل المتصفح، واختبارات اجتياز للوحدات، وامتحانات نهائية، وشهادات قابلة للطباعة",
-                "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture": "واجهة ثنائية اللغة (عربي/إنجليزي) بدعم كامل لـ RTL/LTR مع واجهة خلفية مبنية بـ Django 5 وعقد OpenAPI",
-                "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "المؤسس ومطور Full-Stack؛ صممت معمارية منصة Next.js ثنائية اللغة ومنهج المقررات والمحررات التفاعلية وواجهة Django الخلفية.",
+                "Multilingual interface in 16 languages with full RTL/LTR support and Django 5 & OpenAPI backend architecture": "واجهة متعددة اللغات بـ16 لغة بدعم كامل لـ RTL/LTR مع واجهة خلفية مبنية بـ Django 5 وعقد OpenAPI",
+                "Founder and full-stack developer; architected the multilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "المؤسس ومطور Full-Stack؛ صممت معمارية منصة Next.js متعددة اللغات ومنهج المقررات والمحررات التفاعلية وواجهة Django الخلفية.",
                 "Interactive portfolio gallery": "معرض أعمال تفاعلي",
                 "Service detail views": "صفحات تفصيلية للخدمات",
                 "WhatsApp integration": "تكامل مع WhatsApp",
@@ -1156,7 +1160,13 @@ document.addEventListener('DOMContentLoaded', () => {
         interests_eyebrow: "Interessengebiete",
         interests_heading: "Fragen, die ich weiter erforsche.",
         academy_eyebrow: "Gründer · Sanad Academy",
-        academy_description: "Sanad Academy ist eine arabisch ausgerichtete Plattform zum Programmierenlernen für Lernende weltweit. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch. Geplant sind Lernpfade zu KI, Cybersicherheit, Informatik, Programmierung und Mathematik sowie Kurse, Lektionen, ein Code-Editor im Browser, Lernfortschritt und Zertifikate.",
+        academy_heading: "Sanad Academy — mehrsprachiges Technologie-Lernen in 16 Sprachen.",
+        academy_stat_courses: "Kurse",
+        academy_stat_lessons: "Lektionen",
+        academy_stat_fields: "Bereiche",
+        academy_stat_languages: "Sprachen",
+        academy_video_aria: "Sanad Academy besuchen — scrollende Vorschau der Startseite",
+        academy_description: "Sanad Academy ist eine mehrsprachige Plattform zum Technologie-Lernen mit arabischen Wurzeln, jetzt in 16 Sprachen für Lernende weltweit verfügbar. Sie bietet Lernpfade zu KI, Cybersicherheit, Informatik, Programmierung und Mathematik sowie Kurse, Lektionen, einen Code-Editor im Browser, Lernfortschritt und Zertifikate.",
         academy_live_link: "Sanad Academy besuchen",
         academy_link: "Sanad-Academy-Repository ansehen",
         impact_aria: "Wichtige Kennzahlen",
@@ -1275,12 +1285,12 @@ document.addEventListener('DOMContentLoaded', () => {
             "Sanad Tech Platform": "Sanad-Tech-Plattform",
             "Sanad Academy": "Sanad Academy",
             "Ibrahim Islamic App": "Islamische Ibrahim-App",
-            "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.": "Eine arabisch ausgerichtete Plattform zum Programmierenlernen für arabischsprachige Lernende und ein weltweites Publikum. Der Unterricht erfolgt auf Arabisch, technische Begriffe bleiben auf Englisch.",
+            "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.": "Eine mehrsprachige Plattform zum Technologie-Lernen in 16 Sprachen mit arabischen Wurzeln, für Lernende weltweit.",
             "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.": "Strukturierte Lernpfade für Programmierung und Technologie anbieten – von Informatikgrundlagen und Algorithmen bis hin zu KI, Cybersicherheit, Informatik und Mathematik.",
             "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity": "88 Kurse und 1.958 Lektionen in 17 Bereichen, von Programmiergrundlagen bis KI und Cybersicherheit",
             "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates": "Interaktive Code-Editoren im Browser, Einheiten-Quizze, Abschlussprüfungen und druckbare Zertifikate",
-            "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture": "Zweisprachige Arabisch/Englisch-Oberfläche (RTL/LTR) mit Django-5- und OpenAPI-Backend-Architektur",
-            "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "Gründer und Full-Stack-Entwickler; entwarf die zweisprachige Next.js-Plattform, den Lehrplan, die interaktiven Editoren und die Django-Backend-API.",
+            "Multilingual interface in 16 languages with full RTL/LTR support and Django 5 & OpenAPI backend architecture": "Mehrsprachige Oberfläche in 16 Sprachen mit voller RTL/LTR-Unterstützung und Django-5- und OpenAPI-Backend-Architektur",
+            "Founder and full-stack developer; architected the multilingual Next.js platform, course curriculum, interactive editors, and Django backend API.": "Gründer und Full-Stack-Entwickler; entwarf die mehrsprachige Next.js-Plattform, den Lehrplan, die interaktiven Editoren und die Django-Backend-API.",
             "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.": "Entwicklung der mobilen Flutter-Oberfläche, des täglichen Gottesdienst-Dashboards, der Gebetszeitenansicht sowie interaktiver Adhkar- und Tasbih-Module.",
             "Designed and built the bilingual responsive website, GSAP scroll animations, interactive portfolio modal, and WhatsApp contact integration.": "Entwurf und Entwicklung der zweisprachigen responsiven Webseite, GSAP-Scroll-Animationen, des interaktiven Portfolio-Modals und der WhatsApp-Kontaktintegration.",
             "Developed the Flutter application architecture, Quran and prayer-times modules, AI assistant integration, and offline-first local storage.": "Entwicklung der Flutter-Anwendungsarchitektur, der Koran- und Gebetszeiten-Module, der KI-Assistenten-Integration und des Offline-first-Speichers.",
@@ -2295,3 +2305,25 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+// Academy scrolling preview: swap in the tall capture and animate only in view.
+(function () {
+    var frame = document.querySelector('.academy-video-frame');
+    var img = document.getElementById('academyScrollImg');
+    if (!frame || !img) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var swapped = false;
+    function swap() {
+        if (!swapped && window.ACADEMY_SCROLL_IMAGE) {
+            img.src = window.ACADEMY_SCROLL_IMAGE;
+            swapped = true;
+        }
+    }
+    if (!('IntersectionObserver' in window)) { swap(); frame.classList.add('is-playing'); return; }
+    new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) { swap(); frame.classList.add('is-playing'); }
+            else { frame.classList.remove('is-playing'); }
+        });
+    }, { threshold: 0.25 }).observe(frame);
+})();

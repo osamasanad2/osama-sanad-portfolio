@@ -3489,3 +3489,32 @@ body:not([data-theme="dark"]) .site-nav-links a,
     box-shadow: 0 0 0 2px var(--primary-color),
                 0 6px 18px rgba(var(--primary-rgb), 0.25);
 }
+
+/* --- Academy scrolling preview (video-like) --- */
+.academy-video-frame {
+    display: block;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+}
+.academy-video-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: unset;
+    border: 0;
+    border-radius: 0;
+    animation: academy-scroll 11s ease-in-out infinite alternate;
+    animation-play-state: paused;
+    will-change: transform;
+}
+.academy-video-frame.is-playing img { animation-play-state: running; }
+@keyframes academy-scroll {
+    0%, 12% { transform: translateY(0); }
+    88%, 100% { transform: translateY(-72%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .academy-video-frame img { animation: none; }
+}

@@ -186,14 +186,14 @@ const profileConfig = {
             name: "Sanad Academy",
             category: "web",
             image: "project-previews/sanad-academy.webp?v=20261225v",
-            overview: "An Arabic-first programming-learning platform designed to support Arabic-speaking learners and a global audience. Instruction is in Arabic while technical terminology remains in English.",
+            overview: "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.",
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
             features: [
                 "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
                 "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates",
-                "Bilingual Arabic/English RTL/LTR interface with Django 5 & OpenAPI backend architecture"
+                "Multilingual interface in 16 languages with full RTL/LTR support and Django 5 & OpenAPI backend architecture"
             ],
-            contribution: "Founder and full-stack developer; architected the bilingual Next.js platform, course curriculum, interactive editors, and Django backend API.",
+            contribution: "Founder and full-stack developer; architected the multilingual Next.js platform, course curriculum, interactive editors, and Django backend API.",
             stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL"],
             repoUrl: "https://github.com/osamasanad2/sanad-academy",
             liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
