@@ -3427,3 +3427,12 @@ html[dir="rtl"] .language-menu {
         display: none;
     }
 }
+
+/* RTL initial-offset fix (2026-12-30): clip horizontal overflow on
+   html as well as body so reveal transforms / fixed decorations can
+   never create a horizontally scrollable, offset viewport in RTL. */
+html,
+body {
+    overflow-x: clip;
+    max-width: 100%;
+}

@@ -1846,6 +1846,19 @@ document.addEventListener('DOMContentLoaded', () => {
             currentLang = option.dataset.language;
             localStorage.setItem('language', currentLang);
             applyLanguage();
+            // Direction flip can leave the viewport horizontally offset
+            // (retained scrollLeft from the previous direction, reveal
+            // transforms) — reset it, preserving vertical position.
+            const resetHorizontalScroll = () => {
+                const y = window.scrollY;
+                window.scrollTo(0, y);
+                document.documentElement.scrollLeft = 0;
+                document.body.scrollLeft = 0;
+                const navLinksEl = document.querySelector('.site-nav-links');
+                if (navLinksEl) navLinksEl.scrollLeft = 0;
+            };
+            resetHorizontalScroll();
+            requestAnimationFrame(resetHorizontalScroll);
             setLanguageMenuOpen(false);
             langToggle.focus();
         });
