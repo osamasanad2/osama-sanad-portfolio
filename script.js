@@ -646,7 +646,7 @@ document.addEventListener('DOMContentLoaded', () => {
             og_description: "Software developer and University of the People computer science student exploring how artificial intelligence and cybersecurity can strengthen each other.",
             twitter_description: "Connecting software development, artificial intelligence, and cybersecurity through a long-term academic and technical journey.",
             name: "Osama Saleh Sanad",
-            profile_title: "Software Engineer | Founder of Sanad Academy | AI & Cybersecurity Interests | Architectural & Graphic Designer",
+            profile_title: "Software Engineer | Founder of Sanad Arc & Sanad Academy | AI & Cybersecurity Interests | Architectural & Graphic Designer",
             summary: "I build software to understand how things work—and how they can work better. As a computer science student, I am developing my software foundations while exploring how artificial intelligence and cybersecurity can shape safer, more capable applications.",
             location: "Giza, Egypt",
             view_cv: "View CV",
@@ -707,7 +707,8 @@ document.addEventListener('DOMContentLoaded', () => {
             academy_stat_lessons: "Lessons",
             academy_stat_fields: "Fields",
             academy_stat_languages: "Languages",
-            academy_video_aria: "Visit Sanad Academy — scrolling preview of its homepage",
+            academy_video_pause: "Pause preview — scrolling preview of the Sanad Academy homepage",
+            academy_video_play: "Play preview — scrolling preview of the Sanad Academy homepage",
             gallery_eyebrow: "Engineering & Visual Design",
             gallery_heading: "A second lens: space, form, and visual communication.",
             gallery_description: "Selected architectural, interior, graphic, and UI/UX work. This design background complements my software development journey.",
@@ -813,7 +814,7 @@ document.addEventListener('DOMContentLoaded', () => {
             og_description: "مطور برمجيات وطالب علوم حاسوب في جامعة الشعب، يستكشف سبل التكامل بين الذكاء الاصطناعي والأمن السيبراني.",
             twitter_description: "أجمع بين تطوير البرمجيات والذكاء الاصطناعي والأمن السيبراني ضمن مسار أكاديمي وتقني طويل الأمد.",
             name: "أسامة صالح سند",
-            profile_title: "مهندس برمجيات | مؤسس أكاديمية سند | مهتم بالذكاء الاصطناعي والأمن السيبراني | مصمم معماري وجرافيك",
+            profile_title: "مهندس برمجيات | مؤسس Sanad Arc وأكاديمية سند | مهتم بالذكاء الاصطناعي والأمن السيبراني | مصمم معماري وجرافيك",
             summary: "أطوّر البرمجيات لأفهم كيف تعمل وكيف يمكن تحسينها. بصفتي طالب علوم حاسوب، أبني أساسًا متينًا في تطوير البرمجيات، وأستكشف دور الذكاء الاصطناعي والأمن السيبراني في إنشاء تطبيقات أكثر أمانًا وكفاءة.",
             location: "الجيزة، مصر",
             view_cv: "عرض السيرة الذاتية",
@@ -877,7 +878,8 @@ document.addEventListener('DOMContentLoaded', () => {
             academy_stat_lessons: "درسًا",
             academy_stat_fields: "مجالًا",
             academy_stat_languages: "لغة",
-            academy_video_aria: "زيارة أكاديمية سند — معاينة متحركة لصفحتها الرئيسية",
+            academy_video_pause: "إيقاف المعاينة — معاينة متحركة لصفحة أكاديمية سند الرئيسية",
+            academy_video_play: "تشغيل المعاينة — معاينة متحركة لصفحة أكاديمية سند الرئيسية",
             gallery_eyebrow: "الهندسة والتصميم البصري",
             gallery_heading: "عدسة ثانية: الفراغ والشكل والتواصل البصري.",
             gallery_description: "أعمال مختارة في العمارة والتصميم الداخلي والجرافيك وواجهات وتجربة المستخدم. تكمل هذه الخلفية التصميمية مسيرتي في تطوير البرمجيات.",
@@ -1102,7 +1104,7 @@ document.addEventListener('DOMContentLoaded', () => {
         og_description: "Softwareentwickler und Informatikstudent an der University of the People, der die Verbindung von künstlicher Intelligenz und Cybersicherheit untersucht.",
         twitter_description: "Eine langfristige akademische und technische Entwicklung mit Fokus auf Softwareentwicklung, künstliche Intelligenz und Cybersicherheit.",
         name: "Osama Saleh Sanad",
-        profile_title: "Softwareentwickler | Gründer der Sanad Academy | Interesse an KI und Cybersicherheit | Architektur- und Grafikdesigner",
+        profile_title: "Softwareentwickler | Gründer von Sanad Arc und der Sanad Academy | Interesse an KI und Cybersicherheit | Architektur- und Grafikdesigner",
         summary: "Ich entwickle Software, um zu verstehen, wie Dinge funktionieren und wie sie besser werden können. Als Informatikstudent baue ich meine Grundlagen in der Softwareentwicklung aus und erkunde, wie künstliche Intelligenz und Cybersicherheit sicherere Anwendungen ermöglichen können.",
         location: "Gizeh, Ägypten",
         view_cv: "Lebenslauf ansehen",
@@ -1165,7 +1167,8 @@ document.addEventListener('DOMContentLoaded', () => {
         academy_stat_lessons: "Lektionen",
         academy_stat_fields: "Bereiche",
         academy_stat_languages: "Sprachen",
-        academy_video_aria: "Sanad Academy besuchen — scrollende Vorschau der Startseite",
+        academy_video_pause: "Vorschau pausieren — scrollende Vorschau der Sanad-Academy-Startseite",
+        academy_video_play: "Vorschau abspielen — scrollende Vorschau der Sanad-Academy-Startseite",
         academy_description: "Sanad Academy ist eine mehrsprachige Plattform zum Technologie-Lernen mit arabischen Wurzeln, jetzt in 16 Sprachen für Lernende weltweit verfügbar. Sie bietet Lernpfade zu KI, Cybersicherheit, Informatik, Programmierung und Mathematik sowie Kurse, Lektionen, einen Code-Editor im Browser, Lernfortschritt und Zertifikate.",
         academy_live_link: "Sanad Academy besuchen",
         academy_link: "Sanad-Academy-Repository ansehen",
@@ -2306,12 +2309,36 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Academy scrolling preview: swap in the tall capture and animate only in view.
+// Academy scrolling preview: swap in the tall capture and animate only
+// in view. Clicking the preview pauses/resumes it (owner instruction);
+// it does NOT navigate — the "Visit Sanad Academy" button does that.
 (function () {
     var frame = document.querySelector('.academy-video-frame');
     var img = document.getElementById('academyScrollImg');
     if (!frame || !img) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var labels = {
+        en: { pause: 'Pause preview — scrolling preview of the Sanad Academy homepage', play: 'Play preview — scrolling preview of the Sanad Academy homepage' },
+        ar: { pause: 'إيقاف المعاينة — معاينة متحركة لصفحة أكاديمية سند الرئيسية', play: 'تشغيل المعاينة — معاينة متحركة لصفحة أكاديمية سند الرئيسية' },
+        de: { pause: 'Vorschau pausieren — scrollende Vorschau der Sanad-Academy-Startseite', play: 'Vorschau abspielen — scrollende Vorschau der Sanad-Academy-Startseite' }
+    };
+    var manualPaused = false;
+    var inView = false;
+    function applyState() {
+        var playing = inView && !manualPaused;
+        frame.classList.toggle('is-playing', playing);
+        frame.setAttribute('aria-pressed', String(manualPaused));
+        var lang = labels[document.documentElement.lang] ? document.documentElement.lang : 'en';
+        frame.setAttribute('aria-label', manualPaused ? labels[lang].play : labels[lang].pause);
+        frame.setAttribute('data-i18n-aria', manualPaused ? 'academy_video_play' : 'academy_video_pause');
+    }
+    function toggle() {
+        manualPaused = !manualPaused;
+        if (!manualPaused) swap();
+        applyState();
+    }
+    frame.addEventListener('click', toggle);
+    // Native <button> already fires click on Enter/Space.
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { applyState(); return; }
     var swapped = false;
     function swap() {
         if (!swapped && window.ACADEMY_SCROLL_IMAGE) {
@@ -2319,11 +2346,12 @@ document.addEventListener('DOMContentLoaded', () => {
             swapped = true;
         }
     }
-    if (!('IntersectionObserver' in window)) { swap(); frame.classList.add('is-playing'); return; }
+    if (!('IntersectionObserver' in window)) { inView = true; swap(); applyState(); return; }
     new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-            if (entry.isIntersecting) { swap(); frame.classList.add('is-playing'); }
-            else { frame.classList.remove('is-playing'); }
+            inView = entry.isIntersecting;
+            if (inView) swap();
+            applyState();
         });
     }, { threshold: 0.25 }).observe(frame);
 })();

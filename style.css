@@ -3437,62 +3437,86 @@ body {
     max-width: 100%;
 }
 
-/* Nav rectangle fix (2026-12-30, owner photo feedback): the Style-2
-   spotlight beam (::after, 96% x 100%, trapezoid clip-path, square
-   corners) plus border-radius:0 on nav links and the global
-   a:focus-visible outline rendered as an ugly sharp-cornered green
-   block after clicking a nav item. Reshape every nav state to a
-   rounded pill inset inside the bar; keep the soft hover glow and
-   the top light emitter, remove the rectangle in LTR/RTL alike. */
+/* Nav restored to original glassy Style 2 (owner feedback 2026-12-30):
+   dark glass pill bar, teal spotlight beam + top light emitter glow on
+   hover exactly as before. Owner's one condition: when an item is
+   pressed / active / current its background is TRANSPARENT — no solid
+   green block or fill of any kind, only the glow (top emitter + icon
+   drop-shadow) remains. Keyboard focus ring is rounded. */
 .site-nav-links a,
 [data-theme="light"] .site-nav-links a,
 body:not([data-theme="dark"]) .site-nav-links a,
 [data-theme="dark"] .site-nav-links a {
-    border-radius: 999px;
-    margin-block: 0.35rem;
+    border-radius: 0;
+    margin-block: 0;
+    background: transparent;
+    box-shadow: none;
 }
 
+/* Original downward trapezoid spotlight beam (hover glow). */
 .site-nav-links a::after {
     top: 0;
-    left: 0;
-    inset-inline: 0;
-    width: auto;
-    height: auto;
-    inset-block: 0;
-    border-radius: 999px;
-    clip-path: none;
-    transform: none;
+    left: 50%;
+    inset-inline: auto;
+    inset-block: auto;
+    width: 96%;
+    height: 100%;
+    border-radius: 0;
+    clip-path: polygon(24% 0%, 76% 0%, 100% 100%, 0% 100%);
+    transform: translateX(-50%);
     background: linear-gradient(
         180deg,
-        rgba(var(--primary-rgb), 0.30) 0%,
-        rgba(var(--primary-rgb), 0.10) 60%,
-        rgba(var(--primary-rgb), 0.04) 100%
+        rgba(var(--primary-rgb), 0.42) 0%,
+        rgba(var(--primary-rgb), 0.14) 55%,
+        transparent 100%
     );
-    box-shadow: inset 0 0 18px rgba(var(--primary-rgb), 0.18);
+    box-shadow: none;
 }
 
-.site-nav-links a:hover,
+.site-nav-links a:hover::after,
+.site-nav-links a:focus-visible::after {
+    opacity: 1;
+}
+
+/* Pressed / active / current: fully transparent, no fill, no beam
+   block — only the top light emitter and icon glow stay. */
 .site-nav-links a:active,
-.site-nav-links a[aria-current="location"] {
-    border-radius: 999px;
-    background: rgba(var(--primary-rgb), 0.14);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14),
-                0 6px 18px rgba(var(--primary-rgb), 0.20);
+.site-nav-links a[aria-current="location"],
+.site-nav-links a[aria-current="location"]:hover,
+[data-theme="light"] .site-nav-links a:active,
+[data-theme="light"] .site-nav-links a[aria-current="location"],
+body:not([data-theme="dark"]) .site-nav-links a:active,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
+[data-theme="dark"] .site-nav-links a:active,
+[data-theme="dark"] .site-nav-links a[aria-current="location"] {
+    background: transparent;
+    box-shadow: none;
 }
 
-/* Keyboard focus stays clearly visible as a rounded ring that
-   follows the pill — never the global rectangular outline. */
+.site-nav-links a:active::after,
+.site-nav-links a[aria-current="location"]::after,
+.site-nav-links a[aria-current="location"]:hover::after,
+.site-nav-links a[aria-current="location"]:focus-visible::after {
+    opacity: 0;
+    background: transparent;
+}
+
+/* Keyboard focus: rounded inset ring, transparent background. */
 .site-nav-links a:focus-visible {
     outline: none;
     border-radius: 999px;
-    background: rgba(var(--primary-rgb), 0.14);
-    box-shadow: 0 0 0 2px var(--primary-color),
-                0 6px 18px rgba(var(--primary-rgb), 0.25);
+    background: transparent;
+    box-shadow: inset 0 0 0 2px var(--primary-color);
 }
 
 /* --- Academy scrolling preview (video-like) --- */
 .academy-video-frame {
     display: block;
+    width: 100%;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    font: inherit;
     aspect-ratio: 16 / 10;
     overflow: hidden;
     border-radius: 1rem;
