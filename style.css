@@ -3453,12 +3453,17 @@ body:not([data-theme="dark"]) .site-nav-links a,
     box-shadow: none;
 }
 
-/* Original downward trapezoid spotlight beam (hover glow). */
+/* Original downward trapezoid spotlight beam (hover glow).
+   Alignment: left:50% + translateX(-50%) centers the beam exactly
+   over the item. Do NOT add inset-inline/inset-block here — those
+   shorthands override left/top to auto, leaving the beam at its
+   static (already centered) position and then shifting it left by
+   half its width, i.e. into the gap between items. */
 .site-nav-links a::after {
     top: 0;
+    bottom: auto;
     left: 50%;
-    inset-inline: auto;
-    inset-block: auto;
+    right: auto;
     width: 96%;
     height: 100%;
     border-radius: 0;
