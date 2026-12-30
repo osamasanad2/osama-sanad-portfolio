@@ -51,12 +51,11 @@ const profileConfig = {
             ]
         },
         {
-            title: "AI & Automation",
-            description: "AI integration and automation applied inside real projects, not just studied.",
+            title: "AI Integration",
+            description: "AI integration applied inside real projects, not just studied.",
             skills: [
                 { name: "Gemini AI Integration", level: "working" },
-                { name: "AI-Assisted Product Design", level: "working" },
-                { name: "Python Automation", level: "project" }
+                { name: "AI-Assisted Product Design", level: "working" }
             ]
         },
         {
@@ -83,20 +82,6 @@ const profileConfig = {
             ]
         }
     ],
-    learningGoals: [
-        "Now · Rust & WebAssembly core for Sanad Arc — in progress",
-        "Now · BIM modeling & Three.js 3D in Sanad Arc — in progress",
-        "Now · Next.js with Django & PostgreSQL backend for Sanad Academy — in progress",
-        "Now · Flutter & Firebase mobile development — in progress",
-        "Next · AI command proposals through a single Command Bus",
-        "Next · IFC interoperability for BIM models",
-        "Next · Software architecture & testing for larger projects",
-        "Next · Multilingual platform quality — 16 languages, RTL/LTR",
-        "Later · Machine learning fundamentals — research interest",
-        "Later · AI security & large language model security — research interest",
-        "Later · Adversarial & privacy-preserving machine learning — research interest",
-        "Later · Intelligent cyber defense — research interest"
-    ],
     programmingHighlights: [
         {
             icon: "fas fa-laptop-code",
@@ -122,7 +107,7 @@ const profileConfig = {
     experience: [
         {
             title: "Independent Software Projects",
-            description: "Hands-on development across web and mobile applications, including a personal portfolio, a Python gallery-data utility, and application projects linked below.",
+            description: "Hands-on development across web and mobile applications, including Sanad Arc, Sanad Academy, and the application projects linked below.",
             type: "Project-based"
         },
         {
@@ -252,21 +237,6 @@ const profileConfig = {
             contribution: "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.",
             stack: ["Kotlin", "Android Jetpack", "MVVM", "Room"],
             repoUrl: "https://github.com/osamasanad2/Sanad_islamic_app",
-            liveUrl: ""
-        },
-        {
-            name: "Gallery Data Generator",
-            category: "automation",
-            overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
-            short: { en: "Python utility that generates the JavaScript data behind the portfolio gallery.", ar: "أداة بايثون تولّد بيانات جافاسكريبت التي يعمل بها معرض الموقع.", de: "Python-Tool, das die JavaScript-Daten für die Portfolio-Galerie erzeugt." },
-            problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
-            features: [
-                "Scans gallery asset folders",
-                "Generates data for images, videos, and documents"
-            ],
-            contribution: "Created the Python utility that builds the gallery data file.",
-            stack: ["Python", "Automation", "JavaScript"],
-            repoUrl: "",
             liveUrl: ""
         }
     ]

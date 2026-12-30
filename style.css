@@ -1437,14 +1437,12 @@ body:not([data-theme="dark"]) .site-nav-links a {
 [data-theme="dark"] .skill-level.working { color: #93c5fd; }
 [data-theme="dark"] .skill-level.foundational { color: #fcd34d; }
 
-.roadmap-tags,
 .interest-list {
     display: flex;
     flex-wrap: wrap;
     gap: 0.7rem;
 }
 
-.roadmap-tag,
 .interest-chip {
     display: inline-flex;
     align-items: center;
@@ -1721,25 +1719,9 @@ body:not([data-theme="dark"]) .site-nav-links a {
     gap: 0.7rem;
 }
 
-.learning-goals {
-    margin-top: 1.5rem;
-    padding-top: 1.25rem;
-    border-top: 1px solid var(--border-color);
-}
 
-.learning-goals-heading {
-    margin-bottom: 0.9rem;
-}
 
-.learning-goals-heading h4 {
-    margin-bottom: 0.25rem;
-    font-size: 1.05rem;
-}
 
-.learning-goals-heading p {
-    color: var(--secondary-color);
-    font-size: 0.95rem;
-}
 
 .tech-skill-tag,
 .stack-tag {

@@ -14,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const paletteOptions = document.querySelectorAll('.palette-option');
     const nameInteraction = document.getElementById('nameInteraction');
     const skillCategories = document.getElementById('skillCategories');
-    const learningGoals = document.getElementById('learningGoals');
     const programmingHighlights = document.getElementById('programmingHighlights');
     const programmingProjects = document.getElementById('programmingProjects');
     const experienceItems = document.getElementById('experienceItems');
@@ -675,8 +674,6 @@ document.addEventListener('DOMContentLoaded', () => {
             skills_heading: "Skills, with context.",
             skills_intro: "A toolkit matched to the projects below—every skill here is one I have actually used in them. Labels indicate the level of experience I can currently substantiate—not a claim of mastery.",
             skill_levels_aria: "Skill experience levels",
-            roadmap_heading: "Current Learning Roadmap",
-            roadmap_intro: "What I am learning now through Sanad Arc, Sanad Academy, and my mobile apps — and the research directions I want to grow into next. Now means in progress in a live project; Later means a long-term research interest, not claimed expertise.",
             experience_eyebrow: "Experience",
             experience_heading: "Experience built through practice.",
             experience_intro: "My current experience is represented by independent software projects, academic development, and practical engineering-design work.",
@@ -720,7 +717,6 @@ document.addEventListener('DOMContentLoaded', () => {
             proj_filter_all: "All",
             proj_filter_web: "Web",
             proj_filter_mobile: "Mobile",
-            proj_filter_automation: "Automation",
             projects_eyebrow: "Selected Work",
             projects_heading: "Projects that make the learning tangible.",
             projects_intro: "A selection of software and application projects. Open Details on any card for its purpose, key features, and my contribution.",
@@ -837,8 +833,6 @@ document.addEventListener('DOMContentLoaded', () => {
             skill_level_project: "استخدمتها في مشاريع",
             skill_level_working: "معرفة عملية",
             skill_level_foundational: "معرفة أساسية",
-            roadmap_heading: "مسار التعلم الحالي",
-            roadmap_intro: "ما أتعلمه الآن من خلال Sanad Arc وأكاديمية سند وتطبيقاتي للجوال، والاتجاهات البحثية التي أريد النمو نحوها لاحقًا. «الآن» يعني قيد التنفيذ في مشروع حي، و«لاحقًا» اهتمام بحثي طويل الأمد لا ادعاء خبرة.",
             experience_eyebrow: "الخبرة",
             experience_heading: "خبرة تتشكل بالممارسة.",
             experience_intro: "تتمثل خبرتي الحالية في مشاريع برمجية مستقلة، وتطور أكاديمي، وأعمال عملية في التصميم الهندسي.",
@@ -882,7 +876,6 @@ document.addEventListener('DOMContentLoaded', () => {
             proj_filter_all: "الكل",
             proj_filter_web: "الويب",
             proj_filter_mobile: "الموبايل",
-            proj_filter_automation: "الأتمتة",
             projects_eyebrow: "أعمال مختارة",
             projects_heading: "مشاريع تحوّل التعلم إلى تطبيق.",
             projects_intro: "مجموعة من مشاريع البرمجيات والتطبيقات. افتح «التفاصيل» في أي بطاقة لترى غاية المشروع وميزاته ومساهمتي فيه.",
@@ -994,18 +987,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Privacy-Preserving Machine Learning": "تعلم الآلة المحافظ على الخصوصية",
                 "Large Language Model Security": "أمن النماذج اللغوية الكبيرة",
                 "Intelligent Cyber Defense": "الدفاع السيبراني الذكي",
-                "Now · Rust & WebAssembly core for Sanad Arc — in progress": "الآن · نواة Rust وWebAssembly في Sanad Arc — قيد التنفيذ",
-                "Now · BIM modeling & Three.js 3D in Sanad Arc — in progress": "الآن · نمذجة BIM وثلاثي الأبعاد بـThree.js في Sanad Arc — قيد التنفيذ",
-                "Now · Next.js with Django & PostgreSQL backend for Sanad Academy — in progress": "الآن · Next.js مع خلفية Django وPostgreSQL لأكاديمية سند — قيد التنفيذ",
-                "Now · Flutter & Firebase mobile development — in progress": "الآن · تطوير تطبيقات الجوال بـFlutter وFirebase — قيد التنفيذ",
-                "Next · AI command proposals through a single Command Bus": "التالي · مقترحات أوامر بالذكاء الاصطناعي عبر Command Bus واحد",
-                "Next · IFC interoperability for BIM models": "التالي · التوافقية مع IFC لنماذج BIM",
-                "Next · Software architecture & testing for larger projects": "التالي · معمارية البرمجيات واختبارها للمشاريع الأكبر",
-                "Next · Multilingual platform quality — 16 languages, RTL/LTR": "التالي · جودة المنصة متعددة اللغات — 16 لغة، RTL/LTR",
-                "Later · Machine learning fundamentals — research interest": "لاحقًا · أساسيات تعلم الآلة — اهتمام بحثي",
-                "Later · AI security & large language model security — research interest": "لاحقًا · أمن الذكاء الاصطناعي وأمن النماذج اللغوية الكبيرة — اهتمام بحثي",
-                "Later · Adversarial & privacy-preserving machine learning — research interest": "لاحقًا · تعلم الآلة التنافسي والمحافظ على الخصوصية — اهتمام بحثي",
-                "Later · Intelligent cyber defense — research interest": "لاحقًا · الدفاع السيبراني الذكي — اهتمام بحثي",
                 "Computer Science Student": "طالب علوم حاسوب",
                 "Building a strong foundation through academic study and practical software projects.": "أبني أساسًا معرفيًا متينًا عبر الدراسة الأكاديمية والمشاريع البرمجية العملية.",
                 "Engineering Mindset": "عقلية هندسية",
@@ -1015,7 +996,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "AI & Cybersecurity": "الذكاء الاصطناعي والأمن السيبراني",
                 "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected.": "اهتمام أكاديمي طويل الأمد بكيفية تعزيز الأنظمة الذكية للأمن، وكيفية حماية أنظمة الذكاء الاصطناعي.",
                 "Independent Software Projects": "مشاريع برمجية مستقلة",
-                "Hands-on development across web and mobile applications, including a personal portfolio, a Python gallery-data utility, and application projects linked below.": "تطوير عملي لتطبيقات الويب والهواتف، يشمل معرضًا شخصيًا وأداة Python لبيانات المعرض ومشاريع التطبيقات المعروضة أدناه.",
+                "Hands-on development across web and mobile applications, including Sanad Arc, Sanad Academy, and the application projects linked below.": "تطوير عملي لتطبيقات الويب والهواتف، يشمل Sanad Arc وأكاديمية سند ومشاريع التطبيقات المعروضة أدناه.",
                 "Project-based": "مشاريع تطبيقية",
                 "Engineering & Visual Design": "الهندسة والتصميم البصري",
                 "Practical work and portfolio experience in architectural design, technical drawings, interior visualization, and graphic design.": "خبرة عملية وأعمال في التصميم المعماري والمخططات الفنية والتصور الداخلي والتصميم الجرافيكي.",
@@ -1028,12 +1009,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "AI for Cybersecurity": "الذكاء الاصطناعي للأمن السيبراني",
                 "Cybersecurity for AI Systems": "الأمن السيبراني لأنظمة الذكاء الاصطناعي",
                 "AI and Cybersecurity Research": "أبحاث الذكاء الاصطناعي والأمن السيبراني",
-                "Gallery Data Generator": "مولّد بيانات المعرض",
-                "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.": "أداة Python تفحص مجلدات المشاريع وتنشئ بيانات JavaScript المستخدمة في معرض الموقع.",
-                "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.": "يصبح تحديث قائمة المعرض يدويًا متكررًا عند إضافة الصور ومقاطع الفيديو والمستندات.",
-                "Scans gallery asset folders": "تفحص مجلدات ملفات المعرض",
-                "Generates data for images, videos, and documents": "تنشئ بيانات الصور ومقاطع الفيديو والمستندات",
-                "Created the Python utility that builds the gallery data file.": "أنشأت أداة Python التي تولّد ملف بيانات المعرض.",
                 "Sanad Islamic App": "تطبيق سند الإسلامي",
                 "An Android application project centered on daily Islamic practices and prayer information.": "مشروع تطبيق Android يركز على العبادات اليومية ومعلومات الصلاة.",
                 "Brings commonly used daily worship features together in one mobile application.": "يجمع ميزات شائعة للعبادة اليومية في تطبيق واحد للهواتف.",
@@ -1070,11 +1045,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Languages used across my projects below, from web and mobile apps to the Sanad Arc core.": "Sprachen aus meinen unten gezeigten Projekten, von Web- und Mobil-Apps bis zum Sanad-Arc-Kern.",
             "Frontend and backend technologies behind Sanad Arc, Sanad Academy, and Sanad Tech.": "Frontend- und Backend-Technologien hinter Sanad Arc, der Sanad Academy und Sanad Tech.",
             "Flutter applications and Android tools used in SanadLingo, Ibrahim, and Sanad Islamic.": "Flutter-Anwendungen und Android-Werkzeuge aus SanadLingo, Ibrahim und Sanad Islamic.",
-            "AI & Automation": "KI & Automatisierung",
-            "AI integration and automation applied inside real projects, not just studied.": "KI-Integration und Automatisierung in echten Projekten, nicht nur im Studium.",
+            "AI Integration": "KI-Integration",
+            "AI integration applied inside real projects, not just studied.": "KI-Integration in echten Projekten, nicht nur im Studium.",
             "Gemini AI Integration": "Gemini-KI-Integration",
             "AI-Assisted Product Design": "KI-gestütztes Produktdesign",
-            "Python Automation": "Python-Automatisierung",
             "Engineering & BIM Design": "Ingenieurwesen & BIM-Design",
             "Architectural engineering practice, now feeding the BIM model inside Sanad Arc.": "Architektur-Ingenieurpraxis, die heute das BIM-Modell in Sanad Arc speist.",
             "BIM Modeling": "BIM-Modellierung",
@@ -1095,11 +1069,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Languages used across my projects below, from web and mobile apps to the Sanad Arc core.": "لغات مستخدمة في مشاريعي المعروضة أسفلها، من تطبيقات الويب والهواتف إلى نواة سند آرك.",
                 "Frontend and backend technologies behind Sanad Arc, Sanad Academy, and Sanad Tech.": "تقنيات الواجهات الأمامية والخلفية خلف سند آرك وأكاديمية سند وسند تك.",
                 "Flutter applications and Android tools used in SanadLingo, Ibrahim, and Sanad Islamic.": "تطبيقات Flutter وأدوات Android المستخدمة في سند لينجو وإبراهيم وسند الإسلامي.",
-                "AI & Automation": "الذكاء الاصطناعي والأتمتة",
-                "AI integration and automation applied inside real projects, not just studied.": "دمج الذكاء الاصطناعي والأتمتة داخل مشاريع حقيقية، لا مجرد دراسة نظرية.",
+                "AI Integration": "دمج الذكاء الاصطناعي",
+                "AI integration applied inside real projects, not just studied.": "دمج الذكاء الاصطناعي داخل مشاريع حقيقية، لا مجرد دراسة نظرية.",
                 "Gemini AI Integration": "دمج Gemini AI",
                 "AI-Assisted Product Design": "تصميم منتجات بمساعدة الذكاء الاصطناعي",
-                "Python Automation": "الأتمتة بلغة Python",
                 "Engineering & BIM Design": "الهندسة وتصميم BIM",
                 "Architectural engineering practice, now feeding the BIM model inside Sanad Arc.": "ممارسة الهندسة المعمارية التي تغذي الآن نموذج BIM داخل سند آرك.",
                 "BIM Modeling": "نمذجة معلومات البناء BIM",
@@ -1155,8 +1128,6 @@ document.addEventListener('DOMContentLoaded', () => {
         skill_level_project: "In Projekten verwendet",
         skill_level_working: "Praktische Kenntnisse",
         skill_level_foundational: "Grundkenntnisse",
-        roadmap_heading: "Aktuelle Lernroute",
-        roadmap_intro: "Was ich jetzt durch Sanad Arc, die Sanad Academy und meine mobilen Apps lerne – und die Forschungsrichtungen, in die ich als Nächstes wachsen möchte. „Jetzt“ bedeutet laufende Arbeit an einem echten Projekt; „Später“ ist ein langfristiges Forschungsinteresse, keine behauptete Expertise.",
         experience_eyebrow: "Erfahrung",
         experience_heading: "Erfahrung durch praktische Arbeit.",
         experience_intro: "Meine Erfahrung umfasst unabhängige Softwareprojekte, akademische Entwicklung und technische Gestaltungsarbeit.",
@@ -1195,7 +1166,6 @@ document.addEventListener('DOMContentLoaded', () => {
         proj_filter_all: "Alle",
         proj_filter_web: "Web",
         proj_filter_mobile: "Mobil",
-        proj_filter_automation: "Automatisierung",
         projects_eyebrow: "Ausgewählte Arbeiten",
         projects_heading: "Projekte, die das Lernen greifbar machen.",
         projects_intro: "Eine Auswahl von Software- und Anwendungsprojekten. Öffnen Sie „Details“ auf einer Karte für Ziel, Hauptfunktionen und meinen Beitrag.",
@@ -1274,18 +1244,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "Machine Learning Fundamentals": "Grundlagen des maschinellen Lernens",
             "AI Security": "KI-Sicherheit",
             "Intelligent Cyber Defense": "Intelligente Cyberabwehr",
-            "Now · Rust & WebAssembly core for Sanad Arc — in progress": "Jetzt · Rust- und WebAssembly-Kern für Sanad Arc — in Arbeit",
-            "Now · BIM modeling & Three.js 3D in Sanad Arc — in progress": "Jetzt · BIM-Modellierung und Three.js-3D in Sanad Arc — in Arbeit",
-            "Now · Next.js with Django & PostgreSQL backend for Sanad Academy — in progress": "Jetzt · Next.js mit Django- und PostgreSQL-Backend für die Sanad Academy — in Arbeit",
-            "Now · Flutter & Firebase mobile development — in progress": "Jetzt · Mobile Entwicklung mit Flutter und Firebase — in Arbeit",
-            "Next · AI command proposals through a single Command Bus": "Als Nächstes · KI-Befehlsvorschläge über einen einzigen Command Bus",
-            "Next · IFC interoperability for BIM models": "Als Nächstes · IFC-Interoperabilität für BIM-Modelle",
-            "Next · Software architecture & testing for larger projects": "Als Nächstes · Softwarearchitektur und Tests für größere Projekte",
-            "Next · Multilingual platform quality — 16 languages, RTL/LTR": "Als Nächstes · Qualität der mehrsprachigen Plattform — 16 Sprachen, RTL/LTR",
-            "Later · Machine learning fundamentals — research interest": "Später · Grundlagen des maschinellen Lernens — Forschungsinteresse",
-            "Later · AI security & large language model security — research interest": "Später · KI-Sicherheit und Sicherheit großer Sprachmodelle — Forschungsinteresse",
-            "Later · Adversarial & privacy-preserving machine learning — research interest": "Später · Adversariales und datenschutzfreundliches maschinelles Lernen — Forschungsinteresse",
-            "Later · Intelligent cyber defense — research interest": "Später · Intelligente Cyberabwehr — Forschungsinteresse",
             "Computer Science Student": "Informatikstudent",
             "Engineering Mindset": "Ingenieurmäßige Denkweise",
             "Technology Meets Design": "Technologie trifft Gestaltung",
@@ -1298,7 +1256,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "AI for Cybersecurity": "KI für Cybersicherheit",
             "Cybersecurity for AI Systems": "Cybersicherheit für KI-Systeme",
             "AI and Cybersecurity Research": "Forschung zu KI und Cybersicherheit",
-            "Gallery Data Generator": "Generator für Galerie-Daten",
             "Sanad Islamic App": "Islamische Sanad-App",
             "Sanad Tech Platform": "Sanad-Tech-Plattform",
             "Sanad Academy": "Sanad Academy",
@@ -1328,7 +1285,6 @@ document.addEventListener('DOMContentLoaded', () => {
         linkedinUrl: "",
         linkedinLabel: "",
         skillCategories: [],
-        learningGoals: [],
         programmingHighlights: [],
         experience: [],
         interests: [],
@@ -1431,18 +1387,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 </article>
             `)
             .join('');
-    }
-
-    function renderLearningGoals() {
-        if (!learningGoals) {
-            return;
-        }
-
-        const goals = Array.isArray(siteConfig.learningGoals) ? siteConfig.learningGoals : [];
-        learningGoals.innerHTML = goals
-            .map((goal) => `<span class="roadmap-tag">${getLocalizedText(goal)}</span>`)
-            .join('');
-        learningGoals.closest('.learning-goals')?.classList.toggle('hidden', goals.length === 0);
     }
 
     function renderProgrammingHighlights() {
@@ -1792,7 +1736,6 @@ document.addEventListener('DOMContentLoaded', () => {
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
         renderSkillCategories();
-        renderLearningGoals();
         renderProgrammingHighlights();
         renderExperience();
         renderInterests();
@@ -1890,7 +1833,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderInterests();
     document.getElementById('currentYear').textContent = String(new Date().getFullYear());
 
-    const glowCardSelector = '.info-card, .skills-panel, .project-card, .highlight-card';
+    const glowCardSelector = '.info-card, .project-card, .highlight-card';
     const supportsPointerGlow = window.matchMedia('(hover: hover) and (pointer: fine)').matches
         && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
