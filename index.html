@@ -6,6 +6,26 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
+    <script>
+    /* Build guard: GitHub Pages/browsers may serve cached HTML referencing
+       old assets. Once per build, force one fresh load with a versioned URL
+       so visitors never stay stuck on an old design. */
+    (function () {
+        var BUILD = "20261231e";
+        try {
+            var seen = localStorage.getItem("portfolio-build");
+            var url = new URL(window.location.href);
+            if (seen !== BUILD && url.searchParams.get("v") !== BUILD && !sessionStorage.getItem("portfolio-build-reload")) {
+                localStorage.setItem("portfolio-build", BUILD);
+                sessionStorage.setItem("portfolio-build-reload", "1");
+                url.searchParams.set("v", BUILD);
+                window.location.replace(url.toString());
+            } else {
+                localStorage.setItem("portfolio-build", BUILD);
+            }
+        } catch (e) { /* storage unavailable: versioned assets still apply */ }
+    })();
+    </script>
     <title>Osama Saleh Sanad | Software Developer</title>
     <meta name="description" data-i18n-meta="meta_description" content="Osama Saleh Sanad is a software developer and University of the People computer science student exploring web and mobile applications, AI-driven cybersecurity, and intelligent cyber defense.">
     <meta name="keywords" data-i18n-meta="keywords" content="Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, Quantum Computing, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design">
@@ -26,7 +46,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=20261231d">
+    <link rel="stylesheet" href="style.css?v=20261231e">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -110,7 +130,7 @@
         </nav>
         <div class="hero-content profile-section">
             <div class="profile-image-container">
-                <img src="profile_pic.webp?v=20261225" alt="Portrait of Osama Saleh Sanad" class="profile-img">
+                <img src="profile_pic.webp?v=20261231e" alt="Portrait of Osama Saleh Sanad" class="profile-img">
             </div>
             <div class="profile-info">
                 <h1><button class="name-interaction" id="nameInteraction" type="button" data-i18n="name">Osama Saleh Sanad</button></h1>
@@ -122,7 +142,7 @@
                     <a href="mailto:osamasanad2@yahoo.com" class="contact-link contact-action" data-contact-effect="email"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
                     <a href="https://wa.me/201214633339" class="contact-link contact-action" data-contact-effect="whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <span dir="ltr">+201214633339</span></a>
                     <button type="button" class="contact-link contact-action contact-location" data-contact-effect="location" data-i18n-aria="location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">Giza, Egypt</span></button>
-                    <a href="cv.html?v=20261225z" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
+                    <a href="cv.html?v=20261231e" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
                     <a href="#" class="contact-link hidden" id="githubContact" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span id="githubContactText">GitHub</span></a>
                     <a href="#" class="contact-link hidden" id="linkedinContact" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> <span id="linkedinContactText">LinkedIn</span></a>
                 </div>
@@ -140,7 +160,7 @@
             <div class="academy-card reveal">
                 <div class="academy-media">
                     <button type="button" class="academy-video-frame" aria-pressed="false" aria-label="Pause preview — scrolling preview of the Sanad Academy homepage" data-i18n-aria="academy_video_pause">
-                        <img id="academyScrollImg" src="project-previews/sanad-academy.webp?v=20261225v" alt="Sanad Academy" loading="lazy" decoding="async">
+                        <img id="academyScrollImg" src="project-previews/sanad-academy.webp?v=20261231e" alt="Sanad Academy" loading="lazy" decoding="async">
                     </button>
                 </div>
                 <div class="academy-body">
@@ -329,10 +349,10 @@
         <i class="fas fa-arrow-up"></i>
     </button>
 
-    <script src="sanad-arc-image.js?v=20261231d"></script>
-    <script src="academy-video.js?v=20261231d"></script>
-    <script src="profile-data.js?v=20261231d"></script>
-    <script src="data.js?v=20261231d"></script>
-    <script src="script.js?v=20261231d"></script>
+    <script src="sanad-arc-image.js?v=20261231e"></script>
+    <script src="academy-video.js?v=20261231e"></script>
+    <script src="profile-data.js?v=20261231e"></script>
+    <script src="data.js?v=20261231e"></script>
+    <script src="script.js?v=20261231e"></script>
 </body>
 </html>
