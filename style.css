@@ -4282,3 +4282,46 @@ body:not([data-theme="dark"]) .site-nav-links a::before {
     background: #ffffff !important;
     box-shadow: 0 2px 14px rgba(255,255,255,0.85), 0 0 18px rgba(var(--nav-accent-rgb), 0.9) !important;
 }
+
+/* Active nav glow beam strengthened (owner 2026-12-30): the light
+   descending over the current button was weak in day and night
+   modes. Brighter/wider emitter + beam + icon glow, still one
+   elegant instant glow, transparent items, no square. */
+body .site-nav-links a::before,
+body[data-theme="dark"] .site-nav-links a::before,
+body:not([data-theme="dark"]) .site-nav-links a::before {
+    width: 42px !important;
+    height: 4px !important;
+    background: #ffffff !important;
+    box-shadow:
+        0 3px 20px rgba(255,255,255,1),
+        0 0 26px rgba(var(--nav-accent-rgb), 1),
+        0 8px 34px rgba(var(--nav-accent-rgb), 0.85) !important;
+}
+body .site-nav-links a::after,
+body[data-theme="dark"] .site-nav-links a::after,
+body:not([data-theme="dark"]) .site-nav-links a::after {
+    width: 112% !important;
+    background: linear-gradient(180deg,
+        rgba(255,255,255,0.62) 0%,
+        rgba(var(--nav-accent-rgb), 0.48) 38%,
+        rgba(var(--nav-accent-rgb), 0.2) 72%,
+        transparent 100%) !important;
+    clip-path: polygon(18% 0%, 82% 0%, 100% 100%, 0% 100%) !important;
+}
+body .site-nav-links a[aria-current="location"] i,
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] i,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] i {
+    color: #ffffff !important;
+    filter:
+        drop-shadow(0 0 14px rgba(255,255,255,1))
+        drop-shadow(0 0 24px rgba(var(--nav-accent-rgb), 1)) !important;
+}
+body .site-nav-links a[aria-current="location"] span {
+    text-shadow:
+        0 0 12px rgba(255,255,255,0.9),
+        0 1px 10px rgba(0,0,0,0.85) !important;
+}
+@media (max-width: 768px) {
+    body .site-nav-links a::before { width: 28px !important; }
+}
