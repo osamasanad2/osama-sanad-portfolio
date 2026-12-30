@@ -14,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const paletteOptions = document.querySelectorAll('.palette-option');
     const nameInteraction = document.getElementById('nameInteraction');
     const skillCategories = document.getElementById('skillCategories');
-    const programmingHighlights = document.getElementById('programmingHighlights');
     const programmingProjects = document.getElementById('programmingProjects');
     const professionalInterests = document.getElementById('professionalInterests');
     const githubContact = document.getElementById('githubContact');
@@ -970,14 +969,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Privacy-Preserving Machine Learning": "تعلم الآلة المحافظ على الخصوصية",
                 "Large Language Model Security": "أمن النماذج اللغوية الكبيرة",
                 "Intelligent Cyber Defense": "الدفاع السيبراني الذكي",
-                "Computer Science Student": "طالب علوم حاسوب",
-                "Building a strong foundation through academic study and practical software projects.": "أبني أساسًا معرفيًا متينًا عبر الدراسة الأكاديمية والمشاريع البرمجية العملية.",
-                "Engineering Mindset": "عقلية هندسية",
-                "Approaching problems by understanding the need, exploring options, and improving through iteration.": "أتعامل مع المشكلات بفهم الحاجة، واستكشاف الحلول، وتحسين النتائج بصورة متتابعة.",
-                "Technology Meets Design": "التقنية تلتقي بالتصميم",
-                "Combining software development with an established interest in architecture and visual communication.": "أجمع بين تطوير البرمجيات واهتمامي بالعمارة والتواصل البصري.",
-                "AI & Cybersecurity": "الذكاء الاصطناعي والأمن السيبراني",
-                "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected.": "اهتمام أكاديمي طويل الأمد بكيفية تعزيز الأنظمة الذكية للأمن، وكيفية حماية أنظمة الذكاء الاصطناعي.",
                 "Web Applications": "تطبيقات الويب",
                 "Mobile Application Development": "تطوير تطبيقات الهواتف",
                 "AI for Cybersecurity": "الذكاء الاصطناعي للأمن السيبراني",
@@ -1210,10 +1201,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "Machine Learning Fundamentals": "Grundlagen des maschinellen Lernens",
             "AI Security": "KI-Sicherheit",
             "Intelligent Cyber Defense": "Intelligente Cyberabwehr",
-            "Computer Science Student": "Informatikstudent",
-            "Engineering Mindset": "Ingenieurmäßige Denkweise",
-            "Technology Meets Design": "Technologie trifft Gestaltung",
-            "AI & Cybersecurity": "KI & Cybersicherheit",
             "Web Applications": "Webanwendungen",
             "Mobile Application Development": "Entwicklung mobiler Anwendungen",
             "AI for Cybersecurity": "KI für Cybersicherheit",
@@ -1248,7 +1235,6 @@ document.addEventListener('DOMContentLoaded', () => {
         linkedinUrl: "",
         linkedinLabel: "",
         skillCategories: [],
-        programmingHighlights: [],
         interests: [],
         programmingProjects: []
     };
@@ -1346,24 +1332,6 @@ document.addEventListener('DOMContentLoaded', () => {
                             </li>
                         `).join('')}
                     </ul>
-                </article>
-            `)
-            .join('');
-    }
-
-    function renderProgrammingHighlights() {
-        if (!programmingHighlights) {
-            return;
-        }
-
-        const highlights = Array.isArray(siteConfig.programmingHighlights) ? siteConfig.programmingHighlights : [];
-
-        programmingHighlights.innerHTML = highlights
-            .map((item) => `
-                <article class="highlight-card">
-                    <div class="highlight-icon"><i class="${item.icon}"></i></div>
-                    <h4>${getLocalizedText(item.title)}</h4>
-                    <p>${getLocalizedText(item.text)}</p>
                 </article>
             `)
             .join('');
@@ -1681,7 +1649,6 @@ document.addEventListener('DOMContentLoaded', () => {
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
         renderSkillCategories();
-        renderProgrammingHighlights();
         renderInterests();
         renderProgrammingProjects();
         renderSocialContacts();
@@ -1776,7 +1743,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderInterests();
     document.getElementById('currentYear').textContent = String(new Date().getFullYear());
 
-    const glowCardSelector = '.info-card, .project-card, .highlight-card';
+    const glowCardSelector = '.info-card, .project-card';
     const supportsPointerGlow = window.matchMedia('(hover: hover) and (pointer: fine)').matches
         && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

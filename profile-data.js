@@ -82,28 +82,6 @@ const profileConfig = {
             ]
         }
     ],
-    programmingHighlights: [
-        {
-            icon: "fas fa-laptop-code",
-            title: "Computer Science Student",
-            text: "Building a strong foundation through academic study and practical software projects."
-        },
-        {
-            icon: "fas fa-code-branch",
-            title: "Engineering Mindset",
-            text: "Approaching problems by understanding the need, exploring options, and improving through iteration."
-        },
-        {
-            icon: "fas fa-drafting-compass",
-            title: "Technology Meets Design",
-            text: "Combining software development with an established interest in architecture and visual communication."
-        },
-        {
-            icon: "fas fa-shield-halved",
-            title: "AI & Cybersecurity",
-            text: "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected."
-        }
-    ],
     interests: [
         "Software Engineering",
         "Web Applications",
