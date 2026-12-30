@@ -245,18 +245,18 @@ const portfolioData = [
         "type": "image"
     },
     {
-        "id": "facad-واجهه العماره العقيد احمد سند نموذج 1.pdf",
+        "id": "facad-واجهه العماره العقيد احمد سند نموذج 1.webp",
         "category": "facad",
-        "path": "facad/واجهه العماره العقيد احمد سند نموذج 1.pdf",
-        "name": "واجهه العماره العقيد احمد سند نموذج 1.pdf",
-        "type": "document"
+        "path": "pdf-gallery:facad-1",
+        "name": "واجهه العماره العقيد احمد سند نموذج 1.webp",
+        "type": "image"
     },
     {
-        "id": "facad-واجهه العماره العقيد احمد سند نموذج 2.pdf",
+        "id": "facad-واجهه العماره العقيد احمد سند نموذج 2.webp",
         "category": "facad",
-        "path": "facad/واجهه العماره العقيد احمد سند نموذج 2.pdf",
-        "name": "واجهه العماره العقيد احمد سند نموذج 2.pdf",
-        "type": "document"
+        "path": "pdf-gallery:facad-2",
+        "name": "واجهه العماره العقيد احمد سند نموذج 2.webp",
+        "type": "image"
     },
     {
         "id": "graphic-1-01.jpg",
@@ -294,11 +294,11 @@ const portfolioData = [
         "type": "image"
     },
     {
-        "id": "graphic-Business card.pdf",
+        "id": "graphic-Business card.webp",
         "category": "graphic",
-        "path": "graphic/Business card.pdf",
-        "name": "Business card.pdf",
-        "type": "document"
+        "path": "pdf-gallery:graphic-business-card",
+        "name": "Business card.webp",
+        "type": "image"
     },
     {
         "id": "graphic-New Project.png",
@@ -371,32 +371,32 @@ const portfolioData = [
         "type": "image"
     },
     {
-        "id": "plan-villa plan.pdf",
+        "id": "plan-villa plan.webp",
         "category": "plan",
-        "path": "plan/villa plan.pdf",
-        "name": "villa plan.pdf",
-        "type": "document"
+        "path": "pdf-gallery:plan-villa-plan",
+        "name": "villa plan.webp",
+        "type": "image"
     },
     {
-        "id": "plan-villa.pdf",
+        "id": "plan-villa.webp",
         "category": "plan",
-        "path": "plan/villa.pdf",
-        "name": "villa.pdf",
-        "type": "document"
+        "path": "pdf-gallery:plan-villa",
+        "name": "villa.webp",
+        "type": "image"
     },
     {
-        "id": "plan-villaplan.pdf",
+        "id": "plan-villaplan.webp",
         "category": "plan",
-        "path": "plan/villaplan.pdf",
-        "name": "villaplan.pdf",
-        "type": "document"
+        "path": "pdf-gallery:plan-villaplan",
+        "name": "villaplan.webp",
+        "type": "image"
     },
     {
-        "id": "plan-الدور الاول.pdf",
+        "id": "plan-الدور الاول.webp",
         "category": "plan",
-        "path": "plan/الدور الاول.pdf",
-        "name": "الدور الاول.pdf",
-        "type": "document"
+        "path": "pdf-gallery:plan-first-floor",
+        "name": "الدور الاول.webp",
+        "type": "image"
     },
     {
         "id": "plan-المخطط المعماري.psdا...psdالدكتورة كريمة.jpg",

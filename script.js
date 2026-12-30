@@ -1420,6 +1420,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    function resolveGalleryPath(item) {
+        if (item.path && item.path.startsWith('pdf-gallery:')) {
+            const key = item.path.slice('pdf-gallery:'.length);
+            return (window.PDF_GALLERY_IMAGES && window.PDF_GALLERY_IMAGES[key]) || '';
+        }
+        return item.path;
+    }
+
     function renderGallery(items) {
         galleryGrid.innerHTML = '';
 
@@ -1437,14 +1445,12 @@ document.addEventListener('DOMContentLoaded', () => {
             let contentHTML = '';
 
             if (item.type === 'image') {
-                contentHTML = `<img src="${item.path}" alt="${getGalleryTitle(item)}" loading="lazy">`;
+                contentHTML = `<img src="${resolveGalleryPath(item)}" alt="${getGalleryTitle(item)}" loading="lazy">`;
             } else if (item.type === 'video') {
                 contentHTML = `
                     <video src="${item.path}" muted loop playsinline></video>
                     <i class="fas fa-play-circle play-icon"></i>
                 `;
-            } else if (item.type === 'document') {
-                contentHTML = `<i class="fas fa-file-pdf document-icon"></i>`;
             }
 
             itemElement.innerHTML = `
@@ -1498,7 +1504,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (item.type === 'image') {
             const img = document.createElement('img');
-            img.src = item.path;
+            img.src = resolveGalleryPath(item);
             img.alt = displayName;
             lightboxContent.appendChild(img);
         } else if (item.type === 'video') {
@@ -1507,10 +1513,6 @@ document.addEventListener('DOMContentLoaded', () => {
             video.controls = true;
             video.autoplay = true;
             lightboxContent.appendChild(video);
-        } else if (item.type === 'document') {
-            const iframe = document.createElement('iframe');
-            iframe.src = item.path;
-            lightboxContent.appendChild(iframe);
         }
 
         lightbox.classList.add('active');
