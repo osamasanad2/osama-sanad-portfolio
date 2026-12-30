@@ -16,7 +16,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const skillCategories = document.getElementById('skillCategories');
     const programmingHighlights = document.getElementById('programmingHighlights');
     const programmingProjects = document.getElementById('programmingProjects');
-    const experienceItems = document.getElementById('experienceItems');
     const professionalInterests = document.getElementById('professionalInterests');
     const githubContact = document.getElementById('githubContact');
     const githubContactText = document.getElementById('githubContactText');
@@ -674,14 +673,6 @@ document.addEventListener('DOMContentLoaded', () => {
             skills_heading: "Skills, with context.",
             skills_intro: "A toolkit matched to the projects below—every skill here is one I have actually used in them. Labels indicate the level of experience I can currently substantiate—not a claim of mastery.",
             skill_levels_aria: "Skill experience levels",
-            experience_eyebrow: "Experience",
-            experience_heading: "Experience built through practice.",
-            experience_intro: "My current experience is represented by independent software projects, academic development, and practical engineering-design work.",
-            education_eyebrow: "Education",
-            education_heading: "Computer Science, in progress.",
-            education_program: "Computer Science",
-            education_status: "Undergraduate studies · 2028",
-            education_description: "Developing academic foundations in computing while extending my learning through independent projects and technical exploration.",
             academic_eyebrow: "Future Academic Direction",
             academic_heading: "Building toward deeper study.",
             academic_intro: "My long-term ambition is to pursue postgraduate study, potentially at the master’s level, in a field connecting artificial intelligence and cybersecurity. I want to first strengthen my foundations in computer science, machine learning, and security.",
@@ -833,14 +824,6 @@ document.addEventListener('DOMContentLoaded', () => {
             skill_level_project: "استخدمتها في مشاريع",
             skill_level_working: "معرفة عملية",
             skill_level_foundational: "معرفة أساسية",
-            experience_eyebrow: "الخبرة",
-            experience_heading: "خبرة تتشكل بالممارسة.",
-            experience_intro: "تتمثل خبرتي الحالية في مشاريع برمجية مستقلة، وتطور أكاديمي، وأعمال عملية في التصميم الهندسي.",
-            education_eyebrow: "التعليم",
-            education_heading: "علوم الحاسوب — قيد الدراسة.",
-            education_program: "علوم الحاسوب",
-            education_status: "دراسة جامعية · 2028",
-            education_description: "أبني أسسًا أكاديمية في الحوسبة وأوسّع تعلمي من خلال المشاريع المستقلة والاستكشاف التقني.",
             academic_eyebrow: "التوجه الأكاديمي المستقبلي",
             academic_heading: "خطوات نحو دراسة أعمق.",
             academic_intro: "أطمح على المدى البعيد إلى متابعة الدراسات العليا، وربما على مستوى الماجستير، في مجال يجمع الذكاء الاصطناعي والأمن السيبراني. وأرغب أولًا في تعزيز أساسي في علوم الحاسوب وتعلم الآلة والأمن.",
@@ -995,15 +978,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Combining software development with an established interest in architecture and visual communication.": "أجمع بين تطوير البرمجيات واهتمامي بالعمارة والتواصل البصري.",
                 "AI & Cybersecurity": "الذكاء الاصطناعي والأمن السيبراني",
                 "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected.": "اهتمام أكاديمي طويل الأمد بكيفية تعزيز الأنظمة الذكية للأمن، وكيفية حماية أنظمة الذكاء الاصطناعي.",
-                "Independent Software Projects": "مشاريع برمجية مستقلة",
-                "Hands-on development across web and mobile applications, including Sanad Arc, Sanad Academy, and the application projects linked below.": "تطوير عملي لتطبيقات الويب والهواتف، يشمل Sanad Arc وأكاديمية سند ومشاريع التطبيقات المعروضة أدناه.",
-                "Project-based": "مشاريع تطبيقية",
-                "Engineering & Visual Design": "الهندسة والتصميم البصري",
-                "Practical work and portfolio experience in architectural design, technical drawings, interior visualization, and graphic design.": "خبرة عملية وأعمال في التصميم المعماري والمخططات الفنية والتصور الداخلي والتصميم الجرافيكي.",
-                "Design practice": "ممارسة التصميم",
-                "Sanad Tech": "Sanad Tech",
-                "Founder of an initiative bringing together technology, engineering, and design. The Sanad Tech Platform project is included in the portfolio.": "مؤسس مبادرة تجمع التقنية والهندسة والتصميم. يتضمن المعرض مشروع منصة Sanad Tech.",
-                "Technology initiative": "مبادرة تقنية",
                 "Web Applications": "تطبيقات الويب",
                 "Mobile Application Development": "تطوير تطبيقات الهواتف",
                 "AI for Cybersecurity": "الذكاء الاصطناعي للأمن السيبراني",
@@ -1128,14 +1102,6 @@ document.addEventListener('DOMContentLoaded', () => {
         skill_level_project: "In Projekten verwendet",
         skill_level_working: "Praktische Kenntnisse",
         skill_level_foundational: "Grundkenntnisse",
-        experience_eyebrow: "Erfahrung",
-        experience_heading: "Erfahrung durch praktische Arbeit.",
-        experience_intro: "Meine Erfahrung umfasst unabhängige Softwareprojekte, akademische Entwicklung und technische Gestaltungsarbeit.",
-        education_eyebrow: "Ausbildung",
-        education_heading: "Informatik — laufendes Studium.",
-        education_program: "Informatik",
-        education_status: "Universitätsstudium · 2028",
-        education_description: "Ich entwickle akademische Grundlagen in der Informatik durch Studium und praktische Projekte.",
         academic_eyebrow: "Zukünftige akademische Ausrichtung",
         academic_heading: "Schritte zu vertiefter Forschung.",
         academic_intro: "Langfristig strebe ich weiterführende Studien im Bereich künstliche Intelligenz und Cybersicherheit an.",
@@ -1248,9 +1214,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "Engineering Mindset": "Ingenieurmäßige Denkweise",
             "Technology Meets Design": "Technologie trifft Gestaltung",
             "AI & Cybersecurity": "KI & Cybersicherheit",
-            "Independent Software Projects": "Unabhängige Softwareprojekte",
-            "Engineering & Visual Design": "Ingenieur- und Visual Design",
-            "Sanad Tech": "Sanad Tech",
             "Web Applications": "Webanwendungen",
             "Mobile Application Development": "Entwicklung mobiler Anwendungen",
             "AI for Cybersecurity": "KI für Cybersicherheit",
@@ -1286,7 +1249,6 @@ document.addEventListener('DOMContentLoaded', () => {
         linkedinLabel: "",
         skillCategories: [],
         programmingHighlights: [],
-        experience: [],
         interests: [],
         programmingProjects: []
     };
@@ -1402,23 +1364,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div class="highlight-icon"><i class="${item.icon}"></i></div>
                     <h4>${getLocalizedText(item.title)}</h4>
                     <p>${getLocalizedText(item.text)}</p>
-                </article>
-            `)
-            .join('');
-    }
-
-    function renderExperience() {
-        if (!experienceItems) {
-            return;
-        }
-
-        const items = Array.isArray(siteConfig.experience) ? siteConfig.experience : [];
-        experienceItems.innerHTML = items
-            .map((item) => `
-                <article class="info-card experience-card reveal">
-                    <span class="project-badge">${getLocalizedText(item.type)}</span>
-                    <h3>${getLocalizedText(item.title)}</h3>
-                    <p>${getLocalizedText(item.description)}</p>
                 </article>
             `)
             .join('');
@@ -1737,7 +1682,6 @@ document.addEventListener('DOMContentLoaded', () => {
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
         renderSkillCategories();
         renderProgrammingHighlights();
-        renderExperience();
         renderInterests();
         renderProgrammingProjects();
         renderSocialContacts();
@@ -1829,7 +1773,6 @@ document.addEventListener('DOMContentLoaded', () => {
     applySavedTheme();
     applySavedPalette();
     applyLanguage();
-    renderExperience();
     renderInterests();
     document.getElementById('currentYear').textContent = String(new Date().getFullYear());
 

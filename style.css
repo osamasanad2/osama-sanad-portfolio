@@ -1329,15 +1329,11 @@ body:not([data-theme="dark"]) .site-nav-links a {
     gap: 1rem;
 }
 
-.about-card h3,
-.experience-card h3,
-.education-card h3 {
+.about-card h3 {
     font-size: 1.3rem;
 }
 
-.about-card p,
-.experience-card p,
-.education-card p {
+.about-card p {
     color: var(--secondary-color);
     line-height: 1.85;
 }
@@ -1454,29 +1450,6 @@ body:not([data-theme="dark"]) .site-nav-links a {
     font-size: 0.9rem;
 }
 
-.experience-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.25rem;
-}
-
-.experience-card {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.8rem;
-    padding: 1.5rem;
-}
-
-.education-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 1.25rem;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 1.75rem;
-}
-
 .research-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -1548,23 +1521,6 @@ body:not([data-theme="dark"]) .site-nav-links a {
 
 .sanad-tech-card .hero-action-btn {
     max-width: 100%;
-}
-
-.education-icon {
-    display: grid;
-    width: 3rem;
-    height: 3rem;
-    flex: 0 0 auto;
-    place-items: center;
-    border-radius: 0.9rem;
-    background: rgba(var(--primary-rgb), 0.12);
-    color: var(--primary-color);
-    font-size: 1.2rem;
-}
-
-.education-status {
-    margin: 0.25rem 0 0.6rem;
-    font-weight: 600;
 }
 
 .interest-list {
@@ -2479,12 +2435,7 @@ html[dir="rtl"] #linkedinContact {
         gap: 0.4rem;
     }
 
-    .education-card {
-        flex-direction: column;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
+    @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
     }
@@ -2987,7 +2938,6 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
 .info-card,
 .skills-panel,
 .skill-category,
-.experience-card,
 .contact-card {
     position: relative;
 }
@@ -2996,7 +2946,6 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
 .info-card::after,
 .skills-panel::after,
 .skill-category::after,
-.experience-card::after,
 .contact-card::after {
     content: "";
     position: absolute;
@@ -3036,8 +2985,6 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
 .skills-panel:focus-within::after,
 .skill-category:hover::after,
 .skill-category:focus-within::after,
-.experience-card:hover::after,
-.experience-card:focus-within::after,
 .contact-card:hover::after,
 .contact-card:focus-within::after {
     opacity: 0.9;
@@ -3049,7 +2996,6 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
     .info-card::after,
     .skills-panel::after,
     .skill-category::after,
-    .experience-card::after,
     .contact-card::after {
         animation: none;
     }

@@ -104,23 +104,6 @@ const profileConfig = {
             text: "A long-term academic interest in how intelligent systems can strengthen security—and how AI systems can be protected."
         }
     ],
-    experience: [
-        {
-            title: "Independent Software Projects",
-            description: "Hands-on development across web and mobile applications, including Sanad Arc, Sanad Academy, and the application projects linked below.",
-            type: "Project-based"
-        },
-        {
-            title: "Engineering & Visual Design",
-            description: "Practical work and portfolio experience in architectural design, technical drawings, interior visualization, and graphic design.",
-            type: "Design practice"
-        },
-        {
-            title: "Sanad Tech",
-            description: "Founder of an initiative bringing together technology, engineering, and design. The Sanad Tech Platform project is included in the portfolio.",
-            type: "Technology initiative"
-        }
-    ],
     interests: [
         "Software Engineering",
         "Web Applications",
