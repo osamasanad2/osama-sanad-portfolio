@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const paletteMenu = document.getElementById('paletteMenu');
     const paletteOptions = document.querySelectorAll('.palette-option');
     const nameInteraction = document.getElementById('nameInteraction');
-    const profileSkills = document.getElementById('profileSkills');
     const skillCategories = document.getElementById('skillCategories');
     const learningGoals = document.getElementById('learningGoals');
     const programmingHighlights = document.getElementById('programmingHighlights');
@@ -640,7 +639,6 @@ document.addEventListener('DOMContentLoaded', () => {
             title: "Osama Saleh Sanad | Software Developer",
             keywords: "Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, Quantum Computing, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design",
             locale: "en_US",
-            professional_focus: "Professional focus areas",
             brand_home_aria: "Osama Saleh Sanad home",
             meta_description: "Osama Saleh Sanad is a software developer and University of the People computer science student exploring web and mobile applications, AI-driven cybersecurity, and intelligent cyber defense.",
             og_description: "Software developer and University of the People computer science student exploring how artificial intelligence and cybersecurity can strengthen each other.",
@@ -650,8 +648,6 @@ document.addEventListener('DOMContentLoaded', () => {
             summary: "I build software to understand how things work—and how they can work better. As a computer science student, I am developing my software foundations while exploring how artificial intelligence and cybersecurity can shape safer, more capable applications.",
             location: "Giza, Egypt",
             view_cv: "View CV",
-            explore_projects: "Explore Projects",
-            research_cta: "Explore My Research Direction",
             nav_home: "Home",
             nav_about: "About",
             nav_skills: "Skills",
@@ -808,7 +804,6 @@ document.addEventListener('DOMContentLoaded', () => {
             title: "أسامة صالح سند | مطور برمجيات",
             keywords: "أسامة صالح سند، مطور برمجيات، طالب علوم حاسوب، جامعة الشعب، هندسة البرمجيات، الذكاء الاصطناعي، الأمن السيبراني، الحوسبة الكمومية، أمن الذكاء الاصطناعي، تعلم الآلة، الدفاع السيبراني الذكي، تطوير الويب، تطوير تطبيقات الهواتف، Flutter، شبكات الحاسوب، تصميم واجهات وتجربة المستخدم",
             locale: "ar_EG",
-            professional_focus: "مجالات التركيز المهني",
             brand_home_aria: "الصفحة الرئيسية لأسامة صالح سند",
             meta_description: "أسامة صالح سند مطور برمجيات وطالب علوم حاسوب في جامعة الشعب، يهتم بتطوير تطبيقات الويب والهواتف، والأمن السيبراني المعزز بالذكاء الاصطناعي والدفاع السيبراني الذكي.",
             og_description: "مطور برمجيات وطالب علوم حاسوب في جامعة الشعب، يستكشف سبل التكامل بين الذكاء الاصطناعي والأمن السيبراني.",
@@ -818,8 +813,6 @@ document.addEventListener('DOMContentLoaded', () => {
             summary: "أطوّر البرمجيات لأفهم كيف تعمل وكيف يمكن تحسينها. بصفتي طالب علوم حاسوب، أبني أساسًا متينًا في تطوير البرمجيات، وأستكشف دور الذكاء الاصطناعي والأمن السيبراني في إنشاء تطبيقات أكثر أمانًا وكفاءة.",
             location: "الجيزة، مصر",
             view_cv: "عرض السيرة الذاتية",
-            explore_projects: "استكشف مشاريعي",
-            research_cta: "تعرّف على اهتماماتي البحثية",
             nav_home: "الرئيسية",
             nav_about: "نبذة عني",
             nav_skills: "المهارات",
@@ -961,11 +954,6 @@ document.addEventListener('DOMContentLoaded', () => {
             empty_state: "لا توجد أعمال متاحة في هذا القسم حاليًا.",
             error_state: "تعذر تحميل البيانات. تأكد من تشغيل generate_data.py.",
             content: {
-                "Full-Stack Development": "تطوير متكامل للواجهات والخلفيات",
-                "Web & Mobile Applications": "تطبيقات الويب والهواتف",
-                "Computer Science": "علوم الحاسوب",
-                "AI & Cybersecurity Interests": "اهتمامات الذكاء الاصطناعي والأمن السيبراني",
-                "Engineering Design": "التصميم الهندسي",
                 "Programming Languages": "لغات البرمجة",
                 "Languages I use in coursework and projects, with experience that varies by language.": "لغات أستخدمها في الدراسة والمشاريع، مع تفاوت مستوى خبرتي في كل منها.",
                 "Web Development": "تطوير الويب",
@@ -1098,7 +1086,6 @@ document.addEventListener('DOMContentLoaded', () => {
         title: "Osama Saleh Sanad | Softwareentwickler",
         keywords: "Osama Saleh Sanad, Softwareentwickler, Informatikstudent, University of the People, Softwareentwicklung, Künstliche Intelligenz, Cybersicherheit, Quantencomputing, KI-Sicherheit, KI-gesteuerte Cybersicherheit, Maschinelles Lernen, Intelligente Cybersicherheit",
         locale: "de_DE",
-        professional_focus: "Berufliche Schwerpunkte",
         brand_home_aria: "Startseite von Osama Saleh Sanad",
         meta_description: "Osama Saleh Sanad ist Softwareentwickler und Informatikstudent an der University of the People mit Interesse an Web- und mobilen Anwendungen, KI-gesteuerter Cybersicherheit und intelligentem Cyberabwehr.",
         og_description: "Softwareentwickler und Informatikstudent an der University of the People, der die Verbindung von künstlicher Intelligenz und Cybersicherheit untersucht.",
@@ -1108,8 +1095,6 @@ document.addEventListener('DOMContentLoaded', () => {
         summary: "Ich entwickle Software, um zu verstehen, wie Dinge funktionieren und wie sie besser werden können. Als Informatikstudent baue ich meine Grundlagen in der Softwareentwicklung aus und erkunde, wie künstliche Intelligenz und Cybersicherheit sicherere Anwendungen ermöglichen können.",
         location: "Gizeh, Ägypten",
         view_cv: "Lebenslauf ansehen",
-        explore_projects: "Projekte erkunden",
-        research_cta: "Meine Forschungsrichtung erkunden",
         nav_home: "Startseite",
         nav_about: "Über mich",
         nav_skills: "Fähigkeiten",
@@ -1239,11 +1224,6 @@ document.addEventListener('DOMContentLoaded', () => {
         empty_state: "In diesem Bereich sind noch keine Arbeiten verfügbar.",
         error_state: "Daten konnten nicht geladen werden. Prüfen Sie, ob das Skript generate_data.py ausgeführt wurde.",
         content: {
-            "Full-Stack Development": "Full-Stack-Entwicklung",
-            "Web & Mobile Applications": "Web- und Mobilanwendungen",
-            "Computer Science": "Informatik",
-            "AI & Cybersecurity Interests": "Interessen in KI und Cybersicherheit",
-            "Engineering Design": "Ingenieurgestaltung",
             "Programming Languages": "Programmiersprachen",
             "Web Development": "Webentwicklung",
             "Mobile Development": "Mobile Entwicklung",
@@ -1312,7 +1292,6 @@ document.addEventListener('DOMContentLoaded', () => {
         githubLabel: "",
         linkedinUrl: "",
         linkedinLabel: "",
-        heroSkills: ["Python", "JavaScript", "HTML", "CSS", "Git", "GitHub"],
         skillCategories: [],
         learningGoals: [],
         programmingHighlights: [],
@@ -1384,17 +1363,6 @@ document.addEventListener('DOMContentLoaded', () => {
         return 'LinkedIn';
     }
 
-    function renderHeroSkills() {
-        if (!profileSkills) {
-            return;
-        }
-
-        const skills = Array.isArray(siteConfig.heroSkills) ? siteConfig.heroSkills : [];
-
-        profileSkills.innerHTML = skills
-            .map((skill) => `<span class="skill-tag">${getLocalizedText(skill)}</span>`)
-            .join('');
-    }
 
     function renderSkillCategories() {
         if (!skillCategories) {
@@ -1830,7 +1798,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         themeToggle.setAttribute('aria-label', translations[currentLang].theme_toggle);
         paletteToggle.setAttribute('aria-label', translations[currentLang].palette_toggle);
-        renderHeroSkills();
         renderSkillCategories();
         renderLearningGoals();
         renderProgrammingHighlights();

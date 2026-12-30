@@ -3,13 +3,6 @@ const profileConfig = {
     githubLabel: "osamasanad2",
     linkedinUrl: "https://www.linkedin.com/in/osama-sanad-29702136b/?skipRedirect=true",
     linkedinLabel: "Osama Sanad",
-    heroSkills: [
-        "Full-Stack Development",
-        "Web & Mobile Applications",
-        "Computer Science",
-        "AI & Cybersecurity Interests",
-        "Engineering Design"
-    ],
     skillCategories: [
         {
             title: "Programming Languages",
