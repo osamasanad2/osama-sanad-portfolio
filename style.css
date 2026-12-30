@@ -4227,3 +4227,58 @@ body[data-theme="dark"] .site-nav-links a::before {
     background: #0f766e !important;
     background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 60%, #0f172a) !important;
 }
+
+/* Nav in theme color (owner idea 2026-12-30): pill background is
+   transparent glass tinted with the active palette accent — blue
+   palette = transparent blue, emerald = transparent emerald, etc.
+   --nav-accent-rgb already follows palette + light/dark, so it adapts
+   automatically. Dark overlay layer keeps white text/icons readable
+   and contrast vs homepage strong. Glowing accent frame kept. */
+body .site-nav, body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    background:
+        linear-gradient(135deg, rgba(var(--nav-accent-rgb), 0.78), rgba(var(--nav-accent-rgb), 0.52)),
+        rgba(5, 10, 22, 0.35) !important;
+    backdrop-filter: blur(18px) saturate(1.5) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.5) !important;
+    border: 2px solid rgba(var(--nav-accent-rgb), 0.98) !important;
+    box-shadow: 0 0 0 2px rgba(var(--nav-accent-rgb), 0.32), 0 0 36px rgba(var(--nav-accent-rgb), 0.65), 0 18px 40px rgba(2, 6, 23, 0.45) !important;
+}
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    background:
+        linear-gradient(135deg, rgba(var(--nav-accent-rgb), 0.5), rgba(var(--nav-accent-rgb), 0.3)),
+        rgba(5, 10, 22, 0.62) !important;
+    backdrop-filter: blur(18px) saturate(1.5) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.5) !important;
+    border: 2px solid rgba(var(--nav-accent-rgb), 0.98) !important;
+    box-shadow: 0 0 0 2px rgba(var(--nav-accent-rgb), 0.35), 0 0 40px rgba(var(--nav-accent-rgb), 0.7), 0 18px 40px rgba(0, 0, 0, 0.55) !important;
+}
+body .site-nav-links a,
+body[data-theme="dark"] .site-nav-links a,
+body:not([data-theme="dark"]) .site-nav-links a {
+    color: #f8fafc !important;
+    text-shadow: 0 1px 10px rgba(0,0,0,0.85) !important;
+}
+body .site-nav-links a:hover,
+body .site-nav-links a:focus-visible,
+body .site-nav-links a[aria-current="location"],
+body[data-theme="dark"] .site-nav-links a:hover,
+body[data-theme="dark"] .site-nav-links a[aria-current="location"],
+body:not([data-theme="dark"]) .site-nav-links a:hover,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
+    color: #ffffff !important; background: transparent !important;
+}
+body .site-nav-links a[aria-current="location"] i,
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] i,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] i {
+    color: #ffffff !important;
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.95)) drop-shadow(0 0 16px rgba(var(--nav-accent-rgb), 0.95)) !important;
+}
+body .site-nav-links a::before,
+body[data-theme="dark"] .site-nav-links a::before,
+body:not([data-theme="dark"]) .site-nav-links a::before {
+    background: #ffffff !important;
+    box-shadow: 0 2px 14px rgba(255,255,255,0.85), 0 0 18px rgba(var(--nav-accent-rgb), 0.9) !important;
+}
