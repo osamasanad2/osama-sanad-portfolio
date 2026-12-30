@@ -1994,7 +1994,18 @@ document.addEventListener('DOMContentLoaded', () => {
         .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
         .filter(({ section }) => section);
     sectionNavigation.forEach(({ link }) => {
-        link.addEventListener('click', () => replayInteraction(link, 'is-activating', 1000));
+        link.addEventListener('click', () => {
+            replayInteraction(link, 'is-activating', 1000);
+            // Light moves to the clicked item immediately and stays
+            // there (scrollspy confirms it as the section arrives).
+            sectionNavigation.forEach(({ link: other }) => {
+                if (other === link) {
+                    other.setAttribute('aria-current', 'location');
+                } else {
+                    other.removeAttribute('aria-current');
+                }
+            });
+        });
     });
     let activeSectionId = '';
     let sectionNavigationFrame = 0;
@@ -2134,10 +2145,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 1. Sticky Glass Navbar + Scroll Spy
     const siteNavEl = document.querySelector(".site-nav");
-    const navLinks = Array.from(document.querySelectorAll('.site-nav-links a[href^="#"]'));
-    const trackedSections = navLinks
-        .map((link) => document.querySelector(link.getAttribute("href")))
-        .filter(Boolean);
 
     if (siteNavEl) {
         const navSpacer = document.createElement("div");
@@ -2169,21 +2176,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 navSpacer.parentNode.insertBefore(siteNavEl, navSpacer);
             }
 
-            const probeY = scrollY + 180;
-            let activeId = "home";
-            for (const sec of trackedSections) {
-                if (sec.offsetTop <= probeY) {
-                    activeId = sec.id;
-                }
-            }
-            navLinks.forEach((link) => {
-                const isMatch = activeId && link.getAttribute("href") === "#" + activeId;
-                if (isMatch) {
-                    link.setAttribute("aria-current", "location");
-                } else {
-                    link.removeAttribute("aria-current");
-                }
-            });
+            // aria-current (the fixed nav light) is owned solely by
+            // updateSectionNavigation above; a second scrollspy here
+            // used a different probe point and made the light flicker
+            // or vanish near section boundaries.
         };
 
         window.addEventListener("scroll", updateStickyAndSpy, { passive: true });

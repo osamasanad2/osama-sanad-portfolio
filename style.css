@@ -3436,12 +3436,17 @@ body:not([data-theme="dark"]) .site-nav-links a,
 }
 
 .site-nav-links a:hover::after,
-.site-nav-links a:focus-visible::after {
+.site-nav-links a:focus-visible::after,
+.site-nav-links a:active::after,
+.site-nav-links a[aria-current="location"]::after {
     opacity: 1;
 }
 
-/* Pressed / active / current: fully transparent, no fill, no beam
-   block — only the top light emitter and icon glow stay. */
+/* Pressed / active / current: background stays fully transparent
+   (no solid block/fill), but the light itself is FIXED on the
+   current item (owner feedback 2026-12-30): the spotlight beam,
+   top emitter and icon glow persist after click and while the
+   section is current, centered exactly above that item. */
 .site-nav-links a:active,
 .site-nav-links a[aria-current="location"],
 .site-nav-links a[aria-current="location"]:hover,
@@ -3455,12 +3460,26 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
     box-shadow: none;
 }
 
+/* The beam never switches off on the current item — hover/focus on
+   another item only adds that item's beam, it does not remove this. */
 .site-nav-links a:active::after,
 .site-nav-links a[aria-current="location"]::after,
 .site-nav-links a[aria-current="location"]:hover::after,
-.site-nav-links a[aria-current="location"]:focus-visible::after {
-    opacity: 0;
-    background: transparent;
+.site-nav-links a[aria-current="location"]:focus-visible::after,
+.site-nav-links a[aria-current="location"]:active::after {
+    opacity: 1;
+    background: linear-gradient(
+        180deg,
+        rgba(var(--primary-rgb), 0.42) 0%,
+        rgba(var(--primary-rgb), 0.14) 55%,
+        transparent 100%
+    );
+}
+
+.site-nav-links a:active::before,
+.site-nav-links a[aria-current="location"]::before {
+    transform: translateX(-50%) scaleX(1);
+    opacity: 1;
 }
 
 /* Keyboard focus: rounded inset ring, transparent background. */
