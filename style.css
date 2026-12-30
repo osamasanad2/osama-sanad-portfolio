@@ -3884,3 +3884,38 @@ body .academy-section .academy-actions {
 @media (max-width: 768px) {
     .profile-column { max-width: 34rem; }
 }
+
+/* Compact Contact card — suitably small square-ish box */
+body .contact-section { margin-top: 0 !important; margin-bottom: 2rem !important; }
+body .contact-card {
+    max-width: 560px !important; margin-inline: auto !important;
+    padding: 1.5rem 1.5rem 1.25rem !important; gap: 0.65rem !important;
+    border-radius: 1.25rem !important;
+}
+body .contact-card .section-eyebrow { margin-bottom: 0 !important; padding: 0.3rem 0.8rem !important; }
+body .contact-card h2 { font-size: clamp(1.35rem, 3vw, 1.7rem) !important; line-height: 1.25 !important; }
+body .contact-card > p:not(.section-eyebrow) {
+    max-width: 480px !important; font-size: 0.92rem !important; line-height: 1.6 !important;
+}
+body .contact-form { max-width: 480px !important; gap: 0.6rem !important; margin-top: 0.15rem !important; }
+body .contact-form-row { gap: 0.6rem !important; }
+body .contact-input {
+    padding: 0.55rem 0.8rem !important; border-radius: 0.65rem !important; font-size: 0.9rem !important;
+}
+body .contact-textarea { min-height: 64px !important; }
+body .contact-card .hero-actions {
+    display: flex !important; flex-wrap: wrap !important; justify-content: center !important;
+    gap: 0.6rem !important; margin: 0 !important;
+}
+body .contact-card .hero-action-btn {
+    min-width: 0 !important; width: auto !important; flex: 1 1 10rem !important;
+    padding: 0.55rem 1rem !important; font-size: 0.9rem !important;
+}
+body .contact-socials {
+    margin-top: 0 !important; gap: 0.9rem !important; flex-wrap: wrap !important; justify-content: center !important;
+}
+body .contact-socials a { font-size: 0.88rem !important; }
+@media (max-width: 640px) {
+    body .contact-card { padding: 1.15rem 1rem 1rem !important; }
+    body .contact-form-row { grid-template-columns: 1fr !important; }
+}
