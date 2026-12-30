@@ -1417,7 +1417,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!galleryImageLoads[category]) {
             galleryImageLoads[category] = new Promise((resolve) => {
                 const tag = document.createElement('script');
-                tag.src = file + '?v=20261231n';
+                tag.src = file + '?v=20261231o';
                 tag.onload = resolve;
                 tag.onerror = resolve;
                 document.head.appendChild(tag);
@@ -1599,6 +1599,8 @@ document.addEventListener('DOMContentLoaded', () => {
         paletteMenu.hidden = !isOpen;
         paletteToggle.setAttribute('aria-expanded', String(isOpen));
     }
+
+
 
     function applyLanguage() {
         document.documentElement.lang = currentLang;
