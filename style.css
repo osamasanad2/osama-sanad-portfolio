@@ -4096,3 +4096,56 @@ body[data-theme="dark"] .site-nav-links a::before {
 body[data-theme="dark"] .site-nav-links a::after {
     background: linear-gradient(180deg, rgba(var(--nav-accent-rgb), 0.38) 0%, rgba(var(--nav-accent-rgb), 0.12) 55%, transparent 100%) !important;
 }
+
+/* Nav transparent glass (owner approved 2026-12-30): low-opacity tint
+   + backdrop blur/saturate in both themes, glowing accent frame kept,
+   readable text (light text on dark theme, dark text on light theme).
+   Overrides inverted opaque backgrounds. Shape/order/single active
+   glow/hover/fixed/mobile unchanged. */
+body .site-nav, body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(18px) saturate(1.45) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.45) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a { color: #1e293b !important; }
+body:not([data-theme="dark"]) .site-nav-links a i,
+body:not([data-theme="dark"]) .site-nav-links a span { color: inherit !important; }
+body:not([data-theme="dark"]) .site-nav-links a:hover,
+body:not([data-theme="dark"]) .site-nav-links a:focus-visible,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
+    color: #0b1220 !important; background: transparent !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] i {
+    color: #0f766e !important;
+    color: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 60%, #0f172a) !important;
+    filter: drop-shadow(0 0 8px rgba(var(--nav-accent-rgb), 0.8)) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a::before {
+    background: #0f766e !important;
+    background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 60%, #0f172a) !important;
+}
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    background: rgba(15, 23, 42, 0.32) !important;
+    backdrop-filter: blur(18px) saturate(1.45) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.45) !important;
+}
+body[data-theme="dark"] .site-nav-links a { color: #e2e8f0 !important; }
+body[data-theme="dark"] .site-nav-links a i,
+body[data-theme="dark"] .site-nav-links a span { color: inherit !important; }
+body[data-theme="dark"] .site-nav-links a:hover,
+body[data-theme="dark"] .site-nav-links a:focus-visible,
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] {
+    color: #ffffff !important; background: transparent !important;
+}
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] i {
+    color: #5eead4 !important;
+    color: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
+    filter: drop-shadow(0 0 10px rgba(var(--nav-accent-rgb), 0.9)) !important;
+}
+body[data-theme="dark"] .site-nav-links a::before {
+    background: #5eead4 !important;
+    background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
+}
