@@ -4001,3 +4001,24 @@ body[data-theme="dark"] .site-nav.is-floating {
         inset 0 0 16px rgba(var(--nav-accent-rgb), 0.24),
         inset 0 1px 0 rgba(255,255,255,0.2) !important;
 }
+
+/* Nav contrast vs homepage (owner 2026-12-30): darker/more opaque glass
+   in dark theme, lighter/more opaque in light theme, so the pill
+   separates clearly from the decorated homepage background.
+   Background only: glowing frame, shape, size, order, single active
+   glow, hover, fixed visibility, mobile unchanged. */
+body .site-nav, body .site-nav.is-floating {
+    background: rgba(8, 15, 30, 0.88) !important;
+    backdrop-filter: blur(18px) saturate(1.25) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.25) !important;
+}
+[data-theme="light"] body .site-nav,
+body:not([data-theme="dark"]) .site-nav,
+[data-theme="light"] body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    background: rgba(248, 250, 252, 0.92) !important;
+}
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    background: rgba(5, 10, 22, 0.92) !important;
+}
