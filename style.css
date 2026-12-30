@@ -3519,3 +3519,216 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
         max-width: 480px;
     }
 }
+
+/* ============================================================
+   Mobile nav = same floating glassy pill as desktop (owner,
+   2026-12-30, phone photo). Earlier layers diverged on narrow
+   screens: the earliest nav layer painted each item as a small
+   solid pill button (row icon+label, solid gradient on the
+   current item) inside a full-width rectangular bar, and the
+   mobile media queries only shrank sizes without reasserting
+   the glassy pill structure. This final block reasserts the
+   approved desktop design, scaled down to fit one row:
+   floating rounded pill with screen-edge margin, dark glassy
+   translucent, transparent item backgrounds, single spotlight
+   beam + top emitter on the current item only, no square.
+   ============================================================ */
+@media (max-width: 768px) {
+    .site-nav,
+    [data-theme="dark"] .site-nav,
+    [data-theme="light"] .site-nav,
+    body:not([data-theme="dark"]) .site-nav {
+        width: calc(100vw - 1.5rem);
+        max-width: calc(100vw - 1.5rem);
+        margin-inline: auto;
+        padding: 0 0.3rem;
+        border-radius: 999px;
+        overflow: hidden;
+        backdrop-filter: blur(22px) saturate(160%);
+        -webkit-backdrop-filter: blur(22px) saturate(160%);
+    }
+
+    [data-theme="dark"] .site-nav {
+        background: rgba(15, 23, 42, 0.55);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow:
+            0 14px 36px rgba(0, 0, 0, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .site-nav.is-floating {
+        position: fixed;
+        top: 0.5rem;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        z-index: 99999;
+        margin: 0;
+    }
+
+    html[dir="rtl"] .site-nav.is-floating {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+
+    .site-nav-links {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .site-nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .site-nav-links a,
+    [data-theme="light"] .site-nav-links a,
+    body:not([data-theme="dark"]) .site-nav-links a,
+    [data-theme="dark"] .site-nav-links a {
+        flex: 1 1 0;
+        min-width: 0;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.16rem;
+        padding: 0.52rem 0.08rem 0.44rem;
+        border: 0;
+        border-radius: 0;
+        background: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        font-size: 0.58rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+    }
+
+    .site-nav-links a span {
+        display: block;
+        max-width: 100%;
+        white-space: nowrap;
+    }
+
+    .site-nav-links a i {
+        font-size: 0.82rem;
+        line-height: 1;
+    }
+
+    /* Single glow only: beam + emitter on the current item,
+       fully transparent background, no solid pill, no square. */
+    .site-nav-links a::before {
+        width: 22px;
+        opacity: 0;
+        transform: translateX(-50%) scaleX(0);
+    }
+
+    .site-nav-links a::after {
+        opacity: 0;
+    }
+
+    .site-nav-links a[aria-current="location"],
+    .site-nav-links a[aria-current="location"]:hover,
+    .site-nav-links a[aria-current="location"]:active,
+    .site-nav-links a[aria-current="location"]:focus,
+    .site-nav-links a[aria-current="location"]:focus-visible {
+        background: transparent !important;
+        background-image: none !important;
+        border: 0;
+        box-shadow: none !important;
+        animation: none !important;
+    }
+
+    .site-nav-links a[aria-current="location"]::before {
+        opacity: 1;
+        transform: translateX(-50%) scaleX(1);
+    }
+
+    .site-nav-links a[aria-current="location"]::after {
+        opacity: 1;
+    }
+
+    /* Academy on mobile: compact card, preview capped and
+       centered, stats in one tidy row, not two pages tall. */
+    .academy-section .academy-card {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .academy-section .academy-media {
+        width: 100%;
+        max-width: 480px;
+        margin-inline: auto;
+    }
+
+    .academy-section .academy-video-frame {
+        width: 100%;
+        max-width: 480px;
+        aspect-ratio: 16 / 10;
+        margin-inline: auto;
+        overflow: hidden;
+    }
+
+    .academy-section .academy-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.5rem;
+        margin: 1rem 0;
+    }
+
+    .academy-section .academy-stat {
+        flex: none;
+        padding: 0.55rem 0.25rem;
+    }
+
+    .academy-section .academy-stat strong {
+        font-size: 1.15rem;
+    }
+
+    .academy-section .academy-stat span {
+        font-size: 0.72rem;
+    }
+
+    .academy-section .academy-actions {
+        gap: 0.5rem;
+    }
+
+    .academy-section .academy-actions .hero-action-btn {
+        flex: 1 1 10rem;
+        min-width: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 420px) {
+    .site-nav-links a,
+    [data-theme="light"] .site-nav-links a,
+    body:not([data-theme="dark"]) .site-nav-links a,
+    [data-theme="dark"] .site-nav-links a {
+        font-size: 0.55rem;
+        padding: 0.5rem 0.04rem 0.42rem;
+    }
+
+    .site-nav-links a i {
+        font-size: 0.78rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .site-nav-links a,
+    [data-theme="light"] .site-nav-links a,
+    body:not([data-theme="dark"]) .site-nav-links a,
+    [data-theme="dark"] .site-nav-links a {
+        font-size: 0.5rem;
+    }
+
+    .site-nav-links a i {
+        font-size: 0.72rem;
+    }
+}
