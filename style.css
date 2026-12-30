@@ -3504,3 +3504,50 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
 @media (prefers-reduced-motion: reduce) {
     .academy-video-frame img { animation: none; }
 }
+
+/* --- Compact project cards: short description + tech chips on the card,
+       full Overview/Purpose/Features/Contribution in the Details modal --- */
+.programming-projects {
+    align-items: stretch;
+}
+
+.project-card {
+    height: 100%;
+}
+
+.project-short {
+    color: var(--secondary-color);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    min-height: calc(2 * 1.6em);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.project-preview--empty {
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 50% 35%, rgba(var(--primary-rgb), 0.16) 0%, transparent 70%), var(--bg-color);
+    color: var(--primary-color);
+    font-size: 2.4rem;
+}
+
+.project-modal-dialog {
+    overscroll-behavior: contain;
+}
+
+@media (max-width: 640px) {
+    .project-modal {
+        padding: 0.75rem;
+    }
+
+    .project-modal-dialog {
+        max-height: calc(100dvh - 1.5rem);
+    }
+
+    .project-short {
+        min-height: 0;
+    }
+}

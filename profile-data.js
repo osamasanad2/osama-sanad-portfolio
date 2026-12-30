@@ -163,6 +163,7 @@ const profileConfig = {
             category: "web",
             image: (typeof window !== "undefined" && window.SANAD_ARC_VILLA_IMAGE) || "",
             overview: "An AI-supported BIM (Building Information Modeling) program in active development, bringing architecture, structure, and engineering disciplines together in one project model. The villa in this image was modeled inside Sanad Arc itself.",
+            short: { en: "AI-supported BIM program in active development — one unified project model for all engineering disciplines.", ar: "برنامج BIM مدعوم بالذكاء الاصطناعي قيد التطوير النشط — نموذج مشروع واحد لكل التخصصات الهندسية.", de: "KI-gestütztes BIM-Programm in aktiver Entwicklung — ein einheitliches Projektmodell für alle Ingenieurdisziplinen." },
             problem: "Engineering tools are fragmented across separate programs; Sanad Arc explores one unified, manual-first BIM workspace where AI proposes commands and a deterministic core executes them.",
             features: [
                 "2D plan editor and interactive 3D view of the same building model (levels, grids, walls, floors, columns, beams, openings)",
@@ -180,6 +181,7 @@ const profileConfig = {
             category: "web",
             image: "project-previews/sanad-academy.webp?v=20261225v",
             overview: "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.",
+            short: { en: "Multilingual technology-learning platform in 16 languages, for learners worldwide.", ar: "منصة لتعلم التقنية بـ16 لغة، للمتعلمين حول العالم.", de: "Mehrsprachige Plattform zum Technologie-Lernen in 16 Sprachen, für Lernende weltweit." },
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
             features: [
                 "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
@@ -196,6 +198,7 @@ const profileConfig = {
             category: "web",
             image: "project-previews/sanad-tech.webp?v=20261225v",
             overview: "A bilingual website for Sanad Tech, presenting technology, engineering, and design services.",
+            short: { en: "Bilingual website presenting Sanad Tech technology, engineering, and design services.", ar: "موقع ثنائي اللغة يعرض خدمات سند تك في التقنية والهندسة والتصميم.", de: "Zweisprachige Website für die Technologie-, Ingenieur- und Designleistungen von Sanad Tech." },
             problem: "Provides a central online presence for the platform and a way to explore its services and creative work.",
             features: [
                 "Interactive portfolio gallery",
@@ -212,6 +215,7 @@ const profileConfig = {
             category: "mobile",
             image: "project-previews/sanad-lingo.webp?v=20261225t",
             overview: "A gamified Flutter app for learning programming through bite-sized lessons, interactive coding challenges, and progress-based rewards.",
+            short: { en: "Gamified Flutter app for learning programming through bite-sized lessons and challenges.", ar: "تطبيق Flutter بأسلوب الألعاب لتعلم البرمجة عبر دروس قصيرة وتحديات تفاعلية.", de: "Gamifizierte Flutter-App zum Programmierenlernen mit kurzen Lektionen und Challenges." },
             problem: "Makes programming fundamentals approachable through short interactive missions, instant feedback, and a clear learning path.",
             features: [
                 "16 beginner programming tracks (112 lessons and 704 questions)",
@@ -228,6 +232,7 @@ const profileConfig = {
             category: "mobile",
             image: "project-previews/ibrahim-islamic.webp?v=20261225r",
             overview: "A Flutter application project bringing together Quran, prayer, spiritual, and community tools.",
+            short: { en: "Flutter app bringing together Quran, prayer, spiritual, and community tools.", ar: "تطبيق Flutter يجمع أدوات القرآن والصلاة والأذكار والمجتمع.", de: "Flutter-App mit Koran, Gebetszeiten, spirituellen und Community-Werkzeugen." },
             problem: "Offers a range of everyday Islamic resources within one mobile experience.",
             features: [
                 "Prayer times, Quran reading, audio, and tafsir",
@@ -244,6 +249,7 @@ const profileConfig = {
             category: "mobile",
             image: "project-previews/sanad-islamic.webp",
             overview: "An Android application project centered on daily Islamic practices and prayer information.",
+            short: { en: "Android app centered on daily Islamic practices and prayer information.", ar: "تطبيق أندرويد يركز على العبادات اليومية ومعلومات الصلاة.", de: "Android-App rund um tägliche islamische Praxis und Gebetsinformationen." },
             problem: "Brings commonly used daily worship features together in one mobile application.",
             features: [
                 "Morning and evening adhkar, daily wird, and tasbeeh",
@@ -259,6 +265,7 @@ const profileConfig = {
             name: "Gallery Data Generator",
             category: "automation",
             overview: "A Python utility that scans project folders and generates the JavaScript data used by the portfolio gallery.",
+            short: { en: "Python utility that generates the JavaScript data behind the portfolio gallery.", ar: "أداة بايثون تولّد بيانات جافاسكريبت التي يعمل بها معرض الموقع.", de: "Python-Tool, das die JavaScript-Daten für die Portfolio-Galerie erzeugt." },
             problem: "Manually maintaining a gallery catalog becomes repetitive as images, videos, and documents are added.",
             features: [
                 "Scans gallery asset folders",

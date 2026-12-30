@@ -724,7 +724,7 @@ document.addEventListener('DOMContentLoaded', () => {
             proj_filter_automation: "Automation",
             projects_eyebrow: "Selected Work",
             projects_heading: "Projects that make the learning tangible.",
-            projects_intro: "A selection of software and application projects. Each entry separates the project’s purpose and documented scope from details that still need to be added.",
+            projects_intro: "A selection of software and application projects. Open Details on any card for its purpose, key features, and my contribution.",
             gallery_filters_aria: "Filter visual portfolio",
             gallery_aria: "Engineering and visual design portfolio",
             contact_eyebrow: "Contact",
@@ -892,7 +892,7 @@ document.addEventListener('DOMContentLoaded', () => {
             proj_filter_automation: "الأتمتة",
             projects_eyebrow: "أعمال مختارة",
             projects_heading: "مشاريع تحوّل التعلم إلى تطبيق.",
-            projects_intro: "مجموعة من مشاريع البرمجيات والتطبيقات. يوضح كل مشروع غايته ونطاقه الموثق، مع تمييز التفاصيل التي لا تزال بحاجة إلى استكمال.",
+            projects_intro: "مجموعة من مشاريع البرمجيات والتطبيقات. افتح «التفاصيل» في أي بطاقة لترى غاية المشروع وميزاته ومساهمتي فيه.",
             gallery_filters_aria: "تصفية معرض الأعمال البصرية",
             gallery_aria: "معرض الهندسة والتصميم البصري",
             filter_all: "الكل",
@@ -1169,7 +1169,7 @@ document.addEventListener('DOMContentLoaded', () => {
         proj_filter_automation: "Automatisierung",
         projects_eyebrow: "Ausgewählte Arbeiten",
         projects_heading: "Projekte, die das Lernen greifbar machen.",
-        projects_intro: "Eine Auswahl von Software- und Anwendungsprojekten.",
+        projects_intro: "Eine Auswahl von Software- und Anwendungsprojekten. Öffnen Sie „Details“ auf einer Karte für Ziel, Hauptfunktionen und meinen Beitrag.",
         gallery_filters_aria: "Visual-Portfolio filtern",
         gallery_aria: "Portfolio für Ingenieur- und Visual Design",
         contact_eyebrow: "Kontakt",
@@ -1486,7 +1486,6 @@ document.addEventListener('DOMContentLoaded', () => {
             .map((project) => {
                 const projectIndex = allProjects.indexOf(project);
                 const stack = Array.isArray(project.stack) ? project.stack : [];
-                const features = Array.isArray(project.features) ? project.features : [];
                 const repoLink = project.repoUrl
                     ? `<a href="${project.repoUrl}" class="project-link" target="_blank" rel="noopener">${translations[currentLang].project_repo}</a>`
                     : '';
@@ -1501,7 +1500,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     : 'project-preview';
                 const previewImage = project.image
                     ? `<button type="button" class="${previewClass} project-preview-trigger" data-open-project="${projectIndex}" aria-label="${getLocalizedText(project.name)}"><img src="${project.image}" alt="${getLocalizedText(project.name)}" loading="lazy" decoding="async"></button>`
-                    : '';
+                    : `<button type="button" class="project-preview project-preview--empty project-preview-trigger" data-open-project="${projectIndex}" aria-label="${getLocalizedText(project.name)}"><i class="fas fa-code" aria-hidden="true"></i></button>`;
                 return `
                     <article class="project-card">
                         ${previewImage}
@@ -1509,29 +1508,13 @@ document.addEventListener('DOMContentLoaded', () => {
                             <h3>${getLocalizedText(project.name)}</h3>
                             <span class="project-badge">${translations[currentLang].project_type}</span>
                         </div>
-                        <div class="project-detail">
-                            <h4>${translations[currentLang].project_overview}</h4>
-                            <p>${getLocalizedText(project.overview)}</p>
-                        </div>
-                        <div class="project-detail">
-                            <h4>${translations[currentLang].project_problem}</h4>
-                            <p>${getLocalizedText(project.problem)}</p>
-                        </div>
-                        ${features.length ? `<div class="project-detail">
-                            <h4>${getLocalizedText(project.featureHeading || translations[currentLang].project_features)}</h4>
-                            <ul>${features.map((feature) => `<li>${getLocalizedText(feature)}</li>`).join('')}</ul>
-                        </div>` : ''}
-                        <div class="project-detail">
-                            <h4>${translations[currentLang].project_contribution}</h4>
-                            <p>${getLocalizedText(project.contribution)}</p>
-                        </div>
-                        ${stack.length ? `<div class="project-stack-label">${translations[currentLang].stack_label}</div>
-                        <div class="project-stack">
+                        <p class="project-short">${getLocalizedText(project.short || project.overview)}</p>
+                        ${stack.length ? `<div class="project-stack">
                             ${stack.map((item) => `<span class="stack-tag">${item}</span>`).join('')}
                         </div>` : ''}
                         <div class="project-links">
-                            ${repoLink || `<span class="project-link-placeholder">${translations[currentLang].project_repo_missing}</span>`}
-                            ${liveLink || `<span class="project-link-placeholder">${translations[currentLang].project_live_missing}</span>`}
+                            ${repoLink}
+                            ${liveLink}
                             ${siteLink}
                             <button type="button" class="project-link secondary project-details-btn" data-open-project="${projectIndex}"><i class="fas fa-expand" aria-hidden="true"></i> ${translations[currentLang].project_details || 'Details'}</button>
                         </div>
@@ -2158,13 +2141,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const projectModalBody = document.getElementById("projectModalBody");
     const projectModalClose = document.getElementById("projectModalClose");
 
+    let projectModalTrigger = null;
+
     function closeProjectModal() {
         if (!projectModal) return;
         projectModal.hidden = true;
         document.body.style.overflow = "";
+        if (projectModalTrigger && document.contains(projectModalTrigger)) {
+            projectModalTrigger.focus();
+        }
+        projectModalTrigger = null;
     }
 
-    function openProjectModal(index) {
+    function openProjectModal(index, trigger) {
         if (!projectModal || !projectModalBody) return;
         const allProjects = Array.isArray(siteConfig.programmingProjects) ? siteConfig.programmingProjects : [];
         const project = allProjects[index];
@@ -2212,8 +2201,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${siteLink}
             </div>
         `;
+        projectModalTrigger = trigger || null;
         projectModal.hidden = false;
         document.body.style.overflow = "hidden";
+        if (projectModalClose) projectModalClose.focus();
     }
 
     if (programmingProjects) {
@@ -2222,7 +2213,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!trigger) return;
             const idx = Number(trigger.getAttribute("data-open-project"));
             if (!Number.isNaN(idx)) {
-                openProjectModal(idx);
+                openProjectModal(idx, trigger);
             }
         });
     }
@@ -2238,8 +2229,25 @@ document.addEventListener('DOMContentLoaded', () => {
         projectModalClose.addEventListener("click", closeProjectModal);
     }
     document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && projectModal && !projectModal.hidden) {
+        if (!projectModal || projectModal.hidden) return;
+        if (event.key === "Escape") {
             closeProjectModal();
+            return;
+        }
+        if (event.key === "Tab") {
+            const focusables = Array.from(
+                projectModal.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])')
+            ).filter((el) => !el.disabled && el.offsetParent !== null);
+            if (!focusables.length) return;
+            const first = focusables[0];
+            const last = focusables[focusables.length - 1];
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first.focus();
+            }
         }
     });
 
