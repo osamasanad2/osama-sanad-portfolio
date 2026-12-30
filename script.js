@@ -2006,12 +2006,18 @@ document.addEventListener('DOMContentLoaded', () => {
                     other.removeAttribute('aria-current');
                 }
             });
+            // Lock the glow on the clicked item while the page smooth-
+            // scrolls there, so scrollspy cannot drag it back through
+            // intermediate sections (that read as glow delay).
+            window.__navGlowLockUntil = Date.now() + 1500;
+            window.__navGlowLockId = link.hash.slice(1);
         });
     });
     let activeSectionId = '';
     let sectionNavigationFrame = 0;
     function updateSectionNavigation() {
         sectionNavigationFrame = 0;
+        if (window.__navGlowLockUntil && Date.now() < window.__navGlowLockUntil) return;
         const activationPoint = window.innerHeight * 0.4;
         const activeLink = sectionNavigation
             .filter(({ section }) => section.getBoundingClientRect().top <= activationPoint)
@@ -2181,6 +2187,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 navSpacer.parentNode.insertBefore(siteNavEl, navSpacer);
             }
 
+            if (window.__navGlowLockUntil && Date.now() < window.__navGlowLockUntil) return;
             const probeY = scrollY + 180;
             let activeId = "home";
             for (const sec of trackedSections) {

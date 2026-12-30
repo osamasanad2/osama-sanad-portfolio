@@ -3429,6 +3429,21 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
     animation: none;
 }
 
+/* Zero delay (owner, urgent): no transition/animation delay anywhere
+   on the nav — no fade, no pulse, no rotating-border lag. The single
+   glow switches in the same frame as the click. */
+.site-nav,
+.site-nav::before,
+.site-nav-links a,
+.site-nav-links a i,
+.site-nav-links a::before,
+.site-nav-links a::after {
+    transition: none !important;
+    animation: none !important;
+    transition-delay: 0s !important;
+    animation-delay: 0s !important;
+}
+
 /* Keyboard focus: soft rounded pill ring only, never a square. */
 .site-nav-links a:focus-visible {
     border-radius: 999px;
