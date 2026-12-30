@@ -19,7 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const programmingProjects = document.getElementById('programmingProjects');
     const experienceItems = document.getElementById('experienceItems');
     const professionalInterests = document.getElementById('professionalInterests');
-    const githubCard = document.getElementById('githubCard');
     const githubContact = document.getElementById('githubContact');
     const githubContactText = document.getElementById('githubContactText');
     const linkedinContact = document.getElementById('linkedinContact');
@@ -780,12 +779,6 @@ document.addEventListener('DOMContentLoaded', () => {
             filter_plan: "Technical Plans",
             filter_uiux: "UI/UX",
             filter_villa: "Villas",
-            github_ready: "GitHub Profile",
-            github_missing: "GitHub Profile",
-            github_card_title: "Explore my code",
-            github_card_description: "Browse repositories and follow the projects behind my ongoing development practice.",
-            github_cta: "Visit GitHub",
-            github_setup_note: "My GitHub profile is the home for code and project updates.",
             project_repo: "View Repository",
             project_live: "Live Project",
             project_repo_missing: "Repository link not provided",
@@ -935,12 +928,6 @@ document.addEventListener('DOMContentLoaded', () => {
             palette_teal: "محيط فيروزي",
             palette_amethyst: "جمشت",
             palette_copper: "نحاس محروق",
-            github_ready: "حساب GitHub",
-            github_missing: "حساب GitHub",
-            github_card_title: "تصفّح شيفرتي",
-            github_card_description: "تصفّح المستودعات وتابع المشاريع التي توثق مسيرتي المستمرة في التطوير.",
-            github_cta: "زيارة GitHub",
-            github_setup_note: "أستخدم حساب GitHub لنشر الشيفرة وتحديثات المشاريع.",
             project_repo: "عرض المستودع",
             project_live: "عرض المشروع",
             project_repo_missing: "لم يُضف رابط المستودع",
@@ -1247,12 +1234,6 @@ document.addEventListener('DOMContentLoaded', () => {
         filter_plan: "Technische Pläne",
         filter_uiux: "UI/UX",
         filter_villa: "Villen",
-        github_ready: "GitHub-Profil",
-        github_missing: "GitHub-Profil",
-        github_card_title: "Meinen Code erkunden",
-        github_card_description: "Durchstöbern Sie Repositorys und verfolgen Sie meine laufenden Projekte.",
-        github_cta: "GitHub besuchen",
-        github_setup_note: "Mein GitHub-Profil enthält Code und Projektupdates.",
         project_repo: "Repository ansehen",
         project_live: "Live-Projekt",
         project_repo_missing: "Repository-Link nicht angegeben",
@@ -1578,44 +1559,15 @@ document.addEventListener('DOMContentLoaded', () => {
             .join('');
     }
 
-    function renderGithubCard() {
-        if (!githubCard) {
-            return;
-        }
-
+    function renderSocialContacts() {
         const hasGithub = Boolean(siteConfig.githubUrl);
         const hasLinkedin = Boolean(siteConfig.linkedinUrl);
-        const githubLabel = getGithubLabel();
-        const linkedinLabel = getLinkedinLabel();
-
-        githubCard.innerHTML = `
-            <div class="card-heading">
-                <span class="status-pill ${hasGithub ? 'ready' : 'pending'}">
-                    ${hasGithub ? translations[currentLang].github_ready : translations[currentLang].github_missing}
-                </span>
-                <h3>${translations[currentLang].github_card_title}</h3>
-                <p>${translations[currentLang].github_card_description}</p>
-            </div>
-            <div class="github-meta">
-                <i class="fab fa-github"></i>
-                <span>${githubLabel}</span>
-            </div>
-            ${hasLinkedin ? `
-            <div class="github-meta">
-                <i class="fab fa-linkedin"></i>
-                <span>${linkedinLabel}</span>
-            </div>
-            ` : ''}
-            ${hasGithub
-                ? `<a href="${siteConfig.githubUrl}" class="cta-button" target="_blank" rel="noopener">${translations[currentLang].github_cta}</a>`
-                : `<p class="setup-note">${translations[currentLang].github_setup_note}</p>`}
-        `;
 
         if (githubContact) {
             if (hasGithub) {
                 githubContact.href = siteConfig.githubUrl;
                 githubContact.classList.remove('hidden');
-                githubContactText.textContent = githubLabel;
+                githubContactText.textContent = getGithubLabel();
             } else {
                 githubContact.classList.add('hidden');
             }
@@ -1625,7 +1577,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (hasLinkedin) {
                 linkedinContact.href = siteConfig.linkedinUrl;
                 linkedinContact.classList.remove('hidden');
-                linkedinContactText.textContent = linkedinLabel;
+                linkedinContactText.textContent = getLinkedinLabel();
             } else {
                 linkedinContact.classList.add('hidden');
             }
@@ -1845,7 +1797,7 @@ document.addEventListener('DOMContentLoaded', () => {
         renderExperience();
         renderInterests();
         renderProgrammingProjects();
-        renderGithubCard();
+        renderSocialContacts();
         renderCurrentGallery();
     }
 
