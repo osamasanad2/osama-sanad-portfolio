@@ -1334,6 +1334,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function getGalleryTitle(item) {
+        if (item.title && typeof item.title === 'object') {
+            return item.title[currentLang] || item.title.en || getCategoryName(item.category);
+        }
+
         const categoryItems = typeof portfolioData === 'undefined'
             ? []
             : portfolioData.filter((entry) => entry.category === item.category);

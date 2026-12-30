@@ -406,60 +406,28 @@ const portfolioData = [
         "type": "image"
     },
     {
-        "id": "uiux-Screenshot from 2025-12-16 09-34-15.png",
+        "id": "uiux-ibrahim-islamic.webp",
         "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-34-15.png",
-        "name": "Screenshot from 2025-12-16 09-34-15.png",
-        "type": "image"
+        "path": "project-previews/ibrahim-islamic.webp?v=20261225r",
+        "name": "ibrahim-islamic.webp",
+        "type": "image",
+        "title": {
+            "en": "Ibrahim Islamic App — UI/UX",
+            "ar": "تطبيق إبراهيم الإسلامي — واجهة المستخدم",
+            "de": "Ibrahim Islamic App — UI/UX"
+        }
     },
     {
-        "id": "uiux-Screenshot from 2025-12-16 09-34-31.png",
+        "id": "uiux-sanad-lingo.webp",
         "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-34-31.png",
-        "name": "Screenshot from 2025-12-16 09-34-31.png",
-        "type": "image"
-    },
-    {
-        "id": "uiux-Screenshot from 2025-12-16 09-34-41.png",
-        "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-34-41.png",
-        "name": "Screenshot from 2025-12-16 09-34-41.png",
-        "type": "image"
-    },
-    {
-        "id": "uiux-Screenshot from 2025-12-16 09-35-04.png",
-        "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-35-04.png",
-        "name": "Screenshot from 2025-12-16 09-35-04.png",
-        "type": "image"
-    },
-    {
-        "id": "uiux-Screenshot from 2025-12-16 09-35-26.png",
-        "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-35-26.png",
-        "name": "Screenshot from 2025-12-16 09-35-26.png",
-        "type": "image"
-    },
-    {
-        "id": "uiux-Screenshot from 2025-12-16 09-35-36.png",
-        "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-35-36.png",
-        "name": "Screenshot from 2025-12-16 09-35-36.png",
-        "type": "image"
-    },
-    {
-        "id": "uiux-Screenshot from 2025-12-16 09-35-55.png",
-        "category": "uiux",
-        "path": "uiux/Screenshot from 2025-12-16 09-35-55.png",
-        "name": "Screenshot from 2025-12-16 09-35-55.png",
-        "type": "image"
-    },
-    {
-        "id": "uiux-video.webm",
-        "category": "uiux",
-        "path": "uiux/video.webm",
-        "name": "video.webm",
-        "type": "video"
+        "path": "project-previews/sanad-lingo.webp?v=20261225t",
+        "name": "sanad-lingo.webp",
+        "type": "image",
+        "title": {
+            "en": "SanadLingo — UI/UX",
+            "ar": "سند لينجو — واجهة المستخدم",
+            "de": "SanadLingo — UI/UX"
+        }
     },
     {
         "id": "villa-hdjd.jpg",
