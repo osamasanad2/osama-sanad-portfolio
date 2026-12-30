@@ -3501,3 +3501,38 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
         min-height: 0;
     }
 }
+
+/* Stronger nav icon hover movement (owner, 2026-12-30): hovering an
+   icon (no click) lifts and enlarges it clearly. Only the icon/label
+   transform gets a short lively transition; the single glow still
+   transfers instantly on click with zero delay/pulse, hover creates
+   no second glow, and backgrounds stay transparent (no square). */
+.site-nav-links a i,
+.site-nav-links a span {
+    transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    transform-origin: center bottom;
+}
+
+.site-nav-links a:hover i,
+.site-nav-links a:focus-visible i {
+    transform: translateY(-4px) scale(1.22);
+}
+
+.site-nav-links a:hover span,
+.site-nav-links a:focus-visible span {
+    transform: translateY(-1px) scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-nav-links a i,
+    .site-nav-links a span {
+        transition: none !important;
+    }
+
+    .site-nav-links a:hover i,
+    .site-nav-links a:focus-visible i,
+    .site-nav-links a:hover span,
+    .site-nav-links a:focus-visible span {
+        transform: none;
+    }
+}
