@@ -3965,36 +3965,39 @@ body .profile-contact a[data-contact-effect="cv"]:focus-visible {
     filter: brightness(1.08) !important;
 }
 
-/* Nav pill elegant glowing border (owner-approved 2026-12-30)
-   Thin accent border + soft outer glow, palette-adaptive via
-   --nav-accent-rgb. Light theme calmer, dark slightly stronger.
-   Border/shadow only: shape, size, order, single active glow,
-   hover, fixed visibility and mobile fit are unchanged. */
+/* Nav pill visible light frame / برواز ضوئي (owner 2026-12-30)
+   2px bright accent frame + clear outer glow, palette-adaptive via
+   --nav-accent-rgb, clearly visible in dark and light themes,
+   elegant not neon-heavy. Border/shadow only: shape, size, order,
+   single active glow, hover, fixed visibility, mobile unchanged. */
 body .site-nav, body .site-nav.is-floating {
-    border: 1px solid rgba(var(--nav-accent-rgb), 0.55) !important;
+    border: 2px solid rgba(var(--nav-accent-rgb), 0.9) !important;
     box-shadow:
         0 14px 36px rgba(0,0,0,0.3),
-        0 0 18px rgba(var(--nav-accent-rgb), 0.28),
-        0 0 0 1px rgba(var(--nav-accent-rgb), 0.12),
-        inset 0 1px 0 rgba(255,255,255,0.14) !important;
+        0 0 28px rgba(var(--nav-accent-rgb), 0.5),
+        0 0 0 2px rgba(var(--nav-accent-rgb), 0.22),
+        inset 0 0 14px rgba(var(--nav-accent-rgb), 0.18),
+        inset 0 1px 0 rgba(255,255,255,0.2) !important;
 }
 [data-theme="light"] body .site-nav,
 body:not([data-theme="dark"]) .site-nav,
 [data-theme="light"] body .site-nav.is-floating,
 body:not([data-theme="dark"]) .site-nav.is-floating {
-    border-color: rgba(var(--nav-accent-rgb), 0.45) !important;
+    border-color: rgba(var(--nav-accent-rgb), 0.85) !important;
     box-shadow:
-        0 12px 30px rgba(15,23,42,0.1),
-        0 0 14px rgba(var(--nav-accent-rgb), 0.2),
-        0 0 0 1px rgba(var(--nav-accent-rgb), 0.1),
+        0 12px 30px rgba(15,23,42,0.12),
+        0 0 22px rgba(var(--nav-accent-rgb), 0.42),
+        0 0 0 2px rgba(var(--nav-accent-rgb), 0.18),
+        inset 0 0 12px rgba(var(--nav-accent-rgb), 0.14),
         inset 0 1px 0 rgba(255,255,255,0.85) !important;
 }
 body[data-theme="dark"] .site-nav,
 body[data-theme="dark"] .site-nav.is-floating {
-    border-color: rgba(var(--nav-accent-rgb), 0.7) !important;
+    border-color: rgba(var(--nav-accent-rgb), 0.98) !important;
     box-shadow:
-        0 14px 36px rgba(0,0,0,0.35),
-        0 0 24px rgba(var(--nav-accent-rgb), 0.42),
-        0 0 0 1px rgba(var(--nav-accent-rgb), 0.16),
-        inset 0 1px 0 rgba(255,255,255,0.14) !important;
+        0 14px 36px rgba(0,0,0,0.38),
+        0 0 34px rgba(var(--nav-accent-rgb), 0.62),
+        0 0 0 2px rgba(var(--nav-accent-rgb), 0.28),
+        inset 0 0 16px rgba(var(--nav-accent-rgb), 0.24),
+        inset 0 1px 0 rgba(255,255,255,0.2) !important;
 }
