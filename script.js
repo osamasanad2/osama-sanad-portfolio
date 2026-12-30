@@ -1994,7 +1994,19 @@ document.addEventListener('DOMContentLoaded', () => {
         .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
         .filter(({ section }) => section);
     sectionNavigation.forEach(({ link }) => {
-        link.addEventListener('click', () => replayInteraction(link, 'is-activating', 1000));
+        link.addEventListener('click', () => {
+            replayInteraction(link, 'is-activating', 1000);
+            // Single glow, instant transfer: the light moves to the
+            // clicked item immediately and is extinguished on the
+            // previous one (scrollspy confirms as the section arrives).
+            sectionNavigation.forEach(({ link: other }) => {
+                if (other === link) {
+                    other.setAttribute('aria-current', 'location');
+                } else {
+                    other.removeAttribute('aria-current');
+                }
+            });
+        });
     });
     let activeSectionId = '';
     let sectionNavigationFrame = 0;

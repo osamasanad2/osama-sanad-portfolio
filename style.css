@@ -3371,17 +3371,63 @@ body {
     max-width: 100%;
 }
 
-/* Original nav restored (owner feedback 2026-12-30): the glassy bar,
-   spotlight beam and light behavior above are the original code,
-   untouched. The ONE change: no sharp-cornered square/rectangle on
-   press — pressed/focused items keep a transparent background and no
-   square outline; the original beam/emitter is the indicator. */
+/* Original nav restored (owner feedback 2026-12-30): the glassy bar
+   and spotlight beam above are the original code. Two owner rules on
+   top of it:
+   1) No sharp-cornered square/rectangle on press — pressed/focused
+      items keep a transparent background and no square outline.
+   2) ONE glow only, transferring instantly: the beam, top emitter
+      and icon glow exist solely on the current item. Hover/focus on
+      another item creates no second glow, and clicking an item moves
+      the single glow to it immediately (no fade, no lingering glow
+      on the previous item). */
 .site-nav-links a:active,
 .site-nav-links a:focus,
 .site-nav-links a:focus-visible {
     background: transparent;
     box-shadow: none;
     outline: none;
+}
+
+/* Hover/focus never light a second item. */
+.site-nav-links a:hover::after,
+.site-nav-links a:focus-visible::after {
+    opacity: 0;
+}
+
+.site-nav-links a:hover::before,
+.site-nav-links a:focus-visible::before {
+    transform: translateX(-50%) scaleX(0);
+    opacity: 0;
+}
+
+.site-nav-links a:hover i {
+    filter: none;
+}
+
+/* Hovering the current item itself keeps its icon glow. */
+.site-nav-links a[aria-current="location"]:hover i {
+    filter: drop-shadow(0 0 10px rgba(var(--primary-rgb), 0.9));
+}
+
+/* The single glow: current item only, switching with no transition
+   so the transfer is instant and the previous item goes fully dark. */
+.site-nav-links a::before,
+.site-nav-links a::after {
+    transition: none;
+}
+
+.site-nav-links a[aria-current="location"]::after,
+.site-nav-links a[aria-current="location"]:hover::after,
+.site-nav-links a[aria-current="location"]:focus-visible::after {
+    opacity: 1;
+}
+
+.site-nav-links a[aria-current="location"]::before,
+.site-nav-links a[aria-current="location"]:hover::before,
+.site-nav-links a[aria-current="location"]:focus-visible::before {
+    transform: translateX(-50%) scaleX(1);
+    opacity: 1;
 }
 
 /* --- Academy scrolling preview (video-like) --- */
