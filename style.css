@@ -4149,3 +4149,24 @@ body[data-theme="dark"] .site-nav-links a::before {
     background: #5eead4 !important;
     background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
 }
+
+/* Nav glass contrast kept strong (owner 2026-12-30): still transparent
+   glass, but sufficient tint + text shadow so icons/labels/frame stay
+   clearly readable against the page in both themes. */
+body .site-nav, body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    background: rgba(255, 255, 255, 0.46) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a {
+    color: #0f172a !important;
+    text-shadow: 0 1px 8px rgba(255,255,255,0.65) !important;
+}
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    background: rgba(8, 15, 30, 0.48) !important;
+}
+body[data-theme="dark"] .site-nav-links a {
+    color: #f1f5f9 !important;
+    text-shadow: 0 1px 10px rgba(0,0,0,0.75) !important;
+}
