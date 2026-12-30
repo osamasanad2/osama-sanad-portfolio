@@ -3872,17 +3872,13 @@ body .academy-section .academy-actions {
     body .site-nav-links a:hover i, body .site-nav-links a:hover span { transform: none !important; }
 }
 
-/* Short About under profile picture (hero) */
+/* Short About within hero description, above email/contact links */
 .profile-column {
-    display: flex; flex-direction: column; align-items: center;
-    gap: 1.1rem; flex-shrink: 0; max-width: 300px;
+    display: flex; flex-direction: column; align-items: center; flex-shrink: 0;
 }
-.hero-about {
-    margin: 0; text-align: center; color: var(--secondary-color);
-    font-size: 0.92rem; line-height: 1.75;
-}
-@media (max-width: 768px) {
-    .profile-column { max-width: 34rem; }
+.profile-info .hero-about {
+    margin: 0 0 1.5rem; text-align: inherit; color: var(--secondary-color);
+    font-size: 1.02rem; line-height: 1.8;
 }
 
 /* Compact Contact card — suitably small square-ish box */
