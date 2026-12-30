@@ -4170,3 +4170,60 @@ body[data-theme="dark"] .site-nav-links a {
     color: #f1f5f9 !important;
     text-shadow: 0 1px 10px rgba(0,0,0,0.75) !important;
 }
+
+/* Nav decisive contrast glass (owner 2026-12-30): inverted glass so
+   pill clearly separates from homepage — dark theme LIGHT glass,
+   light theme DARK glass, blur retained, frame stronger. */
+body .site-nav, body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    background: rgba(5, 10, 22, 0.78) !important;
+    backdrop-filter: blur(18px) saturate(1.45) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.45) !important;
+    border: 2px solid rgba(var(--nav-accent-rgb), 0.95) !important;
+    box-shadow: 0 0 0 2px rgba(var(--nav-accent-rgb), 0.3), 0 0 34px rgba(var(--nav-accent-rgb), 0.65), 0 18px 40px rgba(2, 6, 23, 0.45) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a {
+    color: #e2e8f0 !important;
+    text-shadow: 0 1px 10px rgba(0,0,0,0.8) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a:hover,
+body:not([data-theme="dark"]) .site-nav-links a:focus-visible,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
+    color: #ffffff !important; background: transparent !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] i {
+    color: #5eead4 !important;
+    color: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
+    filter: drop-shadow(0 0 10px rgba(var(--nav-accent-rgb), 0.95)) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a::before {
+    background: #5eead4 !important;
+    background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
+}
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    background: rgba(248, 250, 252, 0.78) !important;
+    backdrop-filter: blur(18px) saturate(1.45) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.45) !important;
+    border: 2px solid rgba(var(--nav-accent-rgb), 0.98) !important;
+    box-shadow: 0 0 0 2px rgba(var(--nav-accent-rgb), 0.35), 0 0 38px rgba(var(--nav-accent-rgb), 0.7), 0 18px 40px rgba(0, 0, 0, 0.55) !important;
+}
+body[data-theme="dark"] .site-nav-links a {
+    color: #1e293b !important;
+    text-shadow: 0 1px 8px rgba(255,255,255,0.7) !important;
+}
+body[data-theme="dark"] .site-nav-links a:hover,
+body[data-theme="dark"] .site-nav-links a:focus-visible,
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] {
+    color: #0b1220 !important; background: transparent !important;
+}
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] i {
+    color: #0f766e !important;
+    color: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 60%, #0f172a) !important;
+    filter: drop-shadow(0 0 8px rgba(var(--nav-accent-rgb), 0.85)) !important;
+}
+body[data-theme="dark"] .site-nav-links a::before {
+    background: #0f766e !important;
+    background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 60%, #0f172a) !important;
+}
