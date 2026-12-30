@@ -4022,3 +4022,77 @@ body[data-theme="dark"] .site-nav,
 body[data-theme="dark"] .site-nav.is-floating {
     background: rgba(5, 10, 22, 0.92) !important;
 }
+
+/* Nav contrast INVERTED (owner correction 2026-12-30): in dark/night
+   mode the nav pill is LIGHT, in light/day mode it is DARK, so it
+   contrasts with the homepage in both themes. Colors only: glowing
+   frame, shape, size, order, single active glow, hover lift, fixed
+   visibility, mobile fit unchanged. */
+/* Light/day theme (and pre-theme default): DARK pill, light text */
+body .site-nav, body .site-nav.is-floating,
+[data-theme="light"] body .site-nav,
+body:not([data-theme="dark"]) .site-nav,
+[data-theme="light"] body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    background: rgba(5, 10, 22, 0.94) !important;
+    backdrop-filter: blur(18px) saturate(1.25) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.25) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a {
+    color: #cbd5e1 !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a i,
+body:not([data-theme="dark"]) .site-nav-links a span {
+    color: inherit !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a:hover,
+body:not([data-theme="dark"]) .site-nav-links a:focus-visible,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] i {
+    color: #5eead4 !important;
+    color: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
+    filter: drop-shadow(0 0 10px rgba(var(--nav-accent-rgb), 0.9)) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a::before {
+    background: #5eead4 !important;
+    background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 45%, #ffffff) !important;
+}
+body:not([data-theme="dark"]) .site-nav-links a::after {
+    background: linear-gradient(180deg, rgba(var(--nav-accent-rgb), 0.5) 0%, rgba(var(--nav-accent-rgb), 0.16) 55%, transparent 100%) !important;
+}
+/* Dark/night theme: LIGHT pill, dark text */
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    background: rgba(248, 250, 252, 0.94) !important;
+    backdrop-filter: blur(18px) saturate(1.25) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.25) !important;
+}
+body[data-theme="dark"] .site-nav-links a {
+    color: #334155 !important;
+}
+body[data-theme="dark"] .site-nav-links a i,
+body[data-theme="dark"] .site-nav-links a span {
+    color: inherit !important;
+}
+body[data-theme="dark"] .site-nav-links a:hover,
+body[data-theme="dark"] .site-nav-links a:focus-visible,
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] {
+    color: #0b1220 !important;
+    background: transparent !important;
+}
+body[data-theme="dark"] .site-nav-links a[aria-current="location"] i {
+    color: #0f766e !important;
+    color: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 55%, #0f172a) !important;
+    filter: drop-shadow(0 0 8px rgba(var(--nav-accent-rgb), 0.75)) !important;
+}
+body[data-theme="dark"] .site-nav-links a::before {
+    background: #0f766e !important;
+    background: color-mix(in srgb, rgb(var(--nav-accent-rgb)) 55%, #0f172a) !important;
+    box-shadow: 0 2px 14px rgba(var(--nav-accent-rgb), 0.8), 0 0 6px rgba(var(--nav-accent-rgb), 0.7) !important;
+}
+body[data-theme="dark"] .site-nav-links a::after {
+    background: linear-gradient(180deg, rgba(var(--nav-accent-rgb), 0.38) 0%, rgba(var(--nav-accent-rgb), 0.12) 55%, transparent 100%) !important;
+}
