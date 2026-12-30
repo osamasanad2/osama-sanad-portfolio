@@ -1420,7 +1420,27 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    const galleryImageFiles = { decor: 'gallery-images-decor.js', facad: 'gallery-images-facad.js', graphic: 'gallery-images-graphic.js', plan: 'gallery-images-plan.js', villa: 'gallery-images-villa.js' };
+    const galleryImageLoads = {};
+    function loadGalleryImages(category) {
+        const file = galleryImageFiles[category];
+        if (!file) return Promise.resolve();
+        if (!galleryImageLoads[category]) {
+            galleryImageLoads[category] = new Promise((resolve) => {
+                const tag = document.createElement('script');
+                tag.src = file + '?v=20261231m';
+                tag.onload = resolve;
+                tag.onerror = resolve;
+                document.head.appendChild(tag);
+            });
+        }
+        return galleryImageLoads[category];
+    }
+
     function resolveGalleryPath(item) {
+        if (window.GALLERY_IMAGES && window.GALLERY_IMAGES[item.path]) {
+            return window.GALLERY_IMAGES[item.path];
+        }
         if (item.path && item.path.startsWith('pdf-gallery:')) {
             const key = item.path.slice('pdf-gallery:'.length);
             return (window.PDF_GALLERY_IMAGES && window.PDF_GALLERY_IMAGES[key]) || '';
@@ -1445,7 +1465,7 @@ document.addEventListener('DOMContentLoaded', () => {
             let contentHTML = '';
 
             if (item.type === 'image') {
-                contentHTML = `<img src="${resolveGalleryPath(item)}" alt="${getGalleryTitle(item)}" loading="lazy">`;
+                contentHTML = `<img src="${resolveGalleryPath(item)}" alt="${getGalleryTitle(item)}" loading="lazy" decoding="async">`;
             } else if (item.type === 'video') {
                 contentHTML = `
                     <video src="${item.path}" muted loop playsinline></video>
@@ -1484,7 +1504,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ? portfolioData
             : portfolioData.filter((item) => item.category === currentFilter);
 
-        renderGallery(filteredItems);
+        const categories = [...new Set(filteredItems.map((item) => item.category))];
+        Promise.all(categories.map(loadGalleryImages)).then(() => renderGallery(filteredItems));
     }
 
     function setActiveFilter(filterValue) {
