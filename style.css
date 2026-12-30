@@ -3964,3 +3964,37 @@ body .profile-contact a[data-contact-effect="cv"]:focus-visible {
     transform: translateY(-2px) !important;
     filter: brightness(1.08) !important;
 }
+
+/* Nav pill elegant glowing border (owner-approved 2026-12-30)
+   Thin accent border + soft outer glow, palette-adaptive via
+   --nav-accent-rgb. Light theme calmer, dark slightly stronger.
+   Border/shadow only: shape, size, order, single active glow,
+   hover, fixed visibility and mobile fit are unchanged. */
+body .site-nav, body .site-nav.is-floating {
+    border: 1px solid rgba(var(--nav-accent-rgb), 0.55) !important;
+    box-shadow:
+        0 14px 36px rgba(0,0,0,0.3),
+        0 0 18px rgba(var(--nav-accent-rgb), 0.28),
+        0 0 0 1px rgba(var(--nav-accent-rgb), 0.12),
+        inset 0 1px 0 rgba(255,255,255,0.14) !important;
+}
+[data-theme="light"] body .site-nav,
+body:not([data-theme="dark"]) .site-nav,
+[data-theme="light"] body .site-nav.is-floating,
+body:not([data-theme="dark"]) .site-nav.is-floating {
+    border-color: rgba(var(--nav-accent-rgb), 0.45) !important;
+    box-shadow:
+        0 12px 30px rgba(15,23,42,0.1),
+        0 0 14px rgba(var(--nav-accent-rgb), 0.2),
+        0 0 0 1px rgba(var(--nav-accent-rgb), 0.1),
+        inset 0 1px 0 rgba(255,255,255,0.85) !important;
+}
+body[data-theme="dark"] .site-nav,
+body[data-theme="dark"] .site-nav.is-floating {
+    border-color: rgba(var(--nav-accent-rgb), 0.7) !important;
+    box-shadow:
+        0 14px 36px rgba(0,0,0,0.35),
+        0 0 24px rgba(var(--nav-accent-rgb), 0.42),
+        0 0 0 1px rgba(var(--nav-accent-rgb), 0.16),
+        inset 0 1px 0 rgba(255,255,255,0.14) !important;
+}
