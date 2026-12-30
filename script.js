@@ -633,7 +633,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const translations = {
         en: {
             title: "Osama Saleh Sanad | Software Developer",
-            keywords: "Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, Quantum Computing, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, Computer Networking, UI/UX Design",
+            keywords: "Osama Saleh Sanad, Software Developer, Computer Science Student, University of the People, Software Engineering, Artificial Intelligence, Cybersecurity, AI Security, AI-Driven Cybersecurity, Machine Learning, Intelligent Cyber Defense, Full-Stack Development, Mobile Application Development, Flutter Developer, Web Development, UI/UX Design",
             locale: "en_US",
             brand_home_aria: "Osama Saleh Sanad home",
             meta_description: "Osama Saleh Sanad is a software developer and University of the People computer science student exploring web and mobile applications, AI-driven cybersecurity, and intelligent cyber defense.",
@@ -673,8 +673,6 @@ document.addEventListener('DOMContentLoaded', () => {
             academic_intelligent_defense: "Intelligent Cyber Defense",
             academic_research: "AI & Cybersecurity Research",
             academic_note: "This is a future academic goal, not a completed qualification or confirmed program of study.",
-            interests_eyebrow: "Areas of Interest",
-            interests_heading: "Questions I want to keep exploring.",
             academy_eyebrow: "Founder · Sanad Academy",
             academy_heading: "Sanad Academy — multilingual technology learning in 16 languages.",
             academy_stats_aria: "Sanad Academy in numbers",
@@ -817,8 +815,6 @@ document.addEventListener('DOMContentLoaded', () => {
             academic_intelligent_defense: "الدفاع السيبراني الذكي",
             academic_research: "أبحاث الذكاء الاصطناعي والأمن السيبراني",
             academic_note: "هذا هدف أكاديمي مستقبلي، وليس مؤهلًا حاصلًا عليه أو برنامجًا دراسيًا مؤكدًا.",
-            interests_eyebrow: "مجالات الاهتمام",
-            interests_heading: "أسئلة أواصل استكشافها.",
             academy_eyebrow: "مؤسس · أكاديمية سند",
             academy_heading: "أكاديمية سند — تعلّم التقنية بـ16 لغة.",
             academy_stats_aria: "أكاديمية سند بالأرقام",
@@ -924,11 +920,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Graphic Design": "التصميم الجرافيكي",
                 "Cybersecurity": "الأمن السيبراني",
                 "Artificial Intelligence": "الذكاء الاصطناعي",
-                "Quantum Computing": "الحوسبة الكمومية",
                 "AI Technologies": "تقنيات الذكاء الاصطناعي",
                 "Engineering Technology": "التقنيات الهندسية",
                 "Git & GitHub": "Git وGitHub",
-                "Computer Networking": "شبكات الحاسوب",
                 "Networking Fundamentals": "أساسيات الشبكات",
                 "Cybersecurity Fundamentals": "أساسيات الأمن السيبراني",
                 "Network Security Concepts": "مفاهيم أمن الشبكات",
@@ -959,7 +953,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Mobile Application Development": "تطوير تطبيقات الهواتف",
                 "AI for Cybersecurity": "الذكاء الاصطناعي للأمن السيبراني",
                 "Cybersecurity for AI Systems": "الأمن السيبراني لأنظمة الذكاء الاصطناعي",
-                "AI and Cybersecurity Research": "أبحاث الذكاء الاصطناعي والأمن السيبراني",
                 "Sanad Islamic App": "تطبيق سند الإسلامي",
                 "An Android application project centered on daily Islamic practices and prayer information.": "مشروع تطبيق Android يركز على العبادات اليومية ومعلومات الصلاة.",
                 "Brings commonly used daily worship features together in one mobile application.": "يجمع ميزات شائعة للعبادة اليومية في تطبيق واحد للهواتف.",
@@ -1080,8 +1073,6 @@ document.addEventListener('DOMContentLoaded', () => {
         academic_intelligent_defense: "Intelligente Cyberabwehr",
         academic_research: "Forschung zu KI und Cybersicherheit",
         academic_note: "Dies ist ein zukünftiges akademisches Ziel, kein bestehender Abschluss oder bestätigtes Programm.",
-        interests_eyebrow: "Interessengebiete",
-        interests_heading: "Fragen, die ich weiter erforsche.",
         academy_eyebrow: "Gründer · Sanad Academy",
         academy_heading: "Sanad Academy — mehrsprachiges Technologie-Lernen in 16 Sprachen.",
         academy_stat_courses: "Kurse",
@@ -1167,11 +1158,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "UI/UX Design": "UI/UX-Design",
             "Graphic Design": "Grafikdesign",
             "Cybersecurity": "Cybersicherheit",
-            "Quantum Computing": "Quantencomputing",
             "AI Technologies": "KI-Technologien",
             "Engineering Technology": "Ingenieurtechnik",
             "Git & GitHub": "Git und GitHub",
-            "Computer Networking": "Computernetzwerke",
             "Networking Fundamentals": "Grundlagen von Netzwerken",
             "Cybersecurity Fundamentals": "Grundlagen der Cybersicherheit",
             "Network Security Concepts": "Netzwerksicherheitskonzepte",
@@ -1180,11 +1169,11 @@ document.addEventListener('DOMContentLoaded', () => {
             "Machine Learning Fundamentals": "Grundlagen des maschinellen Lernens",
             "AI Security": "KI-Sicherheit",
             "Intelligent Cyber Defense": "Intelligente Cyberabwehr",
+            "Software Engineering": "Softwareentwicklung",
             "Web Applications": "Webanwendungen",
             "Mobile Application Development": "Entwicklung mobiler Anwendungen",
             "AI for Cybersecurity": "KI für Cybersicherheit",
             "Cybersecurity for AI Systems": "Cybersicherheit für KI-Systeme",
-            "AI and Cybersecurity Research": "Forschung zu KI und Cybersicherheit",
             "Sanad Islamic App": "Islamische Sanad-App",
             "Sanad Tech Platform": "Sanad-Tech-Plattform",
             "Sanad Academy": "Sanad Academy",
@@ -1428,7 +1417,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!galleryImageLoads[category]) {
             galleryImageLoads[category] = new Promise((resolve) => {
                 const tag = document.createElement('script');
-                tag.src = file + '?v=20261231m';
+                tag.src = file + '?v=20261231n';
                 tag.onload = resolve;
                 tag.onerror = resolve;
                 document.head.appendChild(tag);

@@ -87,13 +87,9 @@ const profileConfig = {
         "Web Applications",
         "Mobile Application Development",
         "Artificial Intelligence",
-        "Quantum Computing",
         "AI for Cybersecurity",
         "Cybersecurity for AI Systems",
         "Intelligent Cyber Defense",
-        "AI and Cybersecurity Research",
-        "Computer Networking",
-        "Cybersecurity",
         "Engineering Technology"
     ],
     programmingProjects: [

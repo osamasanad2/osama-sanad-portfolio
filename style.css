@@ -1428,6 +1428,10 @@ body:not([data-theme="dark"]) .site-nav-links a {
 }
 
 .research-card p,
+.research-interests {
+    margin-top: 1.4rem;
+}
+
 .research-note {
     color: var(--secondary-color);
     line-height: 1.8;
