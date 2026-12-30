@@ -6,70 +6,64 @@ const profileConfig = {
     skillCategories: [
         {
             title: "Programming Languages",
-            description: "Languages I use in coursework and projects, with experience that varies by language.",
+            description: "Languages used across my projects below, from web and mobile apps to the Sanad Arc core.",
             skills: [
+                { name: "TypeScript", level: "project" },
                 { name: "JavaScript", level: "project" },
-                { name: "Python", level: "project" },
                 { name: "Dart", level: "project" },
-                { name: "Java", level: "foundational" },
-                { name: "Object-Oriented Programming", level: "foundational" },
-                { name: "Problem Solving", level: "working" },
+                { name: "Python", level: "project" },
+                { name: "Rust", level: "working" },
+                { name: "Kotlin", level: "working" },
                 { name: "Git & GitHub", level: "project" }
             ]
         },
         {
             title: "Web Development",
-            description: "Frontend and backend technologies I am learning and applying across web projects.",
+            description: "Frontend and backend technologies behind Sanad Arc, Sanad Academy, and Sanad Tech.",
             skills: [
+                { name: "React", level: "project" },
+                { name: "Next.js", level: "project" },
                 { name: "HTML & CSS", level: "project" },
-                { name: "React", level: "working" },
-                { name: "Angular", level: "working" },
-                { name: "Node.js", level: "working" },
-                { name: "Express.js", level: "working" },
+                { name: "Tailwind CSS", level: "project" },
+                { name: "Three.js", level: "working" },
+                { name: "WebAssembly", level: "working" },
+                { name: "GSAP", level: "project" },
                 { name: "Django", level: "working" },
-                { name: "Laravel", level: "working" },
-                { name: "Tailwind CSS", level: "working" }
+                { name: "PostgreSQL", level: "working" },
+                { name: "OpenAPI", level: "working" }
             ]
         },
         {
             title: "Mobile Development",
-            description: "Mobile application development through Flutter projects and continued exploration of native and cross-platform tools.",
+            description: "Flutter applications and Android tools used in SanadLingo, Ibrahim, and Sanad Islamic.",
             skills: [
                 { name: "Flutter", level: "project" },
-                { name: "Dart", level: "project" },
-                { name: "Android Development", level: "project" },
-                { name: "React Native", level: "working" },
-                { name: "Cross-Platform App Development", level: "working" }
+                { name: "Firebase", level: "project" },
+                { name: "BLoC", level: "working" },
+                { name: "Riverpod", level: "working" },
+                { name: "Hive", level: "working" },
+                { name: "GoRouter", level: "working" },
+                { name: "Freezed", level: "working" },
+                { name: "Google Maps", level: "working" },
+                { name: "Android Jetpack", level: "working" },
+                { name: "Room", level: "working" },
+                { name: "MVVM", level: "working" }
             ]
         },
         {
-            title: "Networking & Cybersecurity",
-            description: "Foundational knowledge developed through computer science studies and hands-on practice with networking tools.",
+            title: "AI & Automation",
+            description: "AI integration and automation applied inside real projects, not just studied.",
             skills: [
-                { name: "Computer Networking", level: "foundational" },
-                { name: "Networking Fundamentals", level: "foundational" },
-                { name: "Cisco Packet Tracer", level: "foundational" },
-                { name: "Cybersecurity Fundamentals", level: "foundational" },
-                { name: "Network Security Concepts", level: "foundational" },
-                { name: "Linux", level: "foundational" },
-                { name: "Linux Terminal", level: "foundational" }
+                { name: "Gemini AI Integration", level: "working" },
+                { name: "AI-Assisted Product Design", level: "working" },
+                { name: "Python Automation", level: "project" }
             ]
         },
         {
-            title: "Artificial Intelligence",
-            description: "An emerging area of study, focused on understanding AI fundamentals and how AI can support useful software.",
+            title: "Engineering & BIM Design",
+            description: "Architectural engineering practice, now feeding the BIM model inside Sanad Arc.",
             skills: [
-                { name: "Artificial Intelligence Fundamentals", level: "foundational" },
-                { name: "Machine Learning Fundamentals", level: "foundational" },
-                { name: "AI Technologies", level: "foundational" },
-                { name: "Intelligent Software Applications", level: "foundational" },
-                { name: "AI-Powered Application Development", level: "foundational" }
-            ]
-        },
-        {
-            title: "Engineering & Technical Design",
-            description: "A practical design background that brings spatial thinking and visual communication to technical work.",
-            skills: [
+                { name: "BIM Modeling", level: "working" },
                 { name: "Revit", level: "project" },
                 { name: "AutoCAD", level: "project" },
                 { name: "Lumion", level: "project" },
@@ -80,11 +74,12 @@ const profileConfig = {
         },
         {
             title: "Creative & Professional",
-            description: "Design, collaboration, and problem-solving skills developed through creative and software projects.",
+            description: "Product design skills evidenced by the applications and multilingual interfaces below.",
             skills: [
                 { name: "UI/UX Design", level: "project" },
                 { name: "Graphic Design", level: "project" },
-                { name: "Digital Product Design", level: "working" }
+                { name: "Digital Product Design", level: "working" },
+                { name: "Multilingual RTL/LTR Interfaces", level: "project" }
             ]
         }
     ],
