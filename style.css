@@ -3381,11 +3381,58 @@ body {
       another item creates no second glow, and clicking an item moves
       the single glow to it immediately (no fade, no lingering glow
       on the previous item). */
+/* Square elimination (owner, highest priority): NO rectangle behind
+   a nav item in ANY state. The old square came from the earliest nav
+   layer: a[aria-current]:hover/:focus-visible painted
+   background: var(--theme-gradient) at higher specificity than the
+   glassy layer's transparent rule, with border-radius: 0 — a solid
+   sharp-cornered block exactly when pressing the current item.
+   Every state/theme combination below is forced transparent with no
+   border, no rectangular shadow, no outline, no tap highlight; the
+   glow (beam + emitter + icon) is untouched. */
+.site-nav-links a,
+[data-theme="light"] .site-nav-links a,
+body:not([data-theme="dark"]) .site-nav-links a,
+[data-theme="dark"] .site-nav-links a,
+.site-nav-links a:hover,
 .site-nav-links a:active,
 .site-nav-links a:focus,
-.site-nav-links a:focus-visible {
+.site-nav-links a:focus-visible,
+.site-nav-links a[aria-current="location"],
+.site-nav-links a[aria-current="location"]:hover,
+.site-nav-links a[aria-current="location"]:active,
+.site-nav-links a[aria-current="location"]:focus,
+.site-nav-links a[aria-current="location"]:focus-visible,
+[data-theme="light"] .site-nav-links a:hover,
+[data-theme="light"] .site-nav-links a[aria-current="location"],
+body:not([data-theme="dark"]) .site-nav-links a:hover,
+body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
+[data-theme="dark"] .site-nav-links a:hover,
+[data-theme="dark"] .site-nav-links a[aria-current="location"] {
     background: transparent;
+    background-image: none;
+    border: 0;
+    border-color: transparent;
     box-shadow: none;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* The old quantumCollapse ring animation on the current item and the
+   contactRipple animation on the emitter both painted rectangular
+   box-shadow rings (border-radius: 0) on click — cancelled. */
+.site-nav-links a[aria-current="location"] {
+    animation: none;
+}
+
+.site-nav-links a.is-activating::before {
+    animation: none;
+}
+
+/* Keyboard focus: soft rounded pill ring only, never a square. */
+.site-nav-links a:focus-visible {
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 2px rgba(var(--primary-rgb), 0.85);
     outline: none;
 }
 
