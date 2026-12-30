@@ -3197,50 +3197,27 @@ header[id] {
     grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
 }
 
-/* --- Navigation: one compact row, scrollable on small screens,
-       never a tall overlay covering headings. --- */
-.site-nav {
-    max-width: min(1200px, calc(100vw - 1rem));
-    margin-inline: auto;
-}
+/* --- Navigation on narrow screens: original nav, one scrollable row
+       so it never clips or covers headings (sizes/colors = original). --- */
+@media (max-width: 768px) {
+    .site-nav {
+        max-width: calc(100vw - 1rem);
+    }
 
-.site-nav-links {
-    display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-}
+    .site-nav-links {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
 
-.site-nav-links::-webkit-scrollbar {
-    display: none;
-}
+    .site-nav-links::-webkit-scrollbar {
+        display: none;
+    }
 
-.site-nav-links a,
-[data-theme="light"] .site-nav-links a,
-body:not([data-theme="dark"]) .site-nav-links a,
-[data-theme="dark"] .site-nav-links a {
-    flex: 0 0 auto;
-    min-width: 0;
-    padding: 0.62rem 0.8rem 0.55rem;
-    white-space: nowrap;
-    color: var(--text-color);
-    opacity: 0.82;
-}
-
-.site-nav-links a:hover,
-.site-nav-links a:focus-visible,
-.site-nav-links a[aria-current="location"] {
-    opacity: 1;
-}
-
-[data-theme="light"] .site-nav-links a:hover,
-[data-theme="light"] .site-nav-links a:focus-visible,
-[data-theme="light"] .site-nav-links a[aria-current="location"],
-body:not([data-theme="dark"]) .site-nav-links a:hover,
-body:not([data-theme="dark"]) .site-nav-links a:focus-visible,
-body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"] {
-    color: var(--primary-color);
+    .site-nav-links a {
+        flex: 0 0 auto;
+    }
 }
 
 /* Visible keyboard focus everywhere interactive. */
@@ -3394,100 +3371,17 @@ body {
     max-width: 100%;
 }
 
-/* Nav restored to original glassy Style 2 (owner feedback 2026-12-30):
-   dark glass pill bar, teal spotlight beam + top light emitter glow on
-   hover exactly as before. Owner's one condition: when an item is
-   pressed / active / current its background is TRANSPARENT — no solid
-   green block or fill of any kind, only the glow (top emitter + icon
-   drop-shadow) remains. Keyboard focus ring is rounded. */
-.site-nav-links a,
-[data-theme="light"] .site-nav-links a,
-body:not([data-theme="dark"]) .site-nav-links a,
-[data-theme="dark"] .site-nav-links a {
-    border-radius: 0;
-    margin-block: 0;
-    background: transparent;
-    box-shadow: none;
-}
-
-/* Original downward trapezoid spotlight beam (hover glow).
-   Alignment: left:50% + translateX(-50%) centers the beam exactly
-   over the item. Do NOT add inset-inline/inset-block here — those
-   shorthands override left/top to auto, leaving the beam at its
-   static (already centered) position and then shifting it left by
-   half its width, i.e. into the gap between items. */
-.site-nav-links a::after {
-    top: 0;
-    bottom: auto;
-    left: 50%;
-    right: auto;
-    width: 96%;
-    height: 100%;
-    border-radius: 0;
-    clip-path: polygon(24% 0%, 76% 0%, 100% 100%, 0% 100%);
-    transform: translateX(-50%);
-    background: linear-gradient(
-        180deg,
-        rgba(var(--primary-rgb), 0.42) 0%,
-        rgba(var(--primary-rgb), 0.14) 55%,
-        transparent 100%
-    );
-    box-shadow: none;
-}
-
-.site-nav-links a:hover::after,
-.site-nav-links a:focus-visible::after,
-.site-nav-links a:active::after,
-.site-nav-links a[aria-current="location"]::after {
-    opacity: 1;
-}
-
-/* Pressed / active / current: background stays fully transparent
-   (no solid block/fill), but the light itself is FIXED on the
-   current item (owner feedback 2026-12-30): the spotlight beam,
-   top emitter and icon glow persist after click and while the
-   section is current, centered exactly above that item. */
+/* Original nav restored (owner feedback 2026-12-30): the glassy bar,
+   spotlight beam and light behavior above are the original code,
+   untouched. The ONE change: no sharp-cornered square/rectangle on
+   press — pressed/focused items keep a transparent background and no
+   square outline; the original beam/emitter is the indicator. */
 .site-nav-links a:active,
-.site-nav-links a[aria-current="location"],
-.site-nav-links a[aria-current="location"]:hover,
-[data-theme="light"] .site-nav-links a:active,
-[data-theme="light"] .site-nav-links a[aria-current="location"],
-body:not([data-theme="dark"]) .site-nav-links a:active,
-body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
-[data-theme="dark"] .site-nav-links a:active,
-[data-theme="dark"] .site-nav-links a[aria-current="location"] {
+.site-nav-links a:focus,
+.site-nav-links a:focus-visible {
     background: transparent;
     box-shadow: none;
-}
-
-/* The beam never switches off on the current item — hover/focus on
-   another item only adds that item's beam, it does not remove this. */
-.site-nav-links a:active::after,
-.site-nav-links a[aria-current="location"]::after,
-.site-nav-links a[aria-current="location"]:hover::after,
-.site-nav-links a[aria-current="location"]:focus-visible::after,
-.site-nav-links a[aria-current="location"]:active::after {
-    opacity: 1;
-    background: linear-gradient(
-        180deg,
-        rgba(var(--primary-rgb), 0.42) 0%,
-        rgba(var(--primary-rgb), 0.14) 55%,
-        transparent 100%
-    );
-}
-
-.site-nav-links a:active::before,
-.site-nav-links a[aria-current="location"]::before {
-    transform: translateX(-50%) scaleX(1);
-    opacity: 1;
-}
-
-/* Keyboard focus: rounded inset ring, transparent background. */
-.site-nav-links a:focus-visible {
     outline: none;
-    border-radius: 999px;
-    background: transparent;
-    box-shadow: inset 0 0 0 2px var(--primary-color);
 }
 
 /* --- Academy scrolling preview (video-like) --- */
