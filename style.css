@@ -1300,27 +1300,6 @@ body:not([data-theme="dark"]) .site-nav-links a {
     line-height: 1.9;
 }
 
-.about-grid {
-    max-width: 840px;
-    margin: 0 auto;
-}
-
-.about-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 1rem;
-}
-
-.about-card h3 {
-    font-size: 1.3rem;
-}
-
-.about-card p {
-    color: var(--secondary-color);
-    line-height: 1.85;
-}
-
 .skill-level-legend {
     display: flex;
     flex-wrap: wrap;
@@ -3891,4 +3870,17 @@ body .academy-section .academy-actions {
 @media (prefers-reduced-motion: reduce) {
     body .site-nav-links a i, body .site-nav-links a span { transition: none !important; }
     body .site-nav-links a:hover i, body .site-nav-links a:hover span { transform: none !important; }
+}
+
+/* Short About under profile picture (hero) */
+.profile-column {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 1.1rem; flex-shrink: 0; max-width: 300px;
+}
+.hero-about {
+    margin: 0; text-align: center; color: var(--secondary-color);
+    font-size: 0.92rem; line-height: 1.75;
+}
+@media (max-width: 768px) {
+    .profile-column { max-width: 34rem; }
 }
