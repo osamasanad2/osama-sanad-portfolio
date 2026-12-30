@@ -84,20 +84,18 @@ const profileConfig = {
         }
     ],
     learningGoals: [
-        "Software Engineering",
-        "Software Design Principles",
-        "Software Architecture",
-        "Design Patterns",
-        "Software Testing",
-        "Requirements Analysis",
-        "Agile Methodologies",
-        "Big Data",
-        "Machine Learning",
-        "AI Security",
-        "Adversarial Machine Learning",
-        "Privacy-Preserving Machine Learning",
-        "Large Language Model Security",
-        "Intelligent Cyber Defense"
+        "Now · Rust & WebAssembly core for Sanad Arc — in progress",
+        "Now · BIM modeling & Three.js 3D in Sanad Arc — in progress",
+        "Now · Next.js with Django & PostgreSQL backend for Sanad Academy — in progress",
+        "Now · Flutter & Firebase mobile development — in progress",
+        "Next · AI command proposals through a single Command Bus",
+        "Next · IFC interoperability for BIM models",
+        "Next · Software architecture & testing for larger projects",
+        "Next · Multilingual platform quality — 16 languages, RTL/LTR",
+        "Later · Machine learning fundamentals — research interest",
+        "Later · AI security & large language model security — research interest",
+        "Later · Adversarial & privacy-preserving machine learning — research interest",
+        "Later · Intelligent cyber defense — research interest"
     ],
     programmingHighlights: [
         {
