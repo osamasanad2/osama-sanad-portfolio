@@ -3426,73 +3426,6 @@ body:not([data-theme="dark"]) .site-nav-links a[aria-current="location"],
     .skill-category > p { min-height: 0; }
 }
 
-/* --- URGENT nav + Academy preview fix (owner, 2026-12-30) ---
-   Nav visibility no longer depends on JS moving it to <body> and
-   toggling .is-floating on scroll (that made it vanish/look broken
-   while scrolling). It is now ALWAYS fixed at the top centre with
-   the approved dark glassy pill look: single instant glow,
-   transparent item backgrounds, no square, hover icon lift.
-   Academy preview frame is hard-capped to a compact 16/10 box with
-   the tall screenshot absolutely positioned inside it, so the
-   image can never stretch the card tall/full-width again. */
-.site-nav {
-    position: fixed !important;
-    top: 0.75rem;
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%) !important;
-    z-index: 9999 !important;
-    display: flex;
-    visibility: visible !important;
-    opacity: 1 !important;
-    width: fit-content;
-    max-width: calc(100vw - 1rem);
-    margin: 0 !important;
-    padding: 0 0.75rem;
-    border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    background: rgba(15, 23, 42, 0.72) !important;
-    backdrop-filter: blur(22px) saturate(160%);
-    -webkit-backdrop-filter: blur(22px) saturate(160%);
-    box-shadow:
-        0 14px 36px rgba(0, 0, 0, 0.35),
-        inset 0 1px 0 rgba(255, 255, 255, 0.16);
-}
-.site-nav:hover,
-.site-nav:focus-within {
-    transform: translateX(-50%) !important;
-}
-html[dir="rtl"] .site-nav {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%) !important;
-}
-.site-nav-links a,
-[data-theme="light"] .site-nav-links a,
-body:not([data-theme="dark"]) .site-nav-links a,
-[data-theme="dark"] .site-nav-links a {
-    color: rgba(255, 255, 255, 0.8);
-}
-.site-nav-links a:hover,
-.site-nav-links a[aria-current="location"] {
-    color: #ffffff;
-}
-.site-nav-spacer {
-    display: none !important;
-}
-/* Room for the always-fixed nav above the topbar/profile. */
-.hero {
-    padding-top: 9.75rem;
-}
-@media (max-width: 768px) {
-    .site-nav {
-        top: 0.5rem;
-        padding: 0 0.35rem;
-    }
-    .hero {
-        padding-top: 8.75rem;
-    }
-}
 /* Academy preview: compact 16/10 frame, tall image clipped inside. */
 .academy-media {
     min-width: 0;
@@ -3515,48 +3448,10 @@ body:not([data-theme="dark"]) .site-nav-links a,
     max-width: none;
 }
 
-/* --- Nav stacking fix (2026-12-31) ---
-   Root cause: nav lived inside header.hero; body>.hero z-index:1
-   (higher specificity) trapped it in hero stacking context, and
-   main.container (also z-index:1, later in DOM) painted over it
-   while scrolling. Nav is now a direct child of body. */
-body > .site-nav {
-    position: fixed !important;
-    top: 0.75rem;
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%) !important;
-    z-index: 99999 !important;
-    isolation: isolate;
-    visibility: visible !important;
-    opacity: 1 !important;
-    width: fit-content;
-    max-width: calc(100vw - 0.5rem);
-    margin: 0 !important;
-}
-body > .site-nav .site-nav-links {
-    display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    max-width: 100%;
-}
-body > .site-nav .site-nav-links::-webkit-scrollbar { display: none; }
-body > .site-nav .site-nav-links a { flex: 0 0 auto; white-space: nowrap; }
-@media (max-width: 768px) {
-    body > .site-nav { top: 0.5rem; padding: 0 0.25rem; }
-    body > .site-nav .site-nav-links { gap: 0.1rem; }
-    body > .site-nav .site-nav-links a {
-        padding: 0.4rem 0.45rem;
-        font-size: 0.78rem;
-    }
-    body > .site-nav .site-nav-links a i { font-size: 0.85rem; }
-}
-@media (max-width: 420px) {
-    body > .site-nav .site-nav-links a {
-        padding: 0.35rem 0.35rem;
-        font-size: 0.72rem;
-    }
+/* Nav restored exactly to approved d3400a7 look/behavior (owner):
+   glassy pill in hero flow, JS floats it to <body> on scroll.
+   Only invisible deviation: floating z-index raised so it always
+   paints above page content while scrolling. */
+.site-nav.is-floating {
+    z-index: 99999;
 }

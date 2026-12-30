@@ -1980,7 +1980,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const updateStickyAndSpy = () => {
             const scrollY = window.scrollY || document.documentElement.scrollTop;
-            // Nav is always fixed via CSS; JS only runs the scrollspy.
+            const shouldFloat = scrollY > navOriginTop - 12;
+            const isFloating = siteNavEl.classList.contains("is-floating");
+            if (shouldFloat && !isFloating) {
+                siteNavEl.classList.add("is-floating");
+                navSpacer.classList.add("active");
+                document.body.appendChild(siteNavEl);
+            } else if (!shouldFloat && isFloating) {
+                siteNavEl.classList.remove("is-floating");
+                navSpacer.classList.remove("active");
+                navSpacer.parentNode.insertBefore(siteNavEl, navSpacer);
+            }
 
             if (window.__navGlowLockUntil && Date.now() < window.__navGlowLockUntil) return;
             const probeY = scrollY + 180;
