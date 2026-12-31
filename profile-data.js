@@ -119,7 +119,7 @@ const profileConfig = {
             short: { en: "Multilingual technology-learning platform in 16 languages, for learners worldwide.", ar: "منصة لتعلم التقنية بـ16 لغة، للمتعلمين حول العالم.", de: "Mehrsprachige Plattform zum Technologie-Lernen in 16 Sprachen, für Lernende weltweit." },
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
             features: [
-                "88 courses and 1,958 lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
+                "117 courses and 2,400+ lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
                 "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates",
                 "Multilingual interface in 16 languages with full RTL/LTR support and Django 5 & OpenAPI backend architecture"
             ],
