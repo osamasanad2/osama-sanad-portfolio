@@ -4430,3 +4430,76 @@ body:not([data-theme="dark"]) .profile-meta-pill {
         width: 100%;
     }
 }
+
+
+/* Eye-Catching Recruiter-Ready View CV Button */
+@keyframes cvBtnShimmer {
+    0%, 72% {
+        transform: translateX(-140%) skewX(-22deg);
+    }
+    100% {
+        transform: translateX(240%) skewX(-22deg);
+    }
+}
+
+.hero-action-btn.hero-cv-btn {
+    position: relative;
+    overflow: hidden;
+    border: 1.5px solid rgba(var(--primary-rgb), 0.78);
+    background: linear-gradient(
+        135deg,
+        rgba(var(--primary-rgb), 0.24) 0%,
+        rgba(var(--primary-rgb), 0.1) 100%
+    );
+    color: var(--text-color);
+    font-weight: 700;
+    box-shadow:
+        0 6px 22px rgba(var(--primary-rgb), 0.26),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    transition: transform 0.24s ease, box-shadow 0.24s ease, background 0.24s ease, border-color 0.24s ease, color 0.24s ease;
+}
+
+.hero-action-btn.hero-cv-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.28) 50%,
+        transparent 100%
+    );
+    animation: cvBtnShimmer 4.5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.hero-action-btn.hero-cv-btn .cv-btn-arrow {
+    font-size: 0.75em;
+    opacity: 0.85;
+    transition: transform 0.24s ease, opacity 0.24s ease;
+}
+
+.hero-action-btn.hero-cv-btn:hover,
+.hero-action-btn.hero-cv-btn:focus-visible {
+    background: var(--theme-gradient, var(--primary-color));
+    border-color: var(--primary-color);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow:
+        0 10px 28px rgba(var(--primary-rgb), 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.hero-action-btn.hero-cv-btn:hover .cv-btn-arrow {
+    opacity: 1;
+    transform: translate(2px, -2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-action-btn.hero-cv-btn::before {
+        animation: none;
+    }
+}
