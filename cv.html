@@ -17,15 +17,17 @@
             color-scheme: light;
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
-            --navy: #0f2547;
-            --accent: #0b72cc;
-            --accent-soft: #eef5fc;
-            --accent-border: #cfe1f5;
+            --navy: #0c1e3a;
+            --navy-mid: #16335c;
+            --accent: #0f766e;
+            --accent-bright: #14b8a6;
+            --accent-soft: #f0fdfa;
+            --accent-border: #99f6e4;
             --text: #1e293b;
             --muted: #475569;
             --subtle: #64748b;
             --line: #cbd5e1;
-            --card-bg: #f8fafc;
+            --card-bg: #f6f9fc;
             font-family: "Inter", Arial, "DejaVu Sans", sans-serif;
             color: var(--text);
             background: #ffffff;
@@ -66,13 +68,16 @@
             width: 100%;
         }
 
-        /* Header */
+        /* Executive Navy Header Banner */
         .header {
             display: flex;
             align-items: center;
             gap: 6mm;
-            padding-bottom: 4mm;
-            border-bottom: 2px solid var(--navy);
+            padding: 5mm 6mm;
+            border-radius: 3mm;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+            border-bottom: 3px solid var(--accent-bright);
+            color: #ffffff;
         }
 
         .portrait {
@@ -82,7 +87,8 @@
             border-radius: 2.8mm;
             object-fit: cover;
             object-position: center 32%;
-            border: 1px solid var(--line);
+            border: 2px solid rgba(94, 234, 212, 0.55);
+            box-shadow: 0 2mm 6mm rgba(0, 0, 0, 0.25);
         }
 
         .identity {
@@ -93,11 +99,11 @@
         h1 {
             margin: 0 0 1.2mm;
             font-family: "Outfit", "Inter", Arial, sans-serif;
-            color: var(--navy);
+            color: #ffffff;
             font-size: 20.5pt;
             font-weight: 700;
             line-height: 1.1;
-            letter-spacing: 0.3pt;
+            letter-spacing: 0.4pt;
         }
 
         html[dir="rtl"] h1,
@@ -107,8 +113,8 @@
         }
 
         .role {
-            margin: 0 0 2mm;
-            color: var(--accent);
+            margin: 0 0 2.2mm;
+            color: #5eead4;
             font-size: 9.6pt;
             font-weight: 600;
             line-height: 1.35;
@@ -118,9 +124,13 @@
             display: flex;
             flex-wrap: wrap;
             gap: 1mm 4.2mm;
-            color: var(--muted);
-            font-size: 8.4pt;
+            color: #e2e8f0;
+            font-size: 8.3pt;
             line-height: 1.42;
+        }
+
+        .contact-grid a:hover {
+            color: #5eead4;
         }
 
         .contact-item {
@@ -131,7 +141,7 @@
 
         .contact-label {
             font-weight: 600;
-            color: var(--navy);
+            color: #99f6e4;
         }
 
         /* Sections */
@@ -422,7 +432,7 @@
             }
 
             .lang-btn.active {
-                background: #0b72cc;
+                background: #0f766e;
                 color: #ffffff;
             }
 
@@ -449,12 +459,12 @@
             }
 
             .toolbar-btn.primary {
-                background: #0b72cc;
-                border-color: #3b95e6;
+                background: #0f766e;
+                border-color: #14b8a6;
             }
 
             .toolbar-btn.primary:hover {
-                background: #0960ad;
+                background: #0d5f59;
             }
 
             .cv-sheet {
@@ -504,7 +514,7 @@
         </div>
         <div class="cv-toolbar-actions">
             <button class="toolbar-btn" type="button" onclick="window.print()" data-cv="print_btn">Print / Save PDF</button>
-            <a class="toolbar-btn primary" href="cv.Osama%20Sanadpdf.pdf?v=20261225g" target="_blank" rel="noopener" data-cv="pdf_btn">English PDF</a>
+            <a class="toolbar-btn primary" href="cv.Osama%20Sanadpdf.pdf?v=20270101b" target="_blank" rel="noopener" data-cv="pdf_btn">English PDF</a>
         </div>
     </div>
 
