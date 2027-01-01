@@ -59,7 +59,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=20261231y">
+    <link rel="stylesheet" href="style.css?v=20270101a">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -133,7 +133,7 @@
         <nav class="site-nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
         <div class="site-nav-links">
             <a href="#home" aria-current="location"><i class="fas fa-house" aria-hidden="true"></i><span data-i18n="nav_home">Home</span></a>
-            <a href="#projects"><i class="fas fa-layer-group" aria-hidden="true"></i><span data-i18n="nav_projects">Projects</span></a>
+            <a href="#projects"><i class="fas fa-folder" aria-hidden="true"></i><span data-i18n="nav_projects">Projects</span></a>
             <a href="#gallerySection"><i class="fas fa-compass-drafting" aria-hidden="true"></i><span data-i18n="nav_design">Design</span></a>
             <a href="#skills"><i class="fas fa-code" aria-hidden="true"></i><span data-i18n="nav_skills">Skills</span></a>
             <a href="#research"><i class="fas fa-shield-halved" aria-hidden="true"></i><span data-i18n="nav_research">My Research</span></a>
@@ -143,20 +143,27 @@
         <div class="hero-content profile-section">
             <div class="profile-column">
                 <div class="profile-image-container">
-                    <img src="profile_pic.webp?v=20261231y" alt="Portrait of Osama Saleh Sanad" class="profile-img">
+                    <img src="profile_pic.webp?v=20270101a" alt="Portrait of Osama Saleh Sanad" class="profile-img">
+                </div>
+                <div class="profile-meta-pill">
+                    <a href="mailto:osamasanad2@yahoo.com" class="contact-link contact-action" data-contact-effect="email"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
+                    <button type="button" class="contact-link contact-action contact-location" data-contact-effect="location" data-i18n-aria="location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">Giza, Egypt</span></button>
+                    <a href="https://wa.me/201214633339" class="contact-link contact-action" data-contact-effect="whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <span dir="ltr">+201214633339</span></a>
                 </div>
             </div>
             <div class="profile-info">
                 <h1><button class="name-interaction" id="nameInteraction" type="button" data-i18n="name">Osama Saleh Sanad</button></h1>
                 <h2 class="profile-title" data-i18n="profile_title">Software Developer | Founder of Sanad Arc & Sanad Academy | AI & Cybersecurity Interests | Architectural & Graphic Designer</h2>
                 <p class="profile-summary" data-i18n="summary">I build software to understand how things work—and how they can work better. As a computer science student at the University of the People, I learn by turning concepts into working projects while exploring how artificial intelligence and cybersecurity can shape safer, more capable applications; my architectural design background shapes how I think about structure and usability.</p>
-                <div class="profile-contact">
-                    <a href="mailto:osamasanad2@yahoo.com" class="contact-link contact-action" data-contact-effect="email"><i class="fas fa-envelope"></i> osamasanad2@yahoo.com</a>
-                    <a href="https://wa.me/201214633339" class="contact-link contact-action" data-contact-effect="whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <span dir="ltr">+201214633339</span></a>
-                    <button type="button" class="contact-link contact-action contact-location" data-contact-effect="location" data-i18n-aria="location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">Giza, Egypt</span></button>
-                    <a href="cv.html?v=20261231y" class="contact-link contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> <span data-i18n="view_cv">View CV</span></a>
-                    <a href="#" class="contact-link hidden" id="githubContact" target="_blank" rel="noopener"><i class="fab fa-github"></i> <span id="githubContactText">GitHub</span></a>
-                    <a href="#" class="contact-link hidden" id="linkedinContact" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> <span id="linkedinContactText">LinkedIn</span></a>
+                <div class="hero-cta-row">
+                    <a href="#projects" class="hero-action-btn primary"><i class="fas fa-paper-plane" aria-hidden="true"></i>&nbsp;<span data-i18n="explore_projects">Explore Projects</span></a>
+                    <a href="cv.html?v=20270101a" class="hero-action-btn secondary contact-action" data-contact-effect="cv" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i>&nbsp;<span data-i18n="view_cv">View CV</span></a>
+                    <div class="hero-social-icons" aria-label="Social links">
+                        <a href="https://github.com/osamasanad2" class="hero-social-btn" id="githubContact" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i><span id="githubContactText" class="sr-only">GitHub</span></a>
+                        <a href="https://www.linkedin.com/in/osama-sanad-29702136b/?skipRedirect=true" class="hero-social-btn" id="linkedinContact" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i><span id="linkedinContactText" class="sr-only">LinkedIn</span></a>
+                        <a href="https://wa.me/201214633339" class="hero-social-btn" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:osamasanad2@yahoo.com" class="hero-social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -172,7 +179,7 @@
             <div class="academy-card reveal">
                 <div class="academy-media">
                     <button type="button" class="academy-video-frame" aria-pressed="false" aria-label="Pause preview — scrolling preview of the Sanad Academy homepage" data-i18n-aria="academy_video_pause">
-                        <img id="academyScrollImg" src="project-previews/sanad-academy.webp?v=20261231y" alt="Sanad Academy" loading="lazy" decoding="async">
+                        <img id="academyScrollImg" src="project-previews/sanad-academy.webp?v=20270101a" alt="Sanad Academy" loading="lazy" decoding="async">
                     </button>
                 </div>
                 <div class="academy-body">
@@ -334,11 +341,11 @@
         <i class="fas fa-arrow-up"></i>
     </button>
 
-    <script src="sanad-arc-image.js?v=20261231y"></script>
-    <script src="academy-video.js?v=20261231y"></script>
-    <script src="profile-data.js?v=20261231y"></script>
-    <script src="pdf-gallery-images.js?v=20261231y"></script>
-    <script src="data.js?v=20261231y"></script>
-    <script src="script.js?v=20261231y"></script>
+    <script src="sanad-arc-image.js?v=20270101a"></script>
+    <script src="academy-video.js?v=20270101a"></script>
+    <script src="profile-data.js?v=20270101a"></script>
+    <script src="pdf-gallery-images.js?v=20270101a"></script>
+    <script src="data.js?v=20270101a"></script>
+    <script src="script.js?v=20270101a"></script>
 </body>
 </html>
