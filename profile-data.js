@@ -96,7 +96,7 @@ const profileConfig = {
         {
             name: "Sanad Arc",
             category: "web",
-            image: (typeof window !== "undefined" && window.SANAD_ARC_VILLA_IMAGE) || "",
+            image: "project-previews/sanad-arc.webp?v=20270101i",
             overview: "An AI-supported BIM (Building Information Modeling) program in active development, bringing architecture, structure, and engineering disciplines together in one project model. The villa in this image was modeled inside Sanad Arc itself.",
             short: { en: "AI-supported BIM program in active development — one unified project model for all engineering disciplines.", ar: "برنامج BIM مدعوم بالذكاء الاصطناعي قيد التطوير النشط — نموذج مشروع واحد لكل التخصصات الهندسية.", de: "KI-gestütztes BIM-Programm in aktiver Entwicklung — ein einheitliches Projektmodell für alle Ingenieurdisziplinen." },
             problem: "Engineering tools are fragmented across separate programs; Sanad Arc explores one unified, manual-first BIM workspace where AI proposes commands and a deterministic core executes them.",
