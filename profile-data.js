@@ -114,7 +114,7 @@ const profileConfig = {
         {
             name: "Sanad Academy",
             category: "web",
-            image: "project-previews/sanad-academy.webp?v=20261225v",
+            image: "project-previews/sanad-academy.webp?v=20270101c",
             overview: "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.",
             short: { en: "Multilingual technology-learning platform in 16 languages, for learners worldwide.", ar: "منصة لتعلم التقنية بـ16 لغة، للمتعلمين حول العالم.", de: "Mehrsprachige Plattform zum Technologie-Lernen in 16 Sprachen, für Lernende weltweit." },
             problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
