@@ -131,6 +131,7 @@ const profileConfig = {
         {
             name: "SANDI",
             category: "web",
+            image: "project-previews/sanadi.webp?v=20270102a",
             overview: "A multi-tenant business and financial management platform in active development, starting with an office workspace for Saudi e-invoicing service providers managing multiple client organizations.",
             short: { en: "Multi-tenant business and financial management platform for e-invoicing service offices.", ar: "منصة متعددة المستأجرين لإدارة الأعمال والمالية، تبدأ بمساحة عمل لمكاتب الفوترة الإلكترونية السعودية.", de: "Mandantenfähige Plattform für Geschäfts- und Finanzmanagement mit Fokus auf E-Invoicing-Dienstleister." },
             problem: "Service offices managing e-invoicing and compliance for multiple client organizations need one structured, bilingual multi-tenant workspace instead of scattered tools.",
@@ -142,7 +143,7 @@ const profileConfig = {
             contribution: "Founder and developer; defined the product requirements, multi-tenant architecture, and built the bilingual Next.js static preview.",
             stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
             repoUrl: "https://github.com/osamasanad2/sanadi",
-            liveUrl: ""
+            liveUrl: "https://osamasanad2.github.io/sanadi/"
         },
         {
             name: "Sanad Tech Platform",
