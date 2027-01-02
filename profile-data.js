@@ -106,8 +106,7 @@ const profileConfig = {
                 "English-first interface with an Arabic RTL locale, local project save, and an official project website"
             ],
             contribution: "Founder and lead developer; designed the product vision and architecture, and direct its development milestone by milestone. It is a work in progress, not a finished product.",
-            stack: ["Rust", "WebAssembly", "React", "TypeScript", "Three.js", "Tauri", "IFC"],
-            plannedStack: ["PostgreSQL", "PostGIS", "Object Storage (S3)", "Cloud Collaboration"],
+            stack: ["Rust", "WebAssembly", "React", "TypeScript", "Three.js", "Tauri", "IFC", "PostgreSQL", "PostGIS", "S3"],
             repoUrl: "https://github.com/osamasanad2/sanad-arc",
             liveUrl: "https://osamasanad2.github.io/sanad-arc/",
             siteUrl: "https://osamasanad2.github.io/sanad-arc-site/"
@@ -125,8 +124,7 @@ const profileConfig = {
                 "Static Next.js frontend preview, product requirements, and frontend architecture documentation"
             ],
             contribution: "Founder and developer; defined the product requirements, multi-tenant architecture, and built the bilingual Next.js static preview.",
-            stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-            plannedStack: ["PostgreSQL", "Row-Level Security (RLS)", "Backend API", "ZATCA E-Invoicing"],
+            stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "RLS", "ZATCA"],
             repoUrl: "https://github.com/osamasanad2/sanadi",
             liveUrl: "https://osamasanad2.github.io/sanadi/"
         },
@@ -144,7 +142,6 @@ const profileConfig = {
             ],
             contribution: "Founder and full-stack developer; architected the multilingual Next.js platform, course curriculum, interactive editors, and Django backend API.",
             stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Django", "Django Ninja", "PostgreSQL"],
-            plannedStack: ["Live Sandbox Execution", "Cloud Progress Sync"],
             repoUrl: "https://github.com/osamasanad2/sanad-academy",
             liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
         },
