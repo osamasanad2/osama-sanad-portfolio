@@ -4564,11 +4564,21 @@ body:not([data-theme="dark"]) #projects .section-header {
 }
 
 
-/* Clickable Project Links inside Hero Profile Title */
+/* Refined Hero Profile Title Hierarchy & Clickable Project Links */
+.profile-title {
+    color: #cbd5e1;
+    font-weight: 500;
+}
+
+[data-theme="light"] .profile-title,
+body:not([data-theme="dark"]) .profile-title {
+    color: #334155;
+}
+
 .profile-title .title-project-link {
-    color: inherit;
+    color: var(--primary-color);
     text-decoration: underline;
-    text-decoration-color: rgba(var(--primary-rgb), 0.55);
+    text-decoration-color: rgba(var(--primary-rgb), 0.45);
     text-underline-offset: 4px;
     text-decoration-thickness: 1.5px;
     font-weight: 700;
@@ -4577,15 +4587,14 @@ body:not([data-theme="dark"]) #projects .section-header {
 
 .profile-title .title-project-link:hover,
 .profile-title .title-project-link:focus-visible {
-    color: #ffffff;
+    color: var(--primary-color);
     text-decoration-color: var(--primary-color);
-    text-shadow: 0 0 12px rgba(var(--primary-rgb), 0.75);
+    text-shadow: 0 0 14px rgba(var(--primary-rgb), 0.65);
 }
 
 [data-theme="light"] .profile-title .title-project-link:hover,
 [data-theme="light"] .profile-title .title-project-link:focus-visible,
 body:not([data-theme="dark"]) .profile-title .title-project-link:hover,
 body:not([data-theme="dark"]) .profile-title .title-project-link:focus-visible {
-    color: var(--primary-color);
     text-shadow: none;
 }
