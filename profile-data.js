@@ -112,23 +112,6 @@ const profileConfig = {
             siteUrl: "https://osamasanad2.github.io/sanad-arc-site/"
         },
         {
-            name: "Sanad Academy",
-            category: "web",
-            image: "project-previews/sanad-academy.webp?v=20270101c",
-            overview: "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.",
-            short: { en: "Multilingual technology-learning platform in 16 languages, for learners worldwide.", ar: "منصة لتعلم التقنية بـ16 لغة، للمتعلمين حول العالم.", de: "Mehrsprachige Plattform zum Technologie-Lernen in 16 Sprachen, für Lernende weltweit." },
-            problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
-            features: [
-                "117 courses and 2,400+ lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
-                "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates",
-                "Multilingual interface in 16 languages with full RTL/LTR support and Django 5 & OpenAPI backend architecture"
-            ],
-            contribution: "Founder and full-stack developer; architected the multilingual Next.js platform, course curriculum, interactive editors, and Django backend API.",
-            stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL"],
-            repoUrl: "https://github.com/osamasanad2/sanad-academy",
-            liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
-        },
-        {
             name: "SANDI",
             category: "web",
             image: "project-previews/sanadi.webp?v=20270102a",
@@ -144,6 +127,23 @@ const profileConfig = {
             stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
             repoUrl: "https://github.com/osamasanad2/sanadi",
             liveUrl: "https://osamasanad2.github.io/sanadi/"
+        },
+        {
+            name: "Sanad Academy",
+            category: "web",
+            image: "project-previews/sanad-academy.webp?v=20270101c",
+            overview: "A multilingual technology-learning platform in 16 languages, rooted in Arabic-first teaching and designed for learners worldwide.",
+            short: { en: "Multilingual technology-learning platform in 16 languages, for learners worldwide.", ar: "منصة لتعلم التقنية بـ16 لغة، للمتعلمين حول العالم.", de: "Mehrsprachige Plattform zum Technologie-Lernen in 16 Sprachen, für Lernende weltweit." },
+            problem: "Provide structured learning paths across programming and technology, from computer science fundamentals and algorithms to AI, cybersecurity, computing, and mathematics.",
+            features: [
+                "117 courses and 2,400+ lessons across 17 fields, from programming fundamentals to AI and cybersecurity",
+                "Interactive in-browser code editors, gated unit quizzes, final exams, and printable certificates",
+                "Multilingual interface in 16 languages with full RTL/LTR support and Django 5 & OpenAPI backend architecture"
+            ],
+            contribution: "Founder and full-stack developer; architected the multilingual Next.js platform, course curriculum, interactive editors, and Django backend API.",
+            stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL"],
+            repoUrl: "https://github.com/osamasanad2/sanad-academy",
+            liveUrl: "https://osamasanad2.github.io/sanad-academy/ar/"
         },
         {
             name: "Sanad Tech Platform",
