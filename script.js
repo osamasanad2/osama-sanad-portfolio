@@ -1630,7 +1630,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const key = element.getAttribute('data-i18n');
 
             if (translations[currentLang][key] !== undefined) {
-                element.textContent = translations[currentLang][key];
+                if (key === 'profile_title') {
+                    element.innerHTML = translations[currentLang][key]
+                        .replace('Sanad Arc', '<a href="https://osamasanad2.github.io/sanad-arc-site/" class="title-project-link" target="_blank" rel="noopener">Sanad Arc</a>')
+                        .replace('Sanad Academy', '<a href="https://osamasanad2.github.io/sanad-academy/ar/" class="title-project-link" target="_blank" rel="noopener">Sanad Academy</a>')
+                        .replace('أكاديمية سند', '<a href="https://osamasanad2.github.io/sanad-academy/ar/" class="title-project-link" target="_blank" rel="noopener">أكاديمية سند</a>');
+                } else {
+                    element.textContent = translations[currentLang][key];
+                }
             }
         });
 

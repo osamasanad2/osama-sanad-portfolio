@@ -4562,3 +4562,30 @@ body:not([data-theme="dark"]) #projects .section-header {
     margin: 0.65rem auto 0;
     max-width: 620px;
 }
+
+
+/* Clickable Project Links inside Hero Profile Title */
+.profile-title .title-project-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(var(--primary-rgb), 0.55);
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1.5px;
+    font-weight: 700;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.profile-title .title-project-link:hover,
+.profile-title .title-project-link:focus-visible {
+    color: #ffffff;
+    text-decoration-color: var(--primary-color);
+    text-shadow: 0 0 12px rgba(var(--primary-rgb), 0.75);
+}
+
+[data-theme="light"] .profile-title .title-project-link:hover,
+[data-theme="light"] .profile-title .title-project-link:focus-visible,
+body:not([data-theme="dark"]) .profile-title .title-project-link:hover,
+body:not([data-theme="dark"]) .profile-title .title-project-link:focus-visible {
+    color: var(--primary-color);
+    text-shadow: none;
+}
