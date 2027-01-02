@@ -195,23 +195,6 @@ const profileConfig = {
             stack: ["Flutter", "Dart", "Firebase", "Google Maps", "Gemini AI", "Hive", "Riverpod"],
             repoUrl: "https://github.com/osamasanad2/ibrahim_islamic_app",
             liveUrl: ""
-        },
-        {
-            name: "Sanad Islamic App",
-            category: "mobile",
-            image: "project-previews/sanad-islamic.webp",
-            overview: "An Android application project centered on daily Islamic practices and prayer information.",
-            short: { en: "Android app centered on daily Islamic practices and prayer information.", ar: "تطبيق أندرويد يركز على العبادات اليومية ومعلومات الصلاة.", de: "Android-App rund um tägliche islamische Praxis und Gebetsinformationen." },
-            problem: "Brings commonly used daily worship features together in one mobile application.",
-            features: [
-                "Morning and evening adhkar, daily wird, and tasbeeh",
-                "Prayer times and adhan notifications",
-                "Duas and reminders"
-            ],
-            contribution: "Built the Flutter mobile interface, daily worship dashboard, prayer times view, and interactive adhkar and tasbeeh modules.",
-            stack: ["Kotlin", "Android Jetpack", "MVVM", "Room"],
-            repoUrl: "https://github.com/osamasanad2/Sanad_islamic_app",
-            liveUrl: ""
         }
     ]
 };
