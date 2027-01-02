@@ -761,6 +761,7 @@ document.addEventListener('DOMContentLoaded', () => {
             project_repo_missing: "Repository link not provided",
             project_live_missing: "Live demo not provided",
             stack_label: "Technologies",
+            planned_stack_label: "Planned Architecture & Next Stack",
             project_overview: "Overview",
             project_problem: "Purpose",
             project_features: "Key Features",
@@ -890,6 +891,7 @@ document.addEventListener('DOMContentLoaded', () => {
             project_repo_missing: "لم يُضف رابط المستودع",
             project_live_missing: "لم يُضف رابط للعرض المباشر",
             stack_label: "التقنيات المستخدمة",
+            planned_stack_label: "التقنيات المخطط إضافتها",
             project_overview: "نبذة",
             project_problem: "الهدف",
             project_features: "الميزات الرئيسية",
@@ -1150,6 +1152,7 @@ document.addEventListener('DOMContentLoaded', () => {
         project_repo_missing: "Repository-Link nicht angegeben",
         project_live_missing: "Live-Demo nicht angegeben",
         stack_label: "Technologien",
+        planned_stack_label: "Geplanter Tech-Stack",
         project_overview: "Übersicht",
         project_problem: "Ziel",
         project_features: "Hauptfunktionen",
@@ -1360,6 +1363,7 @@ document.addEventListener('DOMContentLoaded', () => {
             .map((project) => {
                 const projectIndex = allProjects.indexOf(project);
                 const stack = Array.isArray(project.stack) ? project.stack : [];
+        const plannedStack = Array.isArray(project.plannedStack) ? project.plannedStack : [];
                 const repoLink = project.repoUrl
                     ? `<a href="${project.repoUrl}" class="project-link" target="_blank" rel="noopener">${translations[currentLang].project_repo}</a>`
                     : '';
@@ -2066,6 +2070,8 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             ${stack.length ? `<div class="project-stack-label">${translations[currentLang].stack_label}</div>
             <div class="project-stack">${stack.map((s) => `<span class="stack-tag">${s}</span>`).join("")}</div>` : ""}
+            ${plannedStack.length ? `<div class="project-stack-label">${translations[currentLang].planned_stack_label}</div>
+            <div class="project-stack">${plannedStack.map((s) => `<span class="stack-tag planned">${s}</span>`).join("")}</div>` : ""}
             <div class="project-links">
                 ${repoLink}
                 ${liveLink}

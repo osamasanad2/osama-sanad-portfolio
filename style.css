@@ -4598,3 +4598,12 @@ body:not([data-theme="dark"]) .profile-title .title-project-link:hover,
 body:not([data-theme="dark"]) .profile-title .title-project-link:focus-visible {
     text-shadow: none;
 }
+
+
+/* Planned / Roadmap Tech Stack Tags in Project Modal */
+.stack-tag.planned {
+    border-style: dashed;
+    background: transparent;
+    color: var(--secondary-color);
+    opacity: 0.92;
+}
