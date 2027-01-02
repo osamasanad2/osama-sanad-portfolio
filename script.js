@@ -1970,34 +1970,13 @@ document.addEventListener('DOMContentLoaded', () => {
         .filter(Boolean);
 
     if (siteNavEl) {
-        const navSpacer = document.createElement("div");
-        navSpacer.className = "site-nav-spacer";
-        navSpacer.setAttribute("aria-hidden", "true");
-        siteNavEl.parentNode.insertBefore(navSpacer, siteNavEl.nextSibling);
-
-        let navOriginTop = siteNavEl.getBoundingClientRect().top + window.scrollY;
-        const syncNavMetrics = () => {
-            if (!siteNavEl.classList.contains("is-floating")) {
-                navOriginTop = siteNavEl.getBoundingClientRect().top + window.scrollY;
-                navSpacer.style.height = siteNavEl.offsetHeight + "px";
-            }
-        };
-        window.addEventListener("resize", syncNavMetrics, { passive: true });
-        syncNavMetrics();
+        if (siteNavEl.parentNode !== document.body) {
+            document.body.appendChild(siteNavEl);
+        }
 
         const updateStickyAndSpy = () => {
             const scrollY = window.scrollY || document.documentElement.scrollTop;
-            const shouldFloat = scrollY > navOriginTop - 12;
-            const isFloating = siteNavEl.classList.contains("is-floating");
-            if (shouldFloat && !isFloating) {
-                siteNavEl.classList.add("is-floating");
-                navSpacer.classList.add("active");
-                document.body.appendChild(siteNavEl);
-            } else if (!shouldFloat && isFloating) {
-                siteNavEl.classList.remove("is-floating");
-                navSpacer.classList.remove("active");
-                navSpacer.parentNode.insertBefore(siteNavEl, navSpacer);
-            }
+            siteNavEl.classList.toggle("is-floating", scrollY > 12);
 
             if (window.__navGlowLockUntil && Date.now() < window.__navGlowLockUntil) return;
             const probeY = scrollY + 180;
